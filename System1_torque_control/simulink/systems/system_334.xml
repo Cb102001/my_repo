@@ -1,0 +1,595 @@
+<?xml version="1.0" encoding="utf-8"?>
+<System>
+  <P Name="Location">[-1, -8, 1921, 1033]</P>
+  <Block BlockType="Inport" Name="angle_1" SID="335">
+    <P Name="Position">[-60, 173, -30, 187]</P>
+    <P Name="ZOrder">100000</P>
+    <P Name="ForegroundColor">cyan</P>
+  </Block>
+  <Block BlockType="Inport" Name="angle_2" SID="336">
+    <P Name="Position">[-60, 218, -30, 232]</P>
+    <P Name="ZOrder">100000</P>
+    <P Name="ForegroundColor">cyan</P>
+    <P Name="Port">2</P>
+  </Block>
+  <Block BlockType="Inport" Name="Px_a" SID="337">
+    <P Name="Position">[-15, 98, 15, 112]</P>
+    <P Name="ZOrder">100000</P>
+    <P Name="Port">3</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">X end effector from Base</P>
+        <P Name="PropagatedSignals">Px_a</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Inport" Name="Py_a" SID="338">
+    <P Name="Position">[-25, 298, 5, 312]</P>
+    <P Name="ZOrder">100000</P>
+    <P Name="Port">4</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">Y end effector from Base</P>
+        <P Name="PropagatedSignals">Py_a</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Inport" Name="Px_d" SID="339">
+    <P Name="Position">[-15, 48, 15, 62]</P>
+    <P Name="ZOrder">100000</P>
+    <P Name="Port">5</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">X Capsule from Base</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Inport" Name="Py_d" SID="340">
+    <P Name="Position">[-25, 248, 5, 262]</P>
+    <P Name="ZOrder">100000</P>
+    <P Name="Port">6</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">Y capsule from Base</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Trigonometry" Name="Cos" SID="341">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[695, -10, 725, 20]</P>
+    <P Name="ZOrder">25066</P>
+    <P Name="Operator">cos</P>
+  </Block>
+  <Block BlockType="Trigonometry" Name="Cos1" SID="342">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[635, 125, 665, 155]</P>
+    <P Name="ZOrder">25069</P>
+  </Block>
+  <Block BlockType="Trigonometry" Name="Cos2" SID="343">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[625, 235, 655, 265]</P>
+    <P Name="ZOrder">50155</P>
+  </Block>
+  <Block BlockType="Trigonometry" Name="Cos3" SID="344">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[645, 365, 675, 395]</P>
+    <P Name="ZOrder">50158</P>
+    <P Name="Operator">cos</P>
+  </Block>
+  <Block BlockType="From" Name="From12" SID="345">
+    <P Name="Position">[1090, 240, 1150, 270]</P>
+    <P Name="ZOrder">50253</P>
+    <P Name="GotoTag">Px_theta</P>
+    <P Name="TagVisibility">global</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="PropagatedSignals">Px error effect on theta
+(Px component in direction perpendicular to motor 2 shaft)</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="From" Name="From13" SID="346">
+    <P Name="Position">[1090, 296, 1150, 324]</P>
+    <P Name="ZOrder">50254</P>
+    <P Name="GotoTag">Py_theta</P>
+    <P Name="TagVisibility">global</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="PropagatedSignals">Py error effect on theta
+(Py component in direction perpendicular to motor 2 shaft)</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="From" Name="From4" SID="347">
+    <P Name="Position">[1095, 90, 1155, 120]</P>
+    <P Name="ZOrder">50249</P>
+    <P Name="GotoTag">Px_rho</P>
+    <P Name="TagVisibility">global</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="PropagatedSignals">Px error effect on rho
+(Px component in direction perpendicular to motor 1 shaft)</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="From" Name="From5" SID="348">
+    <P Name="Position">[1095, 146, 1155, 174]</P>
+    <P Name="ZOrder">50250</P>
+    <P Name="GotoTag">Py_rho</P>
+    <P Name="TagVisibility">global</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="PropagatedSignals">Py error effect on rho
+(Py component in direction perpendicular to motor 1 shaft)</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Gain" Name="Gain" SID="536">
+    <P Name="Position">[30, 165, 100, 195]</P>
+    <P Name="ZOrder">100000</P>
+    <P Name="ForegroundColor">cyan</P>
+    <P Name="Gain">pi/180</P>
+  </Block>
+  <Block BlockType="Gain" Name="Gain1" SID="537">
+    <P Name="Position">[30, 210, 100, 240]</P>
+    <P Name="ZOrder">100000</P>
+    <P Name="ForegroundColor">cyan</P>
+    <P Name="Gain">pi/180</P>
+  </Block>
+  <Block BlockType="Goto" Name="Goto1" SID="350">
+    <P Name="Position">[1015, 117, 1065, 153]</P>
+    <P Name="ZOrder">25077</P>
+    <P Name="GotoTag">Px_theta</P>
+    <P Name="TagVisibility">global</P>
+  </Block>
+  <Block BlockType="Goto" Name="Goto2" SID="351">
+    <P Name="Position">[1015, 2, 1065, 28]</P>
+    <P Name="ZOrder">25076</P>
+    <P Name="GotoTag">Px_rho</P>
+    <P Name="TagVisibility">global</P>
+  </Block>
+  <Block BlockType="Goto" Name="Goto4" SID="353">
+    <P Name="Position">[1020, 255, 1075, 275]</P>
+    <P Name="ZOrder">50165</P>
+    <P Name="GotoTag">Py_rho</P>
+    <P Name="TagVisibility">global</P>
+  </Block>
+  <Block BlockType="Goto" Name="Goto5" SID="354">
+    <P Name="Position">[1020, 362, 1075, 388]</P>
+    <P Name="ZOrder">50166</P>
+    <P Name="GotoTag">Py_theta</P>
+    <P Name="TagVisibility">global</P>
+  </Block>
+  <Block BlockType="Product" Name="Product" SID="355">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[755, -3, 785, 28]</P>
+    <P Name="ZOrder">25068</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">Px error effect on rho
+(Px component in direction perpendicular to motor 1 shaft)</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Product" Name="Product1" SID="356">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[755, 117, 785, 148]</P>
+    <P Name="ZOrder">25070</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">Px error effect on theta
+(Px component in direction perpendicular to motor 2 shaft)</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Product" Name="Product2" SID="357">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[715, 242, 745, 273]</P>
+    <P Name="ZOrder">50156</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">Py error effect on rho
+(Py component in direction perpendicular to motor 1 shaft)</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Product" Name="Product3" SID="358">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[715, 357, 745, 388]</P>
+    <P Name="ZOrder">50159</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">Py error effect on theta
+(Py component in direction perpendicular to motor 2 shaft)</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Scope" Name="Px error2" SID="359">
+    <PortCounts in="2"/>
+    <P Name="Position">[285, -24, 315, 9]</P>
+    <P Name="ZOrder">25078</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData1&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-1174.75789&apos;,&apos;MaxYLimReal&apos;,&apos;362.39635&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;  0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1174.75789&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,2,&apos;LineNames&apos;,{{&apos;Px error&apos;,&apos;Px error&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-1174.75789&apos;,&apos;MaxYLimReal&apos;,&apos;362.39635&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;  0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1174.75789&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2023b&apos;)),&apos;Version&apos;,&apos;2023b&apos;,&apos;Position&apos;,[1 49 1920 955])</P>
+    <P Name="NumInputPorts">2</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Py error" SID="360">
+    <PortCounts in="1"/>
+    <P Name="Position">[640, 309, 670, 341]</P>
+    <P Name="ZOrder">50135</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData3&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;450.00000&apos;,&apos;MaxYLimReal&apos;,&apos;650.00000&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;450.00000&apos;,&apos;MaxYLimMag&apos;,&apos;650.00000&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;Py error&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;450.00000&apos;,&apos;MaxYLimReal&apos;,&apos;650.00000&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;450.00000&apos;,&apos;MaxYLimMag&apos;,&apos;650.00000&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2018a&apos;)),&apos;Version&apos;,&apos;2018a&apos;)</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope" SID="361">
+    <PortCounts in="2"/>
+    <P Name="Position">[240, 371, 270, 404]</P>
+    <P Name="ZOrder">50175</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData1&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-994.00564&apos;,&apos;MaxYLimReal&apos;,&apos;276.65273&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos; 0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;994.00564&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,2,&apos;LineNames&apos;,{{&apos;Py error&apos;,&apos;Py error&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-994.00564&apos;,&apos;MaxYLimReal&apos;,&apos;276.65273&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos; 0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;994.00564&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2023b&apos;)),&apos;Version&apos;,&apos;2023b&apos;)</P>
+    <P Name="NumInputPorts">2</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Sum" Name="Subtract" SID="419">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[155, 32, 185, 128]</P>
+    <P Name="ZOrder">100000</P>
+    <P Name="IconShape">rectangular</P>
+    <P Name="Inputs">+-</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">Px error</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Sum" Name="Subtract1" SID="420">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[155, 232, 185, 328]</P>
+    <P Name="ZOrder">100000</P>
+    <P Name="IconShape">rectangular</P>
+    <P Name="Inputs">+-</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">Py error</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Sum" Name="Sum2" SID="422">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[140, 170, 160, 190]</P>
+    <P Name="ZOrder">20128</P>
+    <P Name="ForegroundColor">cyan</P>
+    <P Name="ShowName">off</P>
+    <P Name="Inputs">|++</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">passive joint 1 + passive joint 2</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Gain" Name="invert direction for CW rotation incase of + Px error" SID="424">
+    <P Name="Position">[565, 65, 625, 95]</P>
+    <P Name="ZOrder">25064</P>
+    <P Name="Gain">-1</P>
+  </Block>
+  <Block BlockType="SubSystem" Name="rhod and theta calculation  add vibration if Perror_rho and Perror_theta &lt; 40 mm" SID="710">
+    <PortCounts in="4" out="4"/>
+    <P Name="Position">[1290, 68, 1495, 312]</P>
+    <P Name="ZOrder">100000</P>
+    <P Name="ContentPreviewEnabled">on</P>
+    <PortProperties>
+      <Port Type="out" Index="3">
+        <P Name="PropagatedSignals">Perror effect on rho</P>
+      </Port>
+      <Port Type="out" Index="4">
+        <P Name="PropagatedSignals">Perror effect on theta</P>
+      </Port>
+    </PortProperties>
+    <System Ref="system_710"/>
+  </Block>
+  <Block BlockType="Outport" Name="rho desired G " SID="425">
+    <P Name="Position">[1590, 93, 1620, 107]</P>
+    <P Name="ZOrder">100000</P>
+  </Block>
+  <Block BlockType="Outport" Name="theta desired G " SID="426">
+    <P Name="Position">[1590, 153, 1620, 167]</P>
+    <P Name="ZOrder">100000</P>
+    <P Name="Port">2</P>
+  </Block>
+  <Block BlockType="Outport" Name="Perror_rho" SID="2797">
+    <P Name="Position">[1600, 213, 1630, 227]</P>
+    <P Name="ZOrder">100000</P>
+    <P Name="Port">3</P>
+  </Block>
+  <Block BlockType="Outport" Name="Perror_theta" SID="2798">
+    <P Name="Position">[1600, 273, 1630, 287]</P>
+    <P Name="ZOrder">100000</P>
+    <P Name="Port">4</P>
+  </Block>
+  <Line>
+    <P Name="ZOrder">11</P>
+    <P Name="Src">335#out:1</P>
+    <P Name="Dst">536#in:1</P>
+  </Line>
+  <Line>
+    <P Name="Name">Py error</P>
+    <P Name="ZOrder">12</P>
+    <P Name="Labels">[2, 0]</P>
+    <P Name="Src">420#out:1</P>
+    <P Name="Points">[-5, 0; 10, 0]</P>
+    <Branch>
+      <P Name="ZOrder">60</P>
+      <P Name="Points">[167, 0]</P>
+      <Branch>
+        <P Name="ZOrder">52</P>
+        <P Name="Points">[0, 58; -144, 0; 0, 57]</P>
+        <P Name="Dst">361#in:2</P>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">51</P>
+        <P Name="Points">[34, 0]</P>
+        <Branch>
+          <P Name="ZOrder">14</P>
+          <P Name="Points">[299, 0]</P>
+          <Branch>
+            <P Name="ZOrder">15</P>
+            <P Name="Points">[2, 0; 0, 85]</P>
+            <P Name="Dst">358#in:1</P>
+          </Branch>
+          <Branch>
+            <P Name="ZOrder">16</P>
+            <P Name="Points">[0, -15]</P>
+            <P Name="Dst">357#in:2</P>
+          </Branch>
+        </Branch>
+        <Branch>
+          <P Name="ZOrder">17</P>
+          <P Name="Points">[0, 45]</P>
+          <P Name="Dst">360#in:1</P>
+        </Branch>
+      </Branch>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">18</P>
+      <P Name="Points">[0, 100]</P>
+      <P Name="Dst">361#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">19</P>
+    <P Name="Src">336#out:1</P>
+    <P Name="Dst">537#in:1</P>
+  </Line>
+  <Line>
+    <P Name="Name">Px error</P>
+    <P Name="ZOrder">20</P>
+    <P Name="Labels">[1, 0]</P>
+    <P Name="Src">419#out:1</P>
+    <P Name="Points">[59, 0]</P>
+    <Branch>
+      <P Name="ZOrder">59</P>
+      <P Name="Points">[0, 10; 111, 0]</P>
+      <Branch>
+        <P Name="ZOrder">49</P>
+        <P Name="Points">[0, -46; -97, 0; 0, -44]</P>
+        <P Name="Dst">359#in:2</P>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">48</P>
+        <P Name="Points">[58, 0; 0, -10]</P>
+        <Branch>
+          <P Name="ZOrder">22</P>
+          <P Name="Points">[0, -55; 322, 0]</P>
+          <P Name="Dst">355#in:2</P>
+        </Branch>
+        <Branch>
+          <P Name="ZOrder">23</P>
+          <P Name="Dst">424#in:1</P>
+        </Branch>
+      </Branch>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">24</P>
+      <P Name="Points">[0, -95]</P>
+      <P Name="Dst">359#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="Name">passive joint 1 + passive joint 2</P>
+    <P Name="ZOrder">25</P>
+    <P Name="Labels">[1, 0]</P>
+    <P Name="Src">422#out:1</P>
+    <P Name="Points">[112, 0]</P>
+    <Branch>
+      <P Name="ZOrder">256</P>
+      <P Name="Points">[0, -40; 207, 0]</P>
+      <Branch>
+        <P Name="ZOrder">27</P>
+        <P Name="Points">[0, -135]</P>
+        <P Name="Dst">341#in:1</P>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">28</P>
+        <P Name="Dst">342#in:1</P>
+      </Branch>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">29</P>
+      <P Name="Points">[0, 70]</P>
+      <Branch>
+        <P Name="ZOrder">30</P>
+        <P Name="Points">[0, 130]</P>
+        <P Name="Dst">344#in:1</P>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">31</P>
+        <P Name="Dst">343#in:1</P>
+      </Branch>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="Name">X end effector from Base</P>
+    <P Name="ZOrder">32</P>
+    <P Name="Labels">[1, 1]</P>
+    <P Name="Src">337#out:1</P>
+    <P Name="Dst">419#in:2</P>
+  </Line>
+  <Line>
+    <P Name="Name">Y end effector from Base</P>
+    <P Name="ZOrder">33</P>
+    <P Name="Labels">[1, 1]</P>
+    <P Name="Src">338#out:1</P>
+    <P Name="Dst">420#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">34</P>
+    <P Name="Src">341#out:1</P>
+    <P Name="Dst">355#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">35</P>
+    <P Name="Src">342#out:1</P>
+    <P Name="Dst">356#in:2</P>
+  </Line>
+  <Line>
+    <P Name="Name">Px error effect on theta
+(Px component in direction perpendicular to motor 2 shaft)</P>
+    <P Name="ZOrder">36</P>
+    <P Name="Labels">[1, 1]</P>
+    <P Name="Src">356#out:1</P>
+    <P Name="Dst">350#in:1</P>
+  </Line>
+  <Line>
+    <P Name="Name">Px error effect on rho
+(Px component in direction perpendicular to motor 1 shaft)</P>
+    <P Name="ZOrder">37</P>
+    <P Name="Labels">[1, 1]</P>
+    <P Name="Src">355#out:1</P>
+    <P Name="Dst">351#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">38</P>
+    <P Name="Src">424#out:1</P>
+    <P Name="Points">[100, 0; 0, 45]</P>
+    <P Name="Dst">356#in:1</P>
+  </Line>
+  <Line>
+    <P Name="Name">Py error effect on theta
+(Py component in direction perpendicular to motor 2 shaft)</P>
+    <P Name="ZOrder">39</P>
+    <P Name="Labels">[1, 1]</P>
+    <P Name="Src">358#out:1</P>
+    <P Name="Dst">354#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">40</P>
+    <P Name="Src">343#out:1</P>
+    <P Name="Dst">357#in:1</P>
+  </Line>
+  <Line>
+    <P Name="Name">Py error effect on rho
+(Py component in direction perpendicular to motor 1 shaft)</P>
+    <P Name="ZOrder">41</P>
+    <P Name="Labels">[2, 1]</P>
+    <P Name="Src">357#out:1</P>
+    <P Name="Points">[133, 0; 0, 5]</P>
+    <P Name="Dst">353#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">42</P>
+    <P Name="Src">344#out:1</P>
+    <P Name="Dst">358#in:2</P>
+  </Line>
+  <Line>
+    <P Name="Name">X Capsule from Base</P>
+    <P Name="ZOrder">45</P>
+    <P Name="Labels">[1, 1]</P>
+    <P Name="Src">339#out:1</P>
+    <P Name="Dst">419#in:1</P>
+  </Line>
+  <Line>
+    <P Name="Name">Y capsule from Base</P>
+    <P Name="ZOrder">46</P>
+    <P Name="Labels">[1, 1]</P>
+    <P Name="Src">340#out:1</P>
+    <P Name="Dst">420#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">65</P>
+    <P Name="Src">536#out:1</P>
+    <P Name="Dst">422#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">66</P>
+    <P Name="Src">537#out:1</P>
+    <P Name="Points">[45, 0]</P>
+    <P Name="Dst">422#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">250</P>
+    <P Name="Src">347#out:1</P>
+    <P Name="Points">[23, 0; 0, -5]</P>
+    <P Name="Dst">710#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">251</P>
+    <P Name="Src">348#out:1</P>
+    <P Name="Dst">710#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">252</P>
+    <P Name="Src">345#out:1</P>
+    <P Name="Points">[78, 0; 0, -35]</P>
+    <P Name="Dst">710#in:3</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">253</P>
+    <P Name="Src">346#out:1</P>
+    <P Name="Points">[97, 0; 0, -30]</P>
+    <P Name="Dst">710#in:4</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">254</P>
+    <P Name="Src">710#out:1</P>
+    <P Name="Dst">425#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">255</P>
+    <P Name="Src">710#out:2</P>
+    <P Name="Dst">426#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">283</P>
+    <P Name="Src">710#out:3</P>
+    <P Name="Dst">2797#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">284</P>
+    <P Name="Src">710#out:4</P>
+    <P Name="Dst">2798#in:1</P>
+  </Line>
+  <Annotation SID="428">
+    <P Name="Name">Py error to theta and rho</P>
+    <P Name="Position">[368, 192, 1078, 407]</P>
+    <P Name="InternalMargins">[0, 0, 0, 0]</P>
+    <P Name="FixedHeight">on</P>
+    <P Name="FixedWidth">on</P>
+    <P Name="ForegroundColor">[0.901961, 0.901961, 1.000000]</P>
+    <P Name="BackgroundColor">[0.901961, 0.901961, 1.000000]</P>
+    <P Name="DropShadow">on</P>
+    <P Name="AnnotationType">area_annotation</P>
+    <P Name="ZOrder">166</P>
+    <P Name="FontSize">12</P>
+  </Annotation>
+  <Annotation SID="427">
+    <P Name="Name">Px error to theta and rho</P>
+    <P Name="Position">[370, -25, 1076, 170]</P>
+    <P Name="InternalMargins">[0, 0, 0, 0]</P>
+    <P Name="FixedHeight">on</P>
+    <P Name="FixedWidth">on</P>
+    <P Name="ForegroundColor">[0.901961, 0.901961, 1.000000]</P>
+    <P Name="BackgroundColor">[0.901961, 0.901961, 1.000000]</P>
+    <P Name="DropShadow">on</P>
+    <P Name="AnnotationType">area_annotation</P>
+    <P Name="ZOrder">165</P>
+    <P Name="FontSize">12</P>
+  </Annotation>
+</System>

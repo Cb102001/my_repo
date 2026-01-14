@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<System>
+  <P Name="Location">[-1, -8, 1921, 1033]</P>
+  <P Name="ZoomFactor">125</P>
+  <Block BlockType="Inport" Name="Perror_theta" SID="604">
+    <P Name="Position">[-130, 113, -100, 127]</P>
+    <P Name="ZOrder">20296</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="PropagatedSignals">Perror effect on theta</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Abs" Name="Abs" SID="605">
+    <P Name="Position">[-45, 105, -15, 135]</P>
+    <P Name="ZOrder">20292</P>
+    <P Name="SaturateOnIntegerOverflow">off</P>
+  </Block>
+  <Block BlockType="Clock" Name="Clock" SID="606">
+    <P Name="Position">[130, 40, 150, 60]</P>
+    <P Name="ZOrder">20277</P>
+  </Block>
+  <Block BlockType="Constant" Name="Constant" SID="607">
+    <P Name="Position">[60, 160, 90, 190]</P>
+    <P Name="ZOrder">20291</P>
+    <P Name="Value">40</P>
+  </Block>
+  <Block BlockType="Constant" Name="Constant1" SID="608">
+    <P Name="Position">[15, 155, 45, 185]</P>
+    <P Name="ZOrder">20294</P>
+    <P Name="Value">20</P>
+  </Block>
+  <Block BlockType="Product" Name="Divide" SID="609">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[190, 16, 230, 154]</P>
+    <P Name="ZOrder">20282</P>
+    <P Name="Inputs">**</P>
+  </Block>
+  <Block BlockType="Gain" Name="Gain" SID="610">
+    <P Name="Position">[40, 100, 105, 140]</P>
+    <P Name="ZOrder">20289</P>
+    <P Name="Gain">-1</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope" SID="611">
+    <PortCounts in="1"/>
+    <P Name="Position">[300, 299, 330, 331]</P>
+    <P Name="ZOrder">20293</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData1&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-1.25&apos;,&apos;MaxYLimReal&apos;,&apos;1.25&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.25&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;Trigonometric Function&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-1.25&apos;,&apos;MaxYLimReal&apos;,&apos;1.25&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.25&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true,&apos;PreviousAutoscale&apos;,&apos;XY&apos;),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2018a&apos;)),&apos;Version&apos;,&apos;2018a&apos;,&apos;Position&apos;,[1337 480 560 420])</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Sum" Name="Sum" SID="612">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[130, 110, 150, 130]</P>
+    <P Name="ZOrder">20290</P>
+    <P Name="ShowName">off</P>
+    <P Name="Inputs">|++</P>
+  </Block>
+  <Block BlockType="Trigonometry" Name="Trigonometric&#xA;Function" SID="613">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[325, 70, 355, 100]</P>
+    <P Name="ZOrder">20273</P>
+    <P Name="OutputSignalType">real</P>
+  </Block>
+  <Block BlockType="Outport" Name="Out1" SID="614">
+    <P Name="Position">[405, 188, 435, 202]</P>
+    <P Name="ZOrder">20287</P>
+    <P Name="VectorParamsAs1DForOutWhenUnconnected">off</P>
+  </Block>
+  <Line>
+    <P Name="ZOrder">1</P>
+    <P Name="Src">613#out:1</P>
+    <P Name="Points">[10, 0; 0, 100]</P>
+    <Branch>
+      <P Name="ZOrder">2</P>
+      <P Name="Points">[-84, 0; 0, 130]</P>
+      <P Name="Dst">611#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">3</P>
+      <P Name="Points">[0, 10]</P>
+      <P Name="Dst">614#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">4</P>
+    <P Name="Src">612#out:1</P>
+    <P Name="Dst">609#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">5</P>
+    <P Name="Src">604#out:1</P>
+    <P Name="Dst">605#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">6</P>
+    <P Name="Src">609#out:1</P>
+    <P Name="Dst">613#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">7</P>
+    <P Name="Src">606#out:1</P>
+    <P Name="Dst">609#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">8</P>
+    <P Name="Src">610#out:1</P>
+    <P Name="Dst">612#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">9</P>
+    <P Name="Src">607#out:1</P>
+    <P Name="Points">[45, 0]</P>
+    <P Name="Dst">612#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">10</P>
+    <P Name="Src">605#out:1</P>
+    <P Name="Dst">610#in:1</P>
+  </Line>
+  <Annotation SID="616">
+    <P Name="Name">Perror= 800     frequency of oscillation= 2 hz
+Perror=0          frequency of oscillation= 20 hz</P>
+    <P Name="Position">[-30, 199, 173, 227]</P>
+    <P Name="InternalMargins">[0, 0, 0, 0]</P>
+    <P Name="ZOrder">-1</P>
+  </Annotation>
+  <Annotation SID="615">
+    <P Name="Name">Perror= 20     frequency of oscillation= 20 hz
+Perror=0          frequency of oscillation= 40 hz</P>
+    <P Name="Position">[-30, 244, 173, 272]</P>
+    <P Name="InternalMargins">[0, 0, 0, 0]</P>
+    <P Name="ZOrder">-2</P>
+  </Annotation>
+</System>

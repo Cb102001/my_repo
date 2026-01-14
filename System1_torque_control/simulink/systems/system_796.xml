@@ -1,0 +1,2303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<System>
+  <P Name="Location">[-1, -8, 1921, 1033]</P>
+  <P Name="ZoomFactor">50</P>
+  <Block BlockType="Reference" Name="Gimbal Joint1" SID="797">
+    <PortCounts lconn="3" rconn="1"/>
+    <P Name="Position">[1295, 535, 1335, 575]</P>
+    <P Name="ZOrder">20521</P>
+    <P Name="Commented">on</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Joints/Gimbal Joint</P>
+    <P Name="SourceType">Gimbal Joint</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="JointMode">Normal</P>
+      <P Name="SenseConstraintForce">off</P>
+      <P Name="SenseConstraintForceX">off</P>
+      <P Name="SenseConstraintForceY">off</P>
+      <P Name="SenseConstraintForceZ">off</P>
+      <P Name="SenseConstraintTorque">off</P>
+      <P Name="SenseConstraintTorqueX">off</P>
+      <P Name="SenseConstraintTorqueY">off</P>
+      <P Name="SenseConstraintTorqueZ">off</P>
+      <P Name="SenseTotalForce">off</P>
+      <P Name="SenseTotalForceX">off</P>
+      <P Name="SenseTotalForceY">off</P>
+      <P Name="SenseTotalForceZ">off</P>
+      <P Name="SenseTotalTorque">off</P>
+      <P Name="SenseTotalTorqueX">off</P>
+      <P Name="SenseTotalTorqueY">off</P>
+      <P Name="SenseTotalTorqueZ">off</P>
+      <P Name="CompositeWrenchDir">FollowerOnBase</P>
+      <P Name="CompositeWrenchFrame">BaseFrame</P>
+      <P Name="RxEquilibriumPosition">0</P>
+      <P Name="RxEquilibriumPositionUnits">deg</P>
+      <P Name="RxEquilibriumPosition_conf">compiletime</P>
+      <P Name="RxSpringStiffness">0</P>
+      <P Name="RxSpringStiffnessUnits">N*m/deg</P>
+      <P Name="RxSpringStiffness_conf">compiletime</P>
+      <P Name="RxDampingCoefficient">0</P>
+      <P Name="RxDampingCoefficientUnits">N*m/(deg/s)</P>
+      <P Name="RxDampingCoefficient_conf">compiletime</P>
+      <P Name="RxTorqueActuationMode">ComputedTorque</P>
+      <P Name="RxMotionActuationMode">InputMotion</P>
+      <P Name="RxSensePosition">off</P>
+      <P Name="RxSenseVelocity">off</P>
+      <P Name="RxSenseAcceleration">off</P>
+      <P Name="RxSenseTorqueForce">off</P>
+      <P Name="RxSenseLowerLimitTorqueForce">off</P>
+      <P Name="RxSenseUpperLimitTorqueForce">off</P>
+      <P Name="RxLowerLimitSpecify">off</P>
+      <P Name="RxLowerLimitBound">-90</P>
+      <P Name="RxLowerLimitBoundUnits">deg</P>
+      <P Name="RxLowerLimitBound_conf">compiletime</P>
+      <P Name="RxLowerLimitStiffness">1e4</P>
+      <P Name="RxLowerLimitStiffnessUnits">N*m/deg</P>
+      <P Name="RxLowerLimitStiffness_conf">compiletime</P>
+      <P Name="RxLowerLimitDamping">10</P>
+      <P Name="RxLowerLimitDampingUnits">N*m/(deg/s)</P>
+      <P Name="RxLowerLimitDamping_conf">compiletime</P>
+      <P Name="RxLowerLimitTransitionRegionWidth">0.1</P>
+      <P Name="RxLowerLimitTransitionRegionWidthUnits">deg</P>
+      <P Name="RxLowerLimitTransitionRegionWidth_conf">compiletime</P>
+      <P Name="RxUpperLimitSpecify">off</P>
+      <P Name="RxUpperLimitBound">90</P>
+      <P Name="RxUpperLimitBoundUnits">deg</P>
+      <P Name="RxUpperLimitBound_conf">compiletime</P>
+      <P Name="RxUpperLimitStiffness">1e4</P>
+      <P Name="RxUpperLimitStiffnessUnits">N*m/deg</P>
+      <P Name="RxUpperLimitStiffness_conf">compiletime</P>
+      <P Name="RxUpperLimitDamping">10</P>
+      <P Name="RxUpperLimitDampingUnits">N*m/(deg/s)</P>
+      <P Name="RxUpperLimitDamping_conf">compiletime</P>
+      <P Name="RxUpperLimitTransitionRegionWidth">0.1</P>
+      <P Name="RxUpperLimitTransitionRegionWidthUnits">deg</P>
+      <P Name="RxUpperLimitTransitionRegionWidth_conf">compiletime</P>
+      <P Name="RxPositionTargetSpecify">off</P>
+      <P Name="RxPositionTargetPriority">High</P>
+      <P Name="RxPositionTargetValue">0</P>
+      <P Name="RxPositionTargetValueUnits">deg</P>
+      <P Name="RxPositionTargetValue_conf">compiletime</P>
+      <P Name="RxVelocityTargetSpecify">off</P>
+      <P Name="RxVelocityTargetPriority">High</P>
+      <P Name="RxVelocityTargetValue">0</P>
+      <P Name="RxVelocityTargetValueUnits">deg/s</P>
+      <P Name="RxVelocityTargetValue_conf">compiletime</P>
+      <P Name="RyEquilibriumPosition">0</P>
+      <P Name="RyEquilibriumPositionUnits">deg</P>
+      <P Name="RyEquilibriumPosition_conf">compiletime</P>
+      <P Name="RySpringStiffness">0</P>
+      <P Name="RySpringStiffnessUnits">N*m/deg</P>
+      <P Name="RySpringStiffness_conf">compiletime</P>
+      <P Name="RyDampingCoefficient">0</P>
+      <P Name="RyDampingCoefficientUnits">N*m/(deg/s)</P>
+      <P Name="RyDampingCoefficient_conf">compiletime</P>
+      <P Name="RyTorqueActuationMode">ComputedTorque</P>
+      <P Name="RyMotionActuationMode">InputMotion</P>
+      <P Name="RySensePosition">off</P>
+      <P Name="RySenseVelocity">off</P>
+      <P Name="RySenseAcceleration">off</P>
+      <P Name="RySenseTorqueForce">off</P>
+      <P Name="RySenseLowerLimitTorqueForce">off</P>
+      <P Name="RySenseUpperLimitTorqueForce">off</P>
+      <P Name="RyLowerLimitSpecify">off</P>
+      <P Name="RyLowerLimitBound">-90</P>
+      <P Name="RyLowerLimitBoundUnits">deg</P>
+      <P Name="RyLowerLimitBound_conf">compiletime</P>
+      <P Name="RyLowerLimitStiffness">1e4</P>
+      <P Name="RyLowerLimitStiffnessUnits">N*m/deg</P>
+      <P Name="RyLowerLimitStiffness_conf">compiletime</P>
+      <P Name="RyLowerLimitDamping">10</P>
+      <P Name="RyLowerLimitDampingUnits">N*m/(deg/s)</P>
+      <P Name="RyLowerLimitDamping_conf">compiletime</P>
+      <P Name="RyLowerLimitTransitionRegionWidth">0.1</P>
+      <P Name="RyLowerLimitTransitionRegionWidthUnits">deg</P>
+      <P Name="RyLowerLimitTransitionRegionWidth_conf">compiletime</P>
+      <P Name="RyUpperLimitSpecify">off</P>
+      <P Name="RyUpperLimitBound">90</P>
+      <P Name="RyUpperLimitBoundUnits">deg</P>
+      <P Name="RyUpperLimitBound_conf">compiletime</P>
+      <P Name="RyUpperLimitStiffness">1e4</P>
+      <P Name="RyUpperLimitStiffnessUnits">N*m/deg</P>
+      <P Name="RyUpperLimitStiffness_conf">compiletime</P>
+      <P Name="RyUpperLimitDamping">10</P>
+      <P Name="RyUpperLimitDampingUnits">N*m/(deg/s)</P>
+      <P Name="RyUpperLimitDamping_conf">compiletime</P>
+      <P Name="RyUpperLimitTransitionRegionWidth">0.1</P>
+      <P Name="RyUpperLimitTransitionRegionWidthUnits">deg</P>
+      <P Name="RyUpperLimitTransitionRegionWidth_conf">compiletime</P>
+      <P Name="RyPositionTargetSpecify">off</P>
+      <P Name="RyPositionTargetPriority">High</P>
+      <P Name="RyPositionTargetValue">0</P>
+      <P Name="RyPositionTargetValueUnits">deg</P>
+      <P Name="RyPositionTargetValue_conf">compiletime</P>
+      <P Name="RyVelocityTargetSpecify">off</P>
+      <P Name="RyVelocityTargetPriority">High</P>
+      <P Name="RyVelocityTargetValue">0</P>
+      <P Name="RyVelocityTargetValueUnits">deg/s</P>
+      <P Name="RyVelocityTargetValue_conf">compiletime</P>
+      <P Name="RzEquilibriumPosition">0</P>
+      <P Name="RzEquilibriumPositionUnits">deg</P>
+      <P Name="RzEquilibriumPosition_conf">compiletime</P>
+      <P Name="RzSpringStiffness">0</P>
+      <P Name="RzSpringStiffnessUnits">N*m/deg</P>
+      <P Name="RzSpringStiffness_conf">compiletime</P>
+      <P Name="RzDampingCoefficient">0</P>
+      <P Name="RzDampingCoefficientUnits">N*m/(deg/s)</P>
+      <P Name="RzDampingCoefficient_conf">compiletime</P>
+      <P Name="RzTorqueActuationMode">NoTorque</P>
+      <P Name="RzMotionActuationMode">ComputedMotion</P>
+      <P Name="RzSensePosition">off</P>
+      <P Name="RzSenseVelocity">off</P>
+      <P Name="RzSenseAcceleration">off</P>
+      <P Name="RzSenseTorqueForce">off</P>
+      <P Name="RzSenseLowerLimitTorqueForce">off</P>
+      <P Name="RzSenseUpperLimitTorqueForce">off</P>
+      <P Name="RzLowerLimitSpecify">off</P>
+      <P Name="RzLowerLimitBound">-90</P>
+      <P Name="RzLowerLimitBoundUnits">deg</P>
+      <P Name="RzLowerLimitBound_conf">compiletime</P>
+      <P Name="RzLowerLimitStiffness">1e4</P>
+      <P Name="RzLowerLimitStiffnessUnits">N*m/deg</P>
+      <P Name="RzLowerLimitStiffness_conf">compiletime</P>
+      <P Name="RzLowerLimitDamping">10</P>
+      <P Name="RzLowerLimitDampingUnits">N*m/(deg/s)</P>
+      <P Name="RzLowerLimitDamping_conf">compiletime</P>
+      <P Name="RzLowerLimitTransitionRegionWidth">0.1</P>
+      <P Name="RzLowerLimitTransitionRegionWidthUnits">deg</P>
+      <P Name="RzLowerLimitTransitionRegionWidth_conf">compiletime</P>
+      <P Name="RzUpperLimitSpecify">off</P>
+      <P Name="RzUpperLimitBound">90</P>
+      <P Name="RzUpperLimitBoundUnits">deg</P>
+      <P Name="RzUpperLimitBound_conf">compiletime</P>
+      <P Name="RzUpperLimitStiffness">1e4</P>
+      <P Name="RzUpperLimitStiffnessUnits">N*m/deg</P>
+      <P Name="RzUpperLimitStiffness_conf">compiletime</P>
+      <P Name="RzUpperLimitDamping">10</P>
+      <P Name="RzUpperLimitDampingUnits">N*m/(deg/s)</P>
+      <P Name="RzUpperLimitDamping_conf">compiletime</P>
+      <P Name="RzUpperLimitTransitionRegionWidth">0.1</P>
+      <P Name="RzUpperLimitTransitionRegionWidthUnits">deg</P>
+      <P Name="RzUpperLimitTransitionRegionWidth_conf">compiletime</P>
+      <P Name="RzPositionTargetSpecify">on</P>
+      <P Name="RzPositionTargetPriority">High</P>
+      <P Name="RzPositionTargetValue">0</P>
+      <P Name="RzPositionTargetValueUnits">deg</P>
+      <P Name="RzPositionTargetValue_conf">compiletime</P>
+      <P Name="RzVelocityTargetSpecify">off</P>
+      <P Name="RzVelocityTargetPriority">High</P>
+      <P Name="RzVelocityTargetValue">0</P>
+      <P Name="RzVelocityTargetValueUnits">deg/s</P>
+      <P Name="RzVelocityTargetValue_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Measure tilting angle of joystick" SID="798">
+    <PortCounts lconn="1" rconn="4"/>
+    <P Name="Position">[1420, 780, 1460, 820]</P>
+    <P Name="ZOrder">20533</P>
+    <P Name="BackgroundColor">lightBlue</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Frames and
+Transforms/Transform
+Sensor</P>
+    <P Name="SourceType">Transform
+Sensor</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="MeasurementFrame">World</P>
+      <P Name="RotationSequence">ZXY</P>
+      <P Name="SenseAngle">on</P>
+      <P Name="SenseAxis">on</P>
+      <P Name="SenseQ">off</P>
+      <P Name="SenseR">off</P>
+      <P Name="SenseRotationSequence">on</P>
+      <P Name="SenseOmegaX">off</P>
+      <P Name="SenseOmegaY">off</P>
+      <P Name="SenseOmegaZ">off</P>
+      <P Name="SenseOmega">off</P>
+      <P Name="SenseQDot">off</P>
+      <P Name="SenseRDot">off</P>
+      <P Name="SenseRotationSequenceDot">off</P>
+      <P Name="SenseAlphaX">off</P>
+      <P Name="SenseAlphaY">off</P>
+      <P Name="SenseAlphaZ">off</P>
+      <P Name="SenseAlpha">off</P>
+      <P Name="SenseQDDot">off</P>
+      <P Name="SenseRDDot">off</P>
+      <P Name="SenseX">off</P>
+      <P Name="SenseY">off</P>
+      <P Name="SenseZ">off</P>
+      <P Name="SenseXYZ">off</P>
+      <P Name="SenseRad">off</P>
+      <P Name="SenseAzim">off</P>
+      <P Name="SenseDist">off</P>
+      <P Name="SenseInc">off</P>
+      <P Name="SenseXDot">off</P>
+      <P Name="SenseYDot">off</P>
+      <P Name="SenseZDot">off</P>
+      <P Name="SenseXYZDot">off</P>
+      <P Name="SenseRadDot">off</P>
+      <P Name="SenseAzimDot">off</P>
+      <P Name="SenseDistDot">off</P>
+      <P Name="SenseIncDot">off</P>
+      <P Name="SenseXDDot">off</P>
+      <P Name="SenseYDDot">off</P>
+      <P Name="SenseZDDot">off</P>
+      <P Name="SenseXYZDDot">off</P>
+      <P Name="SenseRadDDot">off</P>
+      <P Name="SenseAzimDDot">off</P>
+      <P Name="SenseDistDDot">off</P>
+      <P Name="SenseIncDDot">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Motor 2 inertia" SID="799">
+    <PortCounts rconn="1"/>
+    <P Name="Position">[150, 650, 190, 690]</P>
+    <P Name="ZOrder">9113</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="NameLocation">right</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Body Elements/Inertia</P>
+    <P Name="SourceType">Inertia</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="InertiaType">Custom</P>
+      <P Name="Mass">142</P>
+      <P Name="MassUnits">g</P>
+      <P Name="Mass_conf">compiletime</P>
+      <P Name="CenterOfMass">[0 0 0]</P>
+      <P Name="CenterOfMassUnits">m</P>
+      <P Name="CenterOfMass_conf">compiletime</P>
+      <P Name="MomentsOfInertia">[69 69 69]</P>
+      <P Name="MomentsOfInertiaUnits">g*cm^2</P>
+      <P Name="MomentsOfInertia_conf">compiletime</P>
+      <P Name="ProductsOfInertia">[0 0 0]</P>
+      <P Name="ProductsOfInertiaUnits">kg*m^2</P>
+      <P Name="ProductsOfInertia_conf">compiletime</P>
+      <P Name="GraphicType">None</P>
+      <P Name="MarkerShape">Inertia</P>
+      <P Name="MarkerSize">20</P>
+      <P Name="MarkerSize_conf">compiletime</P>
+      <P Name="GraphicVisPropType">SimpleVisualProperties</P>
+      <P Name="GraphicDiffuseColor">[0.5 0.5 0.5]</P>
+      <P Name="GraphicDiffuseColor_conf">compiletime</P>
+      <P Name="GraphicSpecularColor">[0.5 0.5 0.5 1.0]</P>
+      <P Name="GraphicSpecularColor_conf">compiletime</P>
+      <P Name="GraphicAmbientColor">[0.15 0.15 0.15 1.0]</P>
+      <P Name="GraphicAmbientColor_conf">compiletime</P>
+      <P Name="GraphicEmissiveColor">[0.0 0.0 0.0 1.0]</P>
+      <P Name="GraphicEmissiveColor_conf">compiletime</P>
+      <P Name="GraphicShininess">75</P>
+      <P Name="GraphicShininess_conf">compiletime</P>
+      <P Name="GraphicOpacity">1.0</P>
+      <P Name="GraphicOpacity_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Motor1 inertia" SID="800">
+    <PortCounts rconn="1"/>
+    <P Name="Position">[150, 385, 190, 425]</P>
+    <P Name="ZOrder">9112</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="NameLocation">right</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Body Elements/Inertia</P>
+    <P Name="SourceType">Inertia</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="InertiaType">Custom</P>
+      <P Name="Mass">142</P>
+      <P Name="MassUnits">g</P>
+      <P Name="Mass_conf">compiletime</P>
+      <P Name="CenterOfMass">[0 0 0]</P>
+      <P Name="CenterOfMassUnits">m</P>
+      <P Name="CenterOfMass_conf">compiletime</P>
+      <P Name="MomentsOfInertia">[69 69 69]</P>
+      <P Name="MomentsOfInertiaUnits">g*cm^2</P>
+      <P Name="MomentsOfInertia_conf">compiletime</P>
+      <P Name="ProductsOfInertia">[0 0 0]</P>
+      <P Name="ProductsOfInertiaUnits">kg*m^2</P>
+      <P Name="ProductsOfInertia_conf">compiletime</P>
+      <P Name="GraphicType">None</P>
+      <P Name="MarkerShape">Inertia</P>
+      <P Name="MarkerSize">20</P>
+      <P Name="MarkerSize_conf">compiletime</P>
+      <P Name="GraphicVisPropType">SimpleVisualProperties</P>
+      <P Name="GraphicDiffuseColor">[0.5 0.5 0.5]</P>
+      <P Name="GraphicDiffuseColor_conf">compiletime</P>
+      <P Name="GraphicSpecularColor">[0.5 0.5 0.5 1.0]</P>
+      <P Name="GraphicSpecularColor_conf">compiletime</P>
+      <P Name="GraphicAmbientColor">[0.15 0.15 0.15 1.0]</P>
+      <P Name="GraphicAmbientColor_conf">compiletime</P>
+      <P Name="GraphicEmissiveColor">[0.0 0.0 0.0 1.0]</P>
+      <P Name="GraphicEmissiveColor_conf">compiletime</P>
+      <P Name="GraphicShininess">75</P>
+      <P Name="GraphicShininess_conf">compiletime</P>
+      <P Name="GraphicOpacity">1.0</P>
+      <P Name="GraphicOpacity_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter" SID="801">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[1500, 717, 1515, 733]</P>
+    <P Name="ZOrder">20528</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter10" SID="802">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[1500, 837, 1515, 853]</P>
+    <P Name="ZOrder">20539</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter15" SID="803">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[1185, 1277, 1200, 1293]</P>
+    <P Name="ZOrder">20496</P>
+    <P Name="Commented">on</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter16" SID="804">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[1185, 1187, 1200, 1203]</P>
+    <P Name="ZOrder">20490</P>
+    <P Name="Commented">on</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter17" SID="805">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[1185, 1212, 1200, 1228]</P>
+    <P Name="ZOrder">20492</P>
+    <P Name="Commented">on</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter18" SID="806">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[1185, 1242, 1200, 1258]</P>
+    <P Name="ZOrder">20494</P>
+    <P Name="Commented">on</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter19" SID="807">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[325, 402, 340, 418]</P>
+    <P Name="ZOrder">20504</P>
+    <P Name="Commented">on</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter2" SID="808">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[455, 492, 470, 508]</P>
+    <P Name="ZOrder">20510</P>
+    <P Name="Commented">on</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter20" SID="809">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[325, 412, 340, 428]</P>
+    <P Name="ZOrder">20506</P>
+    <P Name="Commented">on</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter21" SID="810">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[325, 422, 340, 438]</P>
+    <P Name="ZOrder">20507</P>
+    <P Name="Commented">on</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter22" SID="811">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[325, 432, 340, 448]</P>
+    <P Name="ZOrder">20508</P>
+    <P Name="Commented">on</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter3" SID="812">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[455, 502, 470, 518]</P>
+    <P Name="ZOrder">20511</P>
+    <P Name="Commented">on</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter4" SID="813">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[455, 512, 470, 528]</P>
+    <P Name="ZOrder">20512</P>
+    <P Name="Commented">on</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter5" SID="814">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[455, 522, 470, 538]</P>
+    <P Name="ZOrder">20513</P>
+    <P Name="Commented">on</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter6" SID="815">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[1500, 732, 1515, 748]</P>
+    <P Name="ZOrder">20529</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter7" SID="816">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[1500, 792, 1515, 808]</P>
+    <P Name="ZOrder">20534</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter8" SID="817">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[1500, 807, 1515, 823]</P>
+    <P Name="ZOrder">20535</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">inherit</P>
+      <P Name="Unit">inherit</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Revolute-udown-out2" SID="818">
+    <PortCounts lconn="2" rconn="2"/>
+    <P Name="Position">[915, 320, 955, 360]</P>
+    <P Name="ZOrder">825</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Joints/Revolute Joint</P>
+    <P Name="SourceType">Revolute Joint</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="JointMode">Normal</P>
+      <P Name="SenseConstraintForce">off</P>
+      <P Name="SenseConstraintForceX">off</P>
+      <P Name="SenseConstraintForceY">off</P>
+      <P Name="SenseConstraintForceZ">off</P>
+      <P Name="SenseConstraintTorque">off</P>
+      <P Name="SenseConstraintTorqueX">off</P>
+      <P Name="SenseConstraintTorqueY">off</P>
+      <P Name="SenseConstraintTorqueZ">off</P>
+      <P Name="SenseTotalForce">off</P>
+      <P Name="SenseTotalForceX">off</P>
+      <P Name="SenseTotalForceY">off</P>
+      <P Name="SenseTotalForceZ">off</P>
+      <P Name="SenseTotalTorque">off</P>
+      <P Name="SenseTotalTorqueX">off</P>
+      <P Name="SenseTotalTorqueY">off</P>
+      <P Name="SenseTotalTorqueZ">off</P>
+      <P Name="CompositeWrenchDir">FollowerOnBase</P>
+      <P Name="CompositeWrenchFrame">BaseFrame</P>
+      <P Name="EquilibriumPosition">0</P>
+      <P Name="EquilibriumPositionUnits">rad</P>
+      <P Name="EquilibriumPosition_conf">compiletime</P>
+      <P Name="SpringStiffness">0.1</P>
+      <P Name="SpringStiffnessUnits">N*m/rad</P>
+      <P Name="SpringStiffness_conf">compiletime</P>
+      <P Name="DampingCoefficient">0.01</P>
+      <P Name="DampingCoefficientUnits">N*m/(rad/s)</P>
+      <P Name="DampingCoefficient_conf">compiletime</P>
+      <P Name="TorqueActuationMode">ComputedTorque</P>
+      <P Name="MotionActuationMode">InputMotion</P>
+      <P Name="SensePosition">on</P>
+      <P Name="SenseVelocity">off</P>
+      <P Name="SenseAcceleration">off</P>
+      <P Name="SenseTorqueForce">off</P>
+      <P Name="SenseLowerLimitTorqueForce">off</P>
+      <P Name="SenseUpperLimitTorqueForce">off</P>
+      <P Name="LowerLimitSpecify">off</P>
+      <P Name="LowerLimitBound">-90</P>
+      <P Name="LowerLimitBoundUnits">deg</P>
+      <P Name="LowerLimitBound_conf">compiletime</P>
+      <P Name="LowerLimitStiffness">1e4</P>
+      <P Name="LowerLimitStiffnessUnits">N*m/deg</P>
+      <P Name="LowerLimitStiffness_conf">compiletime</P>
+      <P Name="LowerLimitDamping">10</P>
+      <P Name="LowerLimitDampingUnits">N*m/(deg/s)</P>
+      <P Name="LowerLimitDamping_conf">compiletime</P>
+      <P Name="LowerLimitTransitionRegionWidth">0.1</P>
+      <P Name="LowerLimitTransitionRegionWidthUnits">deg</P>
+      <P Name="LowerLimitTransitionRegionWidth_conf">compiletime</P>
+      <P Name="UpperLimitSpecify">off</P>
+      <P Name="UpperLimitBound">90</P>
+      <P Name="UpperLimitBoundUnits">deg</P>
+      <P Name="UpperLimitBound_conf">compiletime</P>
+      <P Name="UpperLimitStiffness">1e4</P>
+      <P Name="UpperLimitStiffnessUnits">N*m/deg</P>
+      <P Name="UpperLimitStiffness_conf">compiletime</P>
+      <P Name="UpperLimitDamping">10</P>
+      <P Name="UpperLimitDampingUnits">N*m/(deg/s)</P>
+      <P Name="UpperLimitDamping_conf">compiletime</P>
+      <P Name="UpperLimitTransitionRegionWidth">0.1</P>
+      <P Name="UpperLimitTransitionRegionWidthUnits">deg</P>
+      <P Name="UpperLimitTransitionRegionWidth_conf">compiletime</P>
+      <P Name="PositionTargetSpecify">on</P>
+      <P Name="PositionTargetPriority">Low</P>
+      <P Name="PositionTargetValue">0</P>
+      <P Name="PositionTargetValueUnits">deg</P>
+      <P Name="PositionTargetValue_conf">compiletime</P>
+      <P Name="VelocityTargetSpecify">off</P>
+      <P Name="VelocityTargetPriority">High</P>
+      <P Name="VelocityTargetValue">0</P>
+      <P Name="VelocityTargetValueUnits">deg/s</P>
+      <P Name="VelocityTargetValue_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Revolute-uup-in2" SID="819">
+    <PortCounts lconn="2" rconn="2"/>
+    <P Name="Position">[915, 480, 955, 520]</P>
+    <P Name="ZOrder">826</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Joints/Revolute Joint</P>
+    <P Name="SourceType">Revolute Joint</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="JointMode">Normal</P>
+      <P Name="SenseConstraintForce">off</P>
+      <P Name="SenseConstraintForceX">off</P>
+      <P Name="SenseConstraintForceY">off</P>
+      <P Name="SenseConstraintForceZ">off</P>
+      <P Name="SenseConstraintTorque">off</P>
+      <P Name="SenseConstraintTorqueX">off</P>
+      <P Name="SenseConstraintTorqueY">off</P>
+      <P Name="SenseConstraintTorqueZ">off</P>
+      <P Name="SenseTotalForce">off</P>
+      <P Name="SenseTotalForceX">off</P>
+      <P Name="SenseTotalForceY">off</P>
+      <P Name="SenseTotalForceZ">off</P>
+      <P Name="SenseTotalTorque">off</P>
+      <P Name="SenseTotalTorqueX">off</P>
+      <P Name="SenseTotalTorqueY">off</P>
+      <P Name="SenseTotalTorqueZ">off</P>
+      <P Name="CompositeWrenchDir">FollowerOnBase</P>
+      <P Name="CompositeWrenchFrame">BaseFrame</P>
+      <P Name="EquilibriumPosition">0</P>
+      <P Name="EquilibriumPositionUnits">rad</P>
+      <P Name="EquilibriumPosition_conf">compiletime</P>
+      <P Name="SpringStiffness">0.1</P>
+      <P Name="SpringStiffnessUnits">N*m/rad</P>
+      <P Name="SpringStiffness_conf">compiletime</P>
+      <P Name="DampingCoefficient">0.01</P>
+      <P Name="DampingCoefficientUnits">N*m/(rad/s)</P>
+      <P Name="DampingCoefficient_conf">compiletime</P>
+      <P Name="TorqueActuationMode">ComputedTorque</P>
+      <P Name="MotionActuationMode">InputMotion</P>
+      <P Name="SensePosition">on</P>
+      <P Name="SenseVelocity">off</P>
+      <P Name="SenseAcceleration">off</P>
+      <P Name="SenseTorqueForce">off</P>
+      <P Name="SenseLowerLimitTorqueForce">off</P>
+      <P Name="SenseUpperLimitTorqueForce">off</P>
+      <P Name="LowerLimitSpecify">off</P>
+      <P Name="LowerLimitBound">-90</P>
+      <P Name="LowerLimitBoundUnits">deg</P>
+      <P Name="LowerLimitBound_conf">compiletime</P>
+      <P Name="LowerLimitStiffness">1e4</P>
+      <P Name="LowerLimitStiffnessUnits">N*m/deg</P>
+      <P Name="LowerLimitStiffness_conf">compiletime</P>
+      <P Name="LowerLimitDamping">10</P>
+      <P Name="LowerLimitDampingUnits">N*m/(deg/s)</P>
+      <P Name="LowerLimitDamping_conf">compiletime</P>
+      <P Name="LowerLimitTransitionRegionWidth">0.1</P>
+      <P Name="LowerLimitTransitionRegionWidthUnits">deg</P>
+      <P Name="LowerLimitTransitionRegionWidth_conf">compiletime</P>
+      <P Name="UpperLimitSpecify">off</P>
+      <P Name="UpperLimitBound">90</P>
+      <P Name="UpperLimitBoundUnits">deg</P>
+      <P Name="UpperLimitBound_conf">compiletime</P>
+      <P Name="UpperLimitStiffness">1e4</P>
+      <P Name="UpperLimitStiffnessUnits">N*m/deg</P>
+      <P Name="UpperLimitStiffness_conf">compiletime</P>
+      <P Name="UpperLimitDamping">10</P>
+      <P Name="UpperLimitDampingUnits">N*m/(deg/s)</P>
+      <P Name="UpperLimitDamping_conf">compiletime</P>
+      <P Name="UpperLimitTransitionRegionWidth">0.1</P>
+      <P Name="UpperLimitTransitionRegionWidthUnits">deg</P>
+      <P Name="UpperLimitTransitionRegionWidth_conf">compiletime</P>
+      <P Name="PositionTargetSpecify">on</P>
+      <P Name="PositionTargetPriority">Low</P>
+      <P Name="PositionTargetValue">0</P>
+      <P Name="PositionTargetValueUnits">deg</P>
+      <P Name="PositionTargetValue_conf">compiletime</P>
+      <P Name="VelocityTargetSpecify">off</P>
+      <P Name="VelocityTargetPriority">High</P>
+      <P Name="VelocityTargetValue">0</P>
+      <P Name="VelocityTargetValueUnits">deg/s</P>
+      <P Name="VelocityTargetValue_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Rigid&#xA;Transform" SID="820">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[1445, 610, 1485, 650]</P>
+    <P Name="ZOrder">20525</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Frames and
+Transforms/Rigid
+Transform</P>
+    <P Name="SourceType">Rigid
+Transform</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="TranslationMethod">None</P>
+      <P Name="TranslationStandardOffset">0</P>
+      <P Name="TranslationStandardOffsetUnits">m</P>
+      <P Name="TranslationStandardOffset_conf">compiletime</P>
+      <P Name="TranslationStandardAxis">+Z</P>
+      <P Name="TranslationCartesianOffset">[0 0 0]</P>
+      <P Name="TranslationCartesianOffsetUnits">m</P>
+      <P Name="TranslationCartesianOffset_conf">compiletime</P>
+      <P Name="TranslationROffset">0</P>
+      <P Name="TranslationROffsetUnits">m</P>
+      <P Name="TranslationROffset_conf">compiletime</P>
+      <P Name="TranslationZOffset">0</P>
+      <P Name="TranslationZOffsetUnits">m</P>
+      <P Name="TranslationZOffset_conf">compiletime</P>
+      <P Name="TranslationThetaOffset">0</P>
+      <P Name="TranslationThetaOffsetUnits">deg</P>
+      <P Name="TranslationThetaOffset_conf">compiletime</P>
+      <P Name="RotationMethod">StandardAxis</P>
+      <P Name="RotationAngleUnits">deg</P>
+      <P Name="RotationStandardAxis">+X</P>
+      <P Name="RotationAngle">180</P>
+      <P Name="RotationAngle_conf">compiletime</P>
+      <P Name="RotationArbitraryAxis">[0 0 1]</P>
+      <P Name="RotationArbitraryAxis_conf">compiletime</P>
+      <P Name="FollAlignAxisA">+X</P>
+      <P Name="BaseAlignAxisA">+Y</P>
+      <P Name="FollAlignAxisB">+Y</P>
+      <P Name="BaseAlignAxisB">+Z</P>
+      <P Name="RotationSequenceAxes">FollowerAxes</P>
+      <P Name="RotationSequence">XYX</P>
+      <P Name="RotationSequenceAngles">[0 0 0]</P>
+      <P Name="RotationSequenceAnglesUnits">deg</P>
+      <P Name="RotationSequenceAngles_conf">compiletime</P>
+      <P Name="RotationMatrix">[1 0 0; 0 1 0; 0 0 1]</P>
+      <P Name="RotationMatrix_conf">compiletime</P>
+      <P Name="Quaternion">[1 0 0 0]</P>
+      <P Name="Quaternion_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Scope" Name="Scope" SID="821">
+    <PortCounts in="1"/>
+    <P Name="Position">[1575, 709, 1605, 741]</P>
+    <P Name="ZOrder">20530</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData1&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-0.07634&apos;,&apos;MaxYLimReal&apos;,&apos;1.36709&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.36709&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;PS-Simulink Converter&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-0.07634&apos;,&apos;MaxYLimReal&apos;,&apos;1.36709&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.36709&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Measurements&apos;,struct(&apos;tcursors&apos;,struct(&apos;XCoordinates&apos;,[0 180.000000000001],&apos;YCoordinates&apos;,[NaN NaN],&apos;CursorChannels&apos;,[1 1],&apos;WaveformCursors&apos;,true,&apos;ShowHorizontal&apos;,false,&apos;ShowVertical&apos;,true,&apos;LockCursorSpacing&apos;,false,&apos;SnapToData&apos;,false,&apos;SettingsPanelOpen&apos;,0,&apos;MeasurementsPanelOpen&apos;,1)),&apos;Version&apos;,&apos;2023b&apos;)),&apos;Version&apos;,&apos;2023b&apos;,&apos;Position&apos;,[1 49 1920 955])</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope1" SID="822">
+    <PortCounts in="4"/>
+    <P Name="Position">[490, 499, 520, 531]</P>
+    <P Name="ZOrder">20509</P>
+    <P Name="Commented">on</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData1&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-57.32133&apos;,&apos;MaxYLimReal&apos;,&apos;515.89195&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;515.89195&apos;,&apos;LegendVisibility&apos;,&apos;Off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;PS-Simulink Converter2&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1),struct(&apos;MinYLimReal&apos;,&apos;-60.38226&apos;,&apos;MaxYLimReal&apos;,&apos;543.44035&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.125&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;PS-Simulink Converter3&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,2),struct(&apos;MinYLimReal&apos;,&apos;-37.53063&apos;,&apos;MaxYLimReal&apos;,&apos;337.77567&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.125&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;PS-Simulink Converter4&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,3),struct(&apos;MinYLimReal&apos;,&apos;-45.17628&apos;,&apos;MaxYLimReal&apos;,&apos;406.58652&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.125&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;PS-Simulink Converter5&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,4)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;YLabelReal&apos;,&apos;&apos;,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863]),&apos;DisplayLayoutDimensions&apos;,[4 1]),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2023b&apos;)),&apos;Version&apos;,&apos;2023b&apos;,&apos;Position&apos;,[1 49 1920 955])</P>
+    <P Name="NumInputPorts">4</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope13" SID="823">
+    <PortCounts in="1"/>
+    <P Name="Position">[1220, 1204, 1250, 1236]</P>
+    <P Name="ZOrder">20491</P>
+    <P Name="Commented">on</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData13&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true)),&apos;Version&apos;,&apos;2023b&apos;)</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope14" SID="824">
+    <PortCounts in="1"/>
+    <P Name="Position">[1220, 1234, 1250, 1266]</P>
+    <P Name="ZOrder">20493</P>
+    <P Name="Commented">on</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData14&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true)),&apos;Version&apos;,&apos;2023b&apos;)</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope15" SID="825">
+    <PortCounts in="1"/>
+    <P Name="Position">[1220, 1269, 1250, 1301]</P>
+    <P Name="ZOrder">20495</P>
+    <P Name="Commented">on</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData15&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true)),&apos;Version&apos;,&apos;2023b&apos;)</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope16" SID="826">
+    <PortCounts in="1"/>
+    <P Name="Position">[1220, 1169, 1250, 1201]</P>
+    <P Name="ZOrder">20489</P>
+    <P Name="Commented">on</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData16&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;0.9&apos;,&apos;MaxYLimReal&apos;,&apos;1.1&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.9&apos;,&apos;MaxYLimMag&apos;,&apos;1.1&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;PS-Simulink Converter16&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;0.9&apos;,&apos;MaxYLimReal&apos;,&apos;1.1&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.9&apos;,&apos;MaxYLimMag&apos;,&apos;1.1&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2023b&apos;)),&apos;Version&apos;,&apos;2023b&apos;)</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope17" SID="827">
+    <PortCounts in="4"/>
+    <P Name="Position">[450, 409, 480, 441]</P>
+    <P Name="ZOrder">20503</P>
+    <P Name="Commented">on</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData1&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-0.125&apos;,&apos;MaxYLimReal&apos;,&apos;1.125&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.125&apos;,&apos;LegendVisibility&apos;,&apos;Off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;PS-Simulink Converter19&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1),struct(&apos;MinYLimReal&apos;,&apos;-0.125&apos;,&apos;MaxYLimReal&apos;,&apos;1.125&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.125&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;PS-Simulink Converter20&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,2),struct(&apos;MinYLimReal&apos;,&apos;-0.125&apos;,&apos;MaxYLimReal&apos;,&apos;1.125&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.125&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;PS-Simulink Converter21&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,3),struct(&apos;MinYLimReal&apos;,&apos;-0.125&apos;,&apos;MaxYLimReal&apos;,&apos;1.125&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.125&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;PS-Simulink Converter22&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,4)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;YLabelReal&apos;,&apos;&apos;,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863]),&apos;DisplayLayoutDimensions&apos;,[4 1]),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2023b&apos;)),&apos;Version&apos;,&apos;2023b&apos;,&apos;Position&apos;,[1 49 1920 955])</P>
+    <P Name="NumInputPorts">4</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope2" SID="828">
+    <PortCounts in="1"/>
+    <P Name="Position">[1575, 724, 1605, 756]</P>
+    <P Name="ZOrder">20531</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData2&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-1.24994&apos;,&apos;MaxYLimReal&apos;,&apos;1.24999&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.24999&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,3,&apos;LineNames&apos;,{{&apos;PS-Simulink Converter6:1&apos;,&apos;PS-Simulink Converter6:2&apos;,&apos;PS-Simulink Converter6:3&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-1.24994&apos;,&apos;MaxYLimReal&apos;,&apos;1.24999&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.24999&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Measurements&apos;,struct(&apos;traceselector&apos;,struct(&apos;Line&apos;,3),&apos;tcursors&apos;,struct(&apos;XCoordinates&apos;,[0 180.000000000001],&apos;YCoordinates&apos;,[NaN NaN],&apos;CursorChannels&apos;,[3 3],&apos;WaveformCursors&apos;,true,&apos;ShowHorizontal&apos;,false,&apos;ShowVertical&apos;,true,&apos;LockCursorSpacing&apos;,false,&apos;SnapToData&apos;,false,&apos;SettingsPanelOpen&apos;,0,&apos;MeasurementsPanelOpen&apos;,1)),&apos;Version&apos;,&apos;2023b&apos;)),&apos;Version&apos;,&apos;2023b&apos;,&apos;Position&apos;,[1 49 1920 955])</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope3" SID="829">
+    <PortCounts in="1"/>
+    <P Name="Position">[1575, 784, 1605, 816]</P>
+    <P Name="ZOrder">20536</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData3&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-0.18194&apos;,&apos;MaxYLimReal&apos;,&apos;1.64202&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.64202&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;PS-Simulink Converter7&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-0.18194&apos;,&apos;MaxYLimReal&apos;,&apos;1.64202&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.64202&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Measurements&apos;,struct(&apos;tcursors&apos;,struct(&apos;XCoordinates&apos;,[0 180.000000000001],&apos;YCoordinates&apos;,[NaN NaN],&apos;CursorChannels&apos;,[1 1],&apos;WaveformCursors&apos;,true,&apos;ShowHorizontal&apos;,false,&apos;ShowVertical&apos;,true,&apos;LockCursorSpacing&apos;,false,&apos;SnapToData&apos;,false,&apos;SettingsPanelOpen&apos;,0,&apos;MeasurementsPanelOpen&apos;,1)),&apos;Version&apos;,&apos;2023b&apos;)),&apos;Version&apos;,&apos;2023b&apos;,&apos;Position&apos;,[1 49 1920 955])</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope4" SID="830">
+    <PortCounts in="1"/>
+    <P Name="Position">[1575, 799, 1605, 831]</P>
+    <P Name="ZOrder">20537</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData4&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-1.24507&apos;,&apos;MaxYLimReal&apos;,&apos;1.24945&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.24945&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,3,&apos;LineNames&apos;,{{&apos;PS-Simulink Converter8:1&apos;,&apos;PS-Simulink Converter8:2&apos;,&apos;PS-Simulink Converter8:3&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-1.24507&apos;,&apos;MaxYLimReal&apos;,&apos;1.24945&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.24945&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Measurements&apos;,struct(&apos;traceselector&apos;,struct(&apos;Line&apos;,3),&apos;tcursors&apos;,struct(&apos;XCoordinates&apos;,[0 180.000000000001],&apos;YCoordinates&apos;,[NaN NaN],&apos;CursorChannels&apos;,[3 3],&apos;WaveformCursors&apos;,true,&apos;ShowHorizontal&apos;,false,&apos;ShowVertical&apos;,true,&apos;LockCursorSpacing&apos;,false,&apos;SnapToData&apos;,false,&apos;SettingsPanelOpen&apos;,0,&apos;MeasurementsPanelOpen&apos;,1)),&apos;Version&apos;,&apos;2023b&apos;)),&apos;Version&apos;,&apos;2023b&apos;,&apos;Position&apos;,[1 49 1920 955])</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope5" SID="831">
+    <PortCounts in="1"/>
+    <P Name="Position">[1575, 829, 1605, 861]</P>
+    <P Name="ZOrder">20538</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData5&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-1.64007&apos;,&apos;MaxYLimReal&apos;,&apos;0.41569&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.64007&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,3,&apos;LineNames&apos;,{{&apos;PS-Simulink Converter10:1&apos;,&apos;PS-Simulink Converter10:2&apos;,&apos;PS-Simulink Converter10:3&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-1.64007&apos;,&apos;MaxYLimReal&apos;,&apos;0.41569&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.64007&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Measurements&apos;,struct(&apos;traceselector&apos;,struct(&apos;Line&apos;,1),&apos;tcursors&apos;,struct(&apos;XCoordinates&apos;,[48.212848 180.000000000001],&apos;YCoordinates&apos;,[NaN NaN],&apos;CursorChannels&apos;,[1 1],&apos;WaveformCursors&apos;,true,&apos;ShowHorizontal&apos;,false,&apos;ShowVertical&apos;,true,&apos;LockCursorSpacing&apos;,false,&apos;SnapToData&apos;,false,&apos;SettingsPanelOpen&apos;,0,&apos;MeasurementsPanelOpen&apos;,1)),&apos;Version&apos;,&apos;2023b&apos;)),&apos;Version&apos;,&apos;2023b&apos;,&apos;Position&apos;,[1 49 1920 955])</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Reference" Name="Spatial&#xA;Contact Force1" SID="832">
+    <PortCounts lconn="1" rconn="5"/>
+    <P Name="Position">[535, 330, 575, 370]</P>
+    <P Name="ZOrder">20522</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="NameLocation">top</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Forces and
+Torques/Spatial
+Contact Force</P>
+    <P Name="SourceType">Spatial
+Contact Force</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SenseContactBaseRotation">off</P>
+      <P Name="SenseContactBaseTranslation">off</P>
+      <P Name="CoefficientOfDynamicFriction">0.3</P>
+      <P Name="CoefficientOfDynamicFriction_conf">compiletime</P>
+      <P Name="CoefficientOfStaticFriction">0.5</P>
+      <P Name="CoefficientOfStaticFriction_conf">compiletime</P>
+      <P Name="NormalDamping">1e3</P>
+      <P Name="NormalDampingUnits">N/(m/s)</P>
+      <P Name="NormalDamping_conf">compiletime</P>
+      <P Name="SenseContactSignal">on</P>
+      <P Name="NormalStiffness">3e6</P>
+      <P Name="NormalStiffnessUnits">N/m</P>
+      <P Name="NormalStiffness_conf">compiletime</P>
+      <P Name="FrictionalCriticalVelocity">1e-3</P>
+      <P Name="FrictionalCriticalVelocityUnits">m/s</P>
+      <P Name="FrictionalCriticalVelocity_conf">compiletime</P>
+      <P Name="ZeroCrossDetectContactStartAndEnd">off</P>
+      <P Name="SenseContactFollowerRotation">off</P>
+      <P Name="SenseContactFollowerTranslation">off</P>
+      <P Name="FrictionType">None</P>
+      <P Name="SenseFrictionalForceMagnitude">off</P>
+      <P Name="SenseNormalForceMagnitude">on</P>
+      <P Name="NormalForceType">SmoothSpringDamper</P>
+      <P Name="SenseNormalVelocity">off</P>
+      <P Name="SensePenetrationDepth">on</P>
+      <P Name="SenseSeparationDistance">on</P>
+      <P Name="SenseTangentialVelocity">off</P>
+      <P Name="NormalTransitionRegionWidth">1e-5</P>
+      <P Name="NormalTransitionRegionWidthUnits">m</P>
+      <P Name="NormalTransitionRegionWidth_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Spatial&#xA;Contact Force2" SID="833">
+    <PortCounts lconn="1" rconn="5"/>
+    <P Name="Position">[510, 635, 550, 675]</P>
+    <P Name="ZOrder">20524</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="NameLocation">top</P>
+    <P Name="Commented">on</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Forces and
+Torques/Spatial
+Contact Force</P>
+    <P Name="SourceType">Spatial
+Contact Force</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SenseContactBaseRotation">off</P>
+      <P Name="SenseContactBaseTranslation">off</P>
+      <P Name="CoefficientOfDynamicFriction">0.3</P>
+      <P Name="CoefficientOfDynamicFriction_conf">compiletime</P>
+      <P Name="CoefficientOfStaticFriction">0.5</P>
+      <P Name="CoefficientOfStaticFriction_conf">compiletime</P>
+      <P Name="NormalDamping">1e3</P>
+      <P Name="NormalDampingUnits">N/(m/s)</P>
+      <P Name="NormalDamping_conf">compiletime</P>
+      <P Name="SenseContactSignal">on</P>
+      <P Name="NormalStiffness">3e6</P>
+      <P Name="NormalStiffnessUnits">N/m</P>
+      <P Name="NormalStiffness_conf">compiletime</P>
+      <P Name="FrictionalCriticalVelocity">1e-3</P>
+      <P Name="FrictionalCriticalVelocityUnits">m/s</P>
+      <P Name="FrictionalCriticalVelocity_conf">compiletime</P>
+      <P Name="ZeroCrossDetectContactStartAndEnd">off</P>
+      <P Name="SenseContactFollowerRotation">off</P>
+      <P Name="SenseContactFollowerTranslation">off</P>
+      <P Name="FrictionType">None</P>
+      <P Name="SenseFrictionalForceMagnitude">off</P>
+      <P Name="SenseNormalForceMagnitude">on</P>
+      <P Name="NormalForceType">SmoothSpringDamper</P>
+      <P Name="SenseNormalVelocity">off</P>
+      <P Name="SensePenetrationDepth">on</P>
+      <P Name="SenseSeparationDistance">on</P>
+      <P Name="SenseTangentialVelocity">off</P>
+      <P Name="NormalTransitionRegionWidth">1e-5</P>
+      <P Name="NormalTransitionRegionWidthUnits">m</P>
+      <P Name="NormalTransitionRegionWidth_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Spatial&#xA;Contact Force3" SID="834">
+    <PortCounts lconn="1" rconn="5"/>
+    <P Name="Position">[1075, 1180, 1115, 1220]</P>
+    <P Name="ZOrder">20488</P>
+    <P Name="Commented">on</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Forces and
+Torques/Spatial
+Contact Force</P>
+    <P Name="SourceType">Spatial
+Contact Force</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SenseContactBaseRotation">off</P>
+      <P Name="SenseContactBaseTranslation">off</P>
+      <P Name="CoefficientOfDynamicFriction">0.3</P>
+      <P Name="CoefficientOfDynamicFriction_conf">compiletime</P>
+      <P Name="CoefficientOfStaticFriction">0.5</P>
+      <P Name="CoefficientOfStaticFriction_conf">compiletime</P>
+      <P Name="NormalDamping">1e4</P>
+      <P Name="NormalDampingUnits">N/(m/s)</P>
+      <P Name="NormalDamping_conf">compiletime</P>
+      <P Name="SenseContactSignal">on</P>
+      <P Name="NormalStiffness">1e6</P>
+      <P Name="NormalStiffnessUnits">N/m</P>
+      <P Name="NormalStiffness_conf">compiletime</P>
+      <P Name="FrictionalCriticalVelocity">1e-3</P>
+      <P Name="FrictionalCriticalVelocityUnits">m/s</P>
+      <P Name="FrictionalCriticalVelocity_conf">compiletime</P>
+      <P Name="ZeroCrossDetectContactStartAndEnd">off</P>
+      <P Name="SenseContactFollowerRotation">off</P>
+      <P Name="SenseContactFollowerTranslation">off</P>
+      <P Name="FrictionType">None</P>
+      <P Name="SenseFrictionalForceMagnitude">off</P>
+      <P Name="SenseNormalForceMagnitude">on</P>
+      <P Name="NormalForceType">SmoothSpringDamper</P>
+      <P Name="SenseNormalVelocity">off</P>
+      <P Name="SensePenetrationDepth">on</P>
+      <P Name="SenseSeparationDistance">on</P>
+      <P Name="SenseTangentialVelocity">off</P>
+      <P Name="NormalTransitionRegionWidth">5e-5</P>
+      <P Name="NormalTransitionRegionWidthUnits">m</P>
+      <P Name="NormalTransitionRegionWidth_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Spatial&#xA;Contact Force5" SID="835">
+    <PortCounts lconn="1" rconn="5"/>
+    <P Name="Position">[325, 470, 365, 510]</P>
+    <P Name="ZOrder">20497</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="NameLocation">top</P>
+    <P Name="Commented">on</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Forces and
+Torques/Spatial
+Contact Force</P>
+    <P Name="SourceType">Spatial
+Contact Force</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SenseContactBaseRotation">off</P>
+      <P Name="SenseContactBaseTranslation">off</P>
+      <P Name="CoefficientOfDynamicFriction">0.3</P>
+      <P Name="CoefficientOfDynamicFriction_conf">compiletime</P>
+      <P Name="CoefficientOfStaticFriction">0.5</P>
+      <P Name="CoefficientOfStaticFriction_conf">compiletime</P>
+      <P Name="NormalDamping">1e3</P>
+      <P Name="NormalDampingUnits">N/(m/s)</P>
+      <P Name="NormalDamping_conf">compiletime</P>
+      <P Name="SenseContactSignal">on</P>
+      <P Name="NormalStiffness">3e6</P>
+      <P Name="NormalStiffnessUnits">N/m</P>
+      <P Name="NormalStiffness_conf">compiletime</P>
+      <P Name="FrictionalCriticalVelocity">1e-3</P>
+      <P Name="FrictionalCriticalVelocityUnits">m/s</P>
+      <P Name="FrictionalCriticalVelocity_conf">compiletime</P>
+      <P Name="ZeroCrossDetectContactStartAndEnd">off</P>
+      <P Name="SenseContactFollowerRotation">off</P>
+      <P Name="SenseContactFollowerTranslation">off</P>
+      <P Name="FrictionType">None</P>
+      <P Name="SenseFrictionalForceMagnitude">off</P>
+      <P Name="SenseNormalForceMagnitude">on</P>
+      <P Name="NormalForceType">SmoothSpringDamper</P>
+      <P Name="SenseNormalVelocity">off</P>
+      <P Name="SensePenetrationDepth">on</P>
+      <P Name="SenseSeparationDistance">on</P>
+      <P Name="SenseTangentialVelocity">off</P>
+      <P Name="NormalTransitionRegionWidth">1e-5</P>
+      <P Name="NormalTransitionRegionWidthUnits">m</P>
+      <P Name="NormalTransitionRegionWidth_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Spatial&#xA;Contact Force6" SID="836">
+    <PortCounts lconn="1" rconn="5"/>
+    <P Name="Position">[325, 525, 365, 565]</P>
+    <P Name="ZOrder">20498</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="NameLocation">top</P>
+    <P Name="Commented">on</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Forces and
+Torques/Spatial
+Contact Force</P>
+    <P Name="SourceType">Spatial
+Contact Force</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SenseContactBaseRotation">off</P>
+      <P Name="SenseContactBaseTranslation">off</P>
+      <P Name="CoefficientOfDynamicFriction">0.3</P>
+      <P Name="CoefficientOfDynamicFriction_conf">compiletime</P>
+      <P Name="CoefficientOfStaticFriction">0.5</P>
+      <P Name="CoefficientOfStaticFriction_conf">compiletime</P>
+      <P Name="NormalDamping">1e3</P>
+      <P Name="NormalDampingUnits">N/(m/s)</P>
+      <P Name="NormalDamping_conf">compiletime</P>
+      <P Name="SenseContactSignal">on</P>
+      <P Name="NormalStiffness">3e6</P>
+      <P Name="NormalStiffnessUnits">N/m</P>
+      <P Name="NormalStiffness_conf">compiletime</P>
+      <P Name="FrictionalCriticalVelocity">1e-3</P>
+      <P Name="FrictionalCriticalVelocityUnits">m/s</P>
+      <P Name="FrictionalCriticalVelocity_conf">compiletime</P>
+      <P Name="ZeroCrossDetectContactStartAndEnd">off</P>
+      <P Name="SenseContactFollowerRotation">off</P>
+      <P Name="SenseContactFollowerTranslation">off</P>
+      <P Name="FrictionType">None</P>
+      <P Name="SenseFrictionalForceMagnitude">off</P>
+      <P Name="SenseNormalForceMagnitude">on</P>
+      <P Name="NormalForceType">SmoothSpringDamper</P>
+      <P Name="SenseNormalVelocity">off</P>
+      <P Name="SensePenetrationDepth">on</P>
+      <P Name="SenseSeparationDistance">on</P>
+      <P Name="SenseTangentialVelocity">off</P>
+      <P Name="NormalTransitionRegionWidth">1e-5</P>
+      <P Name="NormalTransitionRegionWidthUnits">m</P>
+      <P Name="NormalTransitionRegionWidth_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Spatial&#xA;Contact Force7" SID="837">
+    <PortCounts lconn="1" rconn="5"/>
+    <P Name="Position">[325, 580, 365, 620]</P>
+    <P Name="ZOrder">20499</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="NameLocation">top</P>
+    <P Name="Commented">on</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Forces and
+Torques/Spatial
+Contact Force</P>
+    <P Name="SourceType">Spatial
+Contact Force</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SenseContactBaseRotation">off</P>
+      <P Name="SenseContactBaseTranslation">off</P>
+      <P Name="CoefficientOfDynamicFriction">0.3</P>
+      <P Name="CoefficientOfDynamicFriction_conf">compiletime</P>
+      <P Name="CoefficientOfStaticFriction">0.5</P>
+      <P Name="CoefficientOfStaticFriction_conf">compiletime</P>
+      <P Name="NormalDamping">1e3</P>
+      <P Name="NormalDampingUnits">N/(m/s)</P>
+      <P Name="NormalDamping_conf">compiletime</P>
+      <P Name="SenseContactSignal">on</P>
+      <P Name="NormalStiffness">3e6</P>
+      <P Name="NormalStiffnessUnits">N/m</P>
+      <P Name="NormalStiffness_conf">compiletime</P>
+      <P Name="FrictionalCriticalVelocity">1e-3</P>
+      <P Name="FrictionalCriticalVelocityUnits">m/s</P>
+      <P Name="FrictionalCriticalVelocity_conf">compiletime</P>
+      <P Name="ZeroCrossDetectContactStartAndEnd">off</P>
+      <P Name="SenseContactFollowerRotation">off</P>
+      <P Name="SenseContactFollowerTranslation">off</P>
+      <P Name="FrictionType">None</P>
+      <P Name="SenseFrictionalForceMagnitude">off</P>
+      <P Name="SenseNormalForceMagnitude">on</P>
+      <P Name="NormalForceType">SmoothSpringDamper</P>
+      <P Name="SenseNormalVelocity">off</P>
+      <P Name="SensePenetrationDepth">on</P>
+      <P Name="SenseSeparationDistance">on</P>
+      <P Name="SenseTangentialVelocity">off</P>
+      <P Name="NormalTransitionRegionWidth">1e-5</P>
+      <P Name="NormalTransitionRegionWidthUnits">m</P>
+      <P Name="NormalTransitionRegionWidth_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Spatial&#xA;Contact Force8" SID="838">
+    <PortCounts lconn="1" rconn="5"/>
+    <P Name="Position">[325, 635, 365, 675]</P>
+    <P Name="ZOrder">20500</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="NameLocation">top</P>
+    <P Name="Commented">on</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Forces and
+Torques/Spatial
+Contact Force</P>
+    <P Name="SourceType">Spatial
+Contact Force</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="SenseContactBaseRotation">off</P>
+      <P Name="SenseContactBaseTranslation">off</P>
+      <P Name="CoefficientOfDynamicFriction">0.3</P>
+      <P Name="CoefficientOfDynamicFriction_conf">compiletime</P>
+      <P Name="CoefficientOfStaticFriction">0.5</P>
+      <P Name="CoefficientOfStaticFriction_conf">compiletime</P>
+      <P Name="NormalDamping">1e3</P>
+      <P Name="NormalDampingUnits">N/(m/s)</P>
+      <P Name="NormalDamping_conf">compiletime</P>
+      <P Name="SenseContactSignal">on</P>
+      <P Name="NormalStiffness">3e6</P>
+      <P Name="NormalStiffnessUnits">N/m</P>
+      <P Name="NormalStiffness_conf">compiletime</P>
+      <P Name="FrictionalCriticalVelocity">1e-3</P>
+      <P Name="FrictionalCriticalVelocityUnits">m/s</P>
+      <P Name="FrictionalCriticalVelocity_conf">compiletime</P>
+      <P Name="ZeroCrossDetectContactStartAndEnd">off</P>
+      <P Name="SenseContactFollowerRotation">off</P>
+      <P Name="SenseContactFollowerTranslation">off</P>
+      <P Name="FrictionType">None</P>
+      <P Name="SenseFrictionalForceMagnitude">off</P>
+      <P Name="SenseNormalForceMagnitude">on</P>
+      <P Name="NormalForceType">SmoothSpringDamper</P>
+      <P Name="SenseNormalVelocity">off</P>
+      <P Name="SensePenetrationDepth">on</P>
+      <P Name="SenseSeparationDistance">on</P>
+      <P Name="SenseTangentialVelocity">off</P>
+      <P Name="NormalTransitionRegionWidth">1e-5</P>
+      <P Name="NormalTransitionRegionWidthUnits">m</P>
+      <P Name="NormalTransitionRegionWidth_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Transform&#xA;Sensor" SID="839">
+    <PortCounts lconn="1" rconn="3"/>
+    <P Name="Position">[1420, 705, 1460, 745]</P>
+    <P Name="ZOrder">20526</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Frames and
+Transforms/Transform
+Sensor</P>
+    <P Name="SourceType">Transform
+Sensor</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="MeasurementFrame">World</P>
+      <P Name="RotationSequence">ZXY</P>
+      <P Name="SenseAngle">on</P>
+      <P Name="SenseAxis">on</P>
+      <P Name="SenseQ">off</P>
+      <P Name="SenseR">off</P>
+      <P Name="SenseRotationSequence">off</P>
+      <P Name="SenseOmegaX">off</P>
+      <P Name="SenseOmegaY">off</P>
+      <P Name="SenseOmegaZ">off</P>
+      <P Name="SenseOmega">off</P>
+      <P Name="SenseQDot">off</P>
+      <P Name="SenseRDot">off</P>
+      <P Name="SenseRotationSequenceDot">off</P>
+      <P Name="SenseAlphaX">off</P>
+      <P Name="SenseAlphaY">off</P>
+      <P Name="SenseAlphaZ">off</P>
+      <P Name="SenseAlpha">off</P>
+      <P Name="SenseQDDot">off</P>
+      <P Name="SenseRDDot">off</P>
+      <P Name="SenseX">off</P>
+      <P Name="SenseY">off</P>
+      <P Name="SenseZ">off</P>
+      <P Name="SenseXYZ">off</P>
+      <P Name="SenseRad">off</P>
+      <P Name="SenseAzim">off</P>
+      <P Name="SenseDist">off</P>
+      <P Name="SenseInc">off</P>
+      <P Name="SenseXDot">off</P>
+      <P Name="SenseYDot">off</P>
+      <P Name="SenseZDot">off</P>
+      <P Name="SenseXYZDot">off</P>
+      <P Name="SenseRadDot">off</P>
+      <P Name="SenseAzimDot">off</P>
+      <P Name="SenseDistDot">off</P>
+      <P Name="SenseIncDot">off</P>
+      <P Name="SenseXDDot">off</P>
+      <P Name="SenseYDDot">off</P>
+      <P Name="SenseZDDot">off</P>
+      <P Name="SenseXYZDDot">off</P>
+      <P Name="SenseRadDDot">off</P>
+      <P Name="SenseAzimDDot">off</P>
+      <P Name="SenseDistDDot">off</P>
+      <P Name="SenseIncDDot">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Transform1" SID="840">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[1315, 310, 1355, 350]</P>
+    <P Name="ZOrder">854</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Frames and
+Transforms/Rigid
+Transform</P>
+    <P Name="SourceType">Rigid
+Transform</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="TranslationMethod">None</P>
+      <P Name="TranslationStandardOffset">0</P>
+      <P Name="TranslationStandardOffsetUnits">mm</P>
+      <P Name="TranslationStandardOffset_conf">compiletime</P>
+      <P Name="TranslationStandardAxis">+Z</P>
+      <P Name="TranslationCartesianOffset">smiData.RigidTransform(26).translation</P>
+      <P Name="TranslationCartesianOffsetUnits">mm</P>
+      <P Name="TranslationCartesianOffset_conf">compiletime</P>
+      <P Name="TranslationROffset">0</P>
+      <P Name="TranslationROffsetUnits">m</P>
+      <P Name="TranslationROffset_conf">compiletime</P>
+      <P Name="TranslationZOffset">0</P>
+      <P Name="TranslationZOffsetUnits">m</P>
+      <P Name="TranslationZOffset_conf">compiletime</P>
+      <P Name="TranslationThetaOffset">0</P>
+      <P Name="TranslationThetaOffsetUnits">deg</P>
+      <P Name="TranslationThetaOffset_conf">compiletime</P>
+      <P Name="RotationMethod">StandardAxis</P>
+      <P Name="RotationAngleUnits">deg</P>
+      <P Name="RotationStandardAxis">+Z</P>
+      <P Name="RotationAngle">-smiData.RevoluteJoint(8).Rz.Pos</P>
+      <P Name="RotationAngle_conf">compiletime</P>
+      <P Name="RotationArbitraryAxis">smiData.RigidTransform(26).axis</P>
+      <P Name="RotationArbitraryAxis_conf">compiletime</P>
+      <P Name="FollAlignAxisA">+X</P>
+      <P Name="BaseAlignAxisA">+Y</P>
+      <P Name="FollAlignAxisB">+Y</P>
+      <P Name="BaseAlignAxisB">+Z</P>
+      <P Name="RotationSequenceAxes">FollowerAxes</P>
+      <P Name="RotationSequence">XYX</P>
+      <P Name="RotationSequenceAngles">[0 0 0]</P>
+      <P Name="RotationSequenceAnglesUnits">deg</P>
+      <P Name="RotationSequenceAngles_conf">compiletime</P>
+      <P Name="RotationMatrix">[1 0 0; 0 1 0; 0 0 1]</P>
+      <P Name="RotationMatrix_conf">compiletime</P>
+      <P Name="Quaternion">[1 0 0 0]</P>
+      <P Name="Quaternion_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Transform3" SID="841">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[1060, 310, 1100, 350]</P>
+    <P Name="ZOrder">842</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Frames and
+Transforms/Rigid
+Transform</P>
+    <P Name="SourceType">Rigid
+Transform</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="TranslationMethod">None</P>
+      <P Name="TranslationStandardOffset">0</P>
+      <P Name="TranslationStandardOffsetUnits">mm</P>
+      <P Name="TranslationStandardOffset_conf">compiletime</P>
+      <P Name="TranslationStandardAxis">+Z</P>
+      <P Name="TranslationCartesianOffset">smiData.RigidTransform(26).translation</P>
+      <P Name="TranslationCartesianOffsetUnits">mm</P>
+      <P Name="TranslationCartesianOffset_conf">compiletime</P>
+      <P Name="TranslationROffset">0</P>
+      <P Name="TranslationROffsetUnits">m</P>
+      <P Name="TranslationROffset_conf">compiletime</P>
+      <P Name="TranslationZOffset">0</P>
+      <P Name="TranslationZOffsetUnits">m</P>
+      <P Name="TranslationZOffset_conf">compiletime</P>
+      <P Name="TranslationThetaOffset">0</P>
+      <P Name="TranslationThetaOffsetUnits">deg</P>
+      <P Name="TranslationThetaOffset_conf">compiletime</P>
+      <P Name="RotationMethod">StandardAxis</P>
+      <P Name="RotationAngleUnits">rad</P>
+      <P Name="RotationStandardAxis">+Z</P>
+      <P Name="RotationAngle">pi/2</P>
+      <P Name="RotationAngle_conf">compiletime</P>
+      <P Name="RotationArbitraryAxis">smiData.RigidTransform(26).axis</P>
+      <P Name="RotationArbitraryAxis_conf">compiletime</P>
+      <P Name="FollAlignAxisA">+X</P>
+      <P Name="BaseAlignAxisA">+Y</P>
+      <P Name="FollAlignAxisB">+Y</P>
+      <P Name="BaseAlignAxisB">+Z</P>
+      <P Name="RotationSequenceAxes">FollowerAxes</P>
+      <P Name="RotationSequence">XYX</P>
+      <P Name="RotationSequenceAngles">[0 0 0]</P>
+      <P Name="RotationSequenceAnglesUnits">deg</P>
+      <P Name="RotationSequenceAngles_conf">compiletime</P>
+      <P Name="RotationMatrix">[1 0 0; 0 1 0; 0 0 1]</P>
+      <P Name="RotationMatrix_conf">compiletime</P>
+      <P Name="Quaternion">[1 0 0 0]</P>
+      <P Name="Quaternion_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Transform4" SID="842">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[1400, 480, 1440, 520]</P>
+    <P Name="ZOrder">857</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Frames and
+Transforms/Rigid
+Transform</P>
+    <P Name="SourceType">Rigid
+Transform</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="TranslationMethod">None</P>
+      <P Name="TranslationStandardOffset">0</P>
+      <P Name="TranslationStandardOffsetUnits">mm</P>
+      <P Name="TranslationStandardOffset_conf">compiletime</P>
+      <P Name="TranslationStandardAxis">+Z</P>
+      <P Name="TranslationCartesianOffset">smiData.RigidTransform(26).translation</P>
+      <P Name="TranslationCartesianOffsetUnits">mm</P>
+      <P Name="TranslationCartesianOffset_conf">compiletime</P>
+      <P Name="TranslationROffset">0</P>
+      <P Name="TranslationROffsetUnits">m</P>
+      <P Name="TranslationROffset_conf">compiletime</P>
+      <P Name="TranslationZOffset">0</P>
+      <P Name="TranslationZOffsetUnits">m</P>
+      <P Name="TranslationZOffset_conf">compiletime</P>
+      <P Name="TranslationThetaOffset">0</P>
+      <P Name="TranslationThetaOffsetUnits">deg</P>
+      <P Name="TranslationThetaOffset_conf">compiletime</P>
+      <P Name="RotationMethod">StandardAxis</P>
+      <P Name="RotationAngleUnits">deg</P>
+      <P Name="RotationStandardAxis">+Z</P>
+      <P Name="RotationAngle">smiData.RevoluteJoint(5).Rz.Pos</P>
+      <P Name="RotationAngle_conf">compiletime</P>
+      <P Name="RotationArbitraryAxis">smiData.RigidTransform(26).axis</P>
+      <P Name="RotationArbitraryAxis_conf">compiletime</P>
+      <P Name="FollAlignAxisA">+X</P>
+      <P Name="BaseAlignAxisA">+Y</P>
+      <P Name="FollAlignAxisB">+Y</P>
+      <P Name="BaseAlignAxisB">+Z</P>
+      <P Name="RotationSequenceAxes">FollowerAxes</P>
+      <P Name="RotationSequence">XYX</P>
+      <P Name="RotationSequenceAngles">[0 0 0]</P>
+      <P Name="RotationSequenceAnglesUnits">deg</P>
+      <P Name="RotationSequenceAngles_conf">compiletime</P>
+      <P Name="RotationMatrix">[1 0 0; 0 1 0; 0 0 1]</P>
+      <P Name="RotationMatrix_conf">compiletime</P>
+      <P Name="Quaternion">[1 0 0 0]</P>
+      <P Name="Quaternion_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Transform5" SID="843">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[825, 470, 865, 510]</P>
+    <P Name="ZOrder">846</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Frames and
+Transforms/Rigid
+Transform</P>
+    <P Name="SourceType">Rigid
+Transform</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="TranslationMethod">None</P>
+      <P Name="TranslationStandardOffset">0</P>
+      <P Name="TranslationStandardOffsetUnits">mm</P>
+      <P Name="TranslationStandardOffset_conf">compiletime</P>
+      <P Name="TranslationStandardAxis">+Z</P>
+      <P Name="TranslationCartesianOffset">smiData.RigidTransform(26).translation</P>
+      <P Name="TranslationCartesianOffsetUnits">mm</P>
+      <P Name="TranslationCartesianOffset_conf">compiletime</P>
+      <P Name="TranslationROffset">0</P>
+      <P Name="TranslationROffsetUnits">m</P>
+      <P Name="TranslationROffset_conf">compiletime</P>
+      <P Name="TranslationZOffset">0</P>
+      <P Name="TranslationZOffsetUnits">m</P>
+      <P Name="TranslationZOffset_conf">compiletime</P>
+      <P Name="TranslationThetaOffset">0</P>
+      <P Name="TranslationThetaOffsetUnits">deg</P>
+      <P Name="TranslationThetaOffset_conf">compiletime</P>
+      <P Name="RotationMethod">StandardAxis</P>
+      <P Name="RotationAngleUnits">rad</P>
+      <P Name="RotationStandardAxis">-Z</P>
+      <P Name="RotationAngle">pi/2</P>
+      <P Name="RotationAngle_conf">compiletime</P>
+      <P Name="RotationArbitraryAxis">smiData.RigidTransform(26).axis</P>
+      <P Name="RotationArbitraryAxis_conf">compiletime</P>
+      <P Name="FollAlignAxisA">+X</P>
+      <P Name="BaseAlignAxisA">+Y</P>
+      <P Name="FollAlignAxisB">+Y</P>
+      <P Name="BaseAlignAxisB">+Z</P>
+      <P Name="RotationSequenceAxes">FollowerAxes</P>
+      <P Name="RotationSequence">XYX</P>
+      <P Name="RotationSequenceAngles">[0 0 0]</P>
+      <P Name="RotationSequenceAnglesUnits">deg</P>
+      <P Name="RotationSequenceAngles_conf">compiletime</P>
+      <P Name="RotationMatrix">[1 0 0; 0 1 0; 0 0 1]</P>
+      <P Name="RotationMatrix_conf">compiletime</P>
+      <P Name="Quaternion">[1 0 0 0]</P>
+      <P Name="Quaternion_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="SubSystem" Name="conversion " SID="844">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[810, 235, 875, 255]</P>
+    <P Name="ZOrder">20544</P>
+    <P Name="ContentPreviewEnabled">on</P>
+    <System Ref="system_844"/>
+  </Block>
+  <Block BlockType="SubSystem" Name="conversion 1" SID="850">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[995, 802, 1070, 818]</P>
+    <P Name="ZOrder">20543</P>
+    <P Name="ContentPreviewEnabled">on</P>
+    <System Ref="system_850"/>
+  </Block>
+  <Block BlockType="SubSystem" Name="gimbal_aussen_ass_asm_2_RIGID2" SID="856">
+    <PortCounts lconn="7"/>
+    <P Name="Position">[150, 537, 190, 613]</P>
+    <P Name="ZOrder">9120</P>
+    <Mask>
+      <Display/>
+    </Mask>
+    <System Ref="system_856"/>
+  </Block>
+  <Block BlockType="SubSystem" Name="gimbal_innen_ass_asm_2_RIGID2" SID="1048">
+    <PortCounts lconn="5"/>
+    <P Name="Position">[155, 445, 195, 515]</P>
+    <P Name="ZOrder">9121</P>
+    <Mask>
+      <Display/>
+    </Mask>
+    <System Ref="system_1048"/>
+  </Block>
+  <Block BlockType="SubSystem" Name="hebelarm_prt_1_RIGID" SID="1205">
+    <PortCounts lconn="4" rconn="1"/>
+    <P Name="Position">[1520, 484, 1590, 581]</P>
+    <P Name="ZOrder">459</P>
+    <Mask>
+      <Display/>
+    </Mask>
+    <System Ref="system_1205"/>
+  </Block>
+  <Block BlockType="Reference" Name="joystick top aligned with world at time 0" SID="1247">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[1535, 610, 1575, 650]</P>
+    <P Name="ZOrder">20532</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Frames and
+Transforms/Rigid
+Transform</P>
+    <P Name="SourceType">Rigid
+Transform</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="TranslationMethod">None</P>
+      <P Name="TranslationStandardOffset">0</P>
+      <P Name="TranslationStandardOffsetUnits">m</P>
+      <P Name="TranslationStandardOffset_conf">compiletime</P>
+      <P Name="TranslationStandardAxis">+Z</P>
+      <P Name="TranslationCartesianOffset">[0 0 0]</P>
+      <P Name="TranslationCartesianOffsetUnits">m</P>
+      <P Name="TranslationCartesianOffset_conf">compiletime</P>
+      <P Name="TranslationROffset">0</P>
+      <P Name="TranslationROffsetUnits">m</P>
+      <P Name="TranslationROffset_conf">compiletime</P>
+      <P Name="TranslationZOffset">0</P>
+      <P Name="TranslationZOffsetUnits">m</P>
+      <P Name="TranslationZOffset_conf">compiletime</P>
+      <P Name="TranslationThetaOffset">0</P>
+      <P Name="TranslationThetaOffsetUnits">deg</P>
+      <P Name="TranslationThetaOffset_conf">compiletime</P>
+      <P Name="RotationMethod">StandardAxis</P>
+      <P Name="RotationAngleUnits">rad</P>
+      <P Name="RotationStandardAxis">-Z</P>
+      <P Name="RotationAngle">0.241</P>
+      <P Name="RotationAngle_conf">compiletime</P>
+      <P Name="RotationArbitraryAxis">[0 0 1]</P>
+      <P Name="RotationArbitraryAxis_conf">compiletime</P>
+      <P Name="FollAlignAxisA">+X</P>
+      <P Name="BaseAlignAxisA">+Y</P>
+      <P Name="FollAlignAxisB">+Y</P>
+      <P Name="BaseAlignAxisB">+Z</P>
+      <P Name="RotationSequenceAxes">FollowerAxes</P>
+      <P Name="RotationSequence">XYX</P>
+      <P Name="RotationSequenceAngles">[0 0 0]</P>
+      <P Name="RotationSequenceAnglesUnits">deg</P>
+      <P Name="RotationSequenceAngles_conf">compiletime</P>
+      <P Name="RotationMatrix">[1 0 0; 0 1 0; 0 0 1]</P>
+      <P Name="RotationMatrix_conf">compiletime</P>
+      <P Name="Quaternion">[1 0 0 0]</P>
+      <P Name="Quaternion_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="SubSystem" Name="kreuzgelenk_prt1_prt_1_RIGID" SID="1248">
+    <PortCounts lconn="1" rconn="2"/>
+    <P Name="Position">[695, 385, 735, 425]</P>
+    <P Name="ZOrder">686</P>
+    <Mask>
+      <Display/>
+    </Mask>
+    <System Ref="system_1248"/>
+  </Block>
+  <Block BlockType="SubSystem" Name="kreuzgelenk_prt2_prt_1_RIGID" SID="1256">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[1160, 480, 1200, 520]</P>
+    <P Name="ZOrder">687</P>
+    <Mask>
+      <Display/>
+    </Mask>
+    <System Ref="system_1256"/>
+  </Block>
+  <Block BlockType="SubSystem" Name="kreuzgelenk_prt3_prt_1_RIGID" SID="1263">
+    <PortCounts lconn="2" rconn="1"/>
+    <P Name="Position">[1160, 310, 1200, 350]</P>
+    <P Name="ZOrder">688</P>
+    <Mask>
+      <Display/>
+    </Mask>
+    <System Ref="system_1263"/>
+  </Block>
+  <Block BlockType="PMIOPort" Name="G inner" SID="1271">
+    <P Name="Position">[10, 468, 40, 482]</P>
+    <P Name="ZOrder">847</P>
+    <P Name="Side">Left</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="joystick arm" SID="1272">
+    <P Name="Position">[1690, 493, 1720, 507]</P>
+    <P Name="ZOrder">849</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="Port">2</P>
+    <P Name="Side">Right</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="G outer" SID="1273">
+    <P Name="Position">[10, 548, 40, 562]</P>
+    <P Name="ZOrder">850</P>
+    <P Name="Port">3</P>
+    <P Name="Side">Left</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="end-effector" SID="1274">
+    <P Name="Position">[1495, 323, 1525, 337]</P>
+    <P Name="ZOrder">852</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="Port">4</P>
+    <P Name="Side">Right</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="end-effector1" SID="1275">
+    <P Name="Position">[1295, 278, 1325, 292]</P>
+    <P Name="ZOrder">20450</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="Port">5</P>
+    <P Name="Side">Right</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="joystick arm top" SID="1276">
+    <P Name="Position">[1325, 623, 1355, 637]</P>
+    <P Name="ZOrder">20523</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="Port">6</P>
+    <P Name="Side">Right</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="world" SID="1277">
+    <P Name="Position">[1325, 673, 1355, 687]</P>
+    <P Name="ZOrder">20527</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="Port">7</P>
+    <P Name="Side">Right</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="u-joint up" SID="1278">
+    <P Name="Position">[355, 803, 385, 817]</P>
+    <P Name="ZOrder">20541</P>
+    <P Name="Port">8</P>
+    <P Name="Side">Left</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="u-joint down" SID="1279">
+    <P Name="Position">[355, 743, 385, 757]</P>
+    <P Name="ZOrder">20542</P>
+    <P Name="Port">9</P>
+    <P Name="Side">Left</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="joystick base" SID="1280">
+    <P Name="Position">[1690, 558, 1720, 572]</P>
+    <P Name="ZOrder">20545</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="Port">10</P>
+    <P Name="Side">Right</P>
+  </Block>
+  <Line LineType="Connection">
+    <P Name="ZOrder">1</P>
+    <P Name="Src">841#lconn:1</P>
+    <P Name="Points">[15, 0; 0, -10]</P>
+    <P Name="Dst">1263#lconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">2</P>
+    <P Name="Src">818#lconn:1</P>
+    <P Name="Dst">841#rconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">3</P>
+    <P Name="Src">843#lconn:1</P>
+    <P Name="Points">[-34, 0; 0, -75]</P>
+    <P Name="Dst">1248#rconn:2</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">4</P>
+    <P Name="Src">842#rconn:1</P>
+    <P Name="Points">[25, 0; 0, -5]</P>
+    <P Name="Dst">1205#lconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">5</P>
+    <P Name="Src">1256#lconn:1</P>
+    <P Name="Points">[-87, 0; 0, -10]</P>
+    <P Name="Dst">819#rconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">6</P>
+    <P Name="Src">840#rconn:1</P>
+    <P Name="Dst">1263#rconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">7</P>
+    <P Name="Src">818#rconn:1</P>
+    <P Name="Points">[-87, 0; 0, 65]</P>
+    <P Name="Dst">1248#rconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">8</P>
+    <P Name="Src">1271#rconn:1</P>
+    <P Name="Points">[12, 0; 0, -25]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">800#rconn:1</P>
+      <P Name="Points">[-103, 0; 0, 80]</P>
+    </Branch>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">1048#lconn:1</P>
+      <P Name="Points">[-73, 0]</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">11</P>
+    <P Name="Src">1256#rconn:1</P>
+    <P Name="Dst">842#lconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">12</P>
+    <P Name="Src">1205#rconn:1</P>
+    <P Name="Points">[31, 0; 0, -35]</P>
+    <P Name="Dst">1272#rconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">13</P>
+    <P Name="Src">840#lconn:1</P>
+    <P Name="Dst">1274#rconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">14</P>
+    <P Name="Src">1273#rconn:1</P>
+    <P Name="Points">[19, 0]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">799#rconn:1</P>
+      <P Name="Points">[-96, 0; 0, -80]</P>
+    </Branch>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">856#lconn:1</P>
+      <P Name="Points">[-61, 0; 0, 10]</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">17</P>
+    <P Name="Src">819#lconn:1</P>
+    <P Name="Dst">843#rconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">18</P>
+    <P Name="Src">856#lconn:5</P>
+    <P Name="Points">[-70, 0; 0, 615]</P>
+    <P Name="Dst">834#lconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">19</P>
+    <P Name="Src">1275#rconn:1</P>
+    <P Name="Points">[-165, 0; 0, 55]</P>
+    <P Name="Dst">1263#lconn:2</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">20</P>
+    <P Name="Src">806#lconn:1</P>
+    <P Name="Points">[-2, 0; 0, -40]</P>
+    <P Name="Dst">834#rconn:4</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">21</P>
+    <P Name="Src">834#rconn:2</P>
+    <P Name="Points">[20, 0; 0, 5]</P>
+    <P Name="Dst">804#lconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">22</P>
+    <P Name="Src">803#lconn:1</P>
+    <P Name="Points">[-32, 0; 0, -65]</P>
+    <P Name="Dst">834#rconn:5</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">23</P>
+    <P Name="Src">805#lconn:1</P>
+    <P Name="Points">[-20, 0; 0, -20]</P>
+    <P Name="Dst">834#rconn:3</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">24</P>
+    <P Name="Src">803#out:1</P>
+    <P Name="Dst">825#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">25</P>
+    <P Name="Src">806#out:1</P>
+    <P Name="Dst">824#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">26</P>
+    <P Name="Src">805#out:1</P>
+    <P Name="Dst">823#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">27</P>
+    <P Name="Src">804#out:1</P>
+    <P Name="Points">[5, 0; 0, -10]</P>
+    <P Name="Dst">826#in:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">28</P>
+    <P Name="Points">[294, 470; 0, -11; 1206, 0; 0, 61; 5, 0]</P>
+    <P Name="Dst">1205#lconn:2</P>
+    <Branch ConnectType="SRC_DEST">
+      <P Name="Points">[294, 525; 0, -55]</P>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Points">[294, 580; 0, -55]</P>
+        <Branch ConnectType="SRC_DEST">
+          <P Name="Src">838#rconn:1</P>
+          <P Name="Points">[-16, 0; 0, -55]</P>
+        </Branch>
+        <Branch ConnectType="SRC_DEST">
+          <P Name="Src">837#rconn:1</P>
+          <P Name="Points">[-16, 0]</P>
+        </Branch>
+      </Branch>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Src">836#rconn:1</P>
+        <P Name="Points">[-16, 0]</P>
+      </Branch>
+    </Branch>
+    <Branch ConnectType="SRC_SRC">
+      <P Name="Dst">835#rconn:1</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">35</P>
+    <P Name="Src">835#rconn:2</P>
+    <P Name="Points">[-9, 0; 0, -70]</P>
+    <P Name="Dst">807#lconn:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">36</P>
+    <P Name="Src">807#out:1</P>
+    <P Name="Dst">827#in:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">37</P>
+    <P Name="Src">836#rconn:2</P>
+    <P Name="Dst">809#lconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">38</P>
+    <P Name="Src">837#rconn:2</P>
+    <P Name="Points">[-23, 0; 0, -160]</P>
+    <P Name="Dst">810#lconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">39</P>
+    <P Name="Src">838#rconn:2</P>
+    <P Name="Points">[8, 0; 0, -205]</P>
+    <P Name="Dst">811#lconn:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">40</P>
+    <P Name="Src">809#out:1</P>
+    <P Name="Dst">827#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">41</P>
+    <P Name="Src">810#out:1</P>
+    <P Name="Dst">827#in:3</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">42</P>
+    <P Name="Src">811#out:1</P>
+    <P Name="Dst">827#in:4</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">43</P>
+    <P Name="Src">1048#lconn:4</P>
+    <P Name="Points">[0, -117; 243, 0; 0, 112]</P>
+    <P Name="Dst">835#lconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">44</P>
+    <P Name="Src">1048#lconn:5</P>
+    <P Name="Points">[-19, 0; 0, -155; 271, 0; 0, 190]</P>
+    <P Name="Dst">836#lconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">45</P>
+    <P Name="Src">856#lconn:6</P>
+    <P Name="Points">[-82, 0; 0, -271; 347, 0; 0, 276]</P>
+    <P Name="Dst">837#lconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">46</P>
+    <P Name="Src">856#lconn:7</P>
+    <P Name="Points">[-44, 0; 0, -244; 329, 0; 0, 294]</P>
+    <P Name="Dst">838#lconn:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">47</P>
+    <P Name="Src">808#out:1</P>
+    <P Name="Dst">822#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">48</P>
+    <P Name="Src">812#out:1</P>
+    <P Name="Dst">822#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">49</P>
+    <P Name="Src">813#out:1</P>
+    <P Name="Dst">822#in:3</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">50</P>
+    <P Name="Src">814#out:1</P>
+    <P Name="Dst">822#in:4</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">51</P>
+    <P Name="Src">808#lconn:1</P>
+    <P Name="Points">[-61, 0; 0, 17; -77, 0; 0, -7]</P>
+    <P Name="Dst">835#rconn:5</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">52</P>
+    <P Name="Src">812#lconn:1</P>
+    <P Name="Points">[-2, 0; 0, 63; -132, 0; 0, -8]</P>
+    <P Name="Dst">836#rconn:5</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">53</P>
+    <P Name="Src">813#lconn:1</P>
+    <P Name="Points">[-11, 0; 0, 108; -123, 0; 0, -8]</P>
+    <P Name="Dst">837#rconn:5</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">54</P>
+    <P Name="Src">814#lconn:1</P>
+    <P Name="Points">[-30, 0; 0, 169; -104, 0; 0, -24]</P>
+    <P Name="Dst">838#rconn:5</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">55</P>
+    <P Name="Src">1276#rconn:1</P>
+    <P Name="Points">[0, -41; 101, 0]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">820#lconn:1</P>
+      <P Name="Points">[-19, 0; 0, -41]</P>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Points">[0, -44]</P>
+      <P Name="Dst">1205#lconn:3</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">58</P>
+    <P Name="Src">1277#rconn:1</P>
+    <P Name="Points">[-9, 0; 0, 45; 3, 0]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">798#lconn:1</P>
+      <P Name="Points">[-101, 0; 0, -75]</P>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Dst">839#lconn:1</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">61</P>
+    <P Name="Src">839#rconn:1</P>
+    <P Name="Points">[25, 0; 0, -80]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">1247#lconn:1</P>
+      <P Name="Points">[-20, 0]</P>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Dst">820#rconn:1</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">64</P>
+    <P Name="Src">801#lconn:1</P>
+    <P Name="Dst">839#rconn:2</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">65</P>
+    <P Name="Src">815#lconn:1</P>
+    <P Name="Dst">839#rconn:3</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">66</P>
+    <P Name="Src">801#out:1</P>
+    <P Name="Dst">821#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">67</P>
+    <P Name="Src">815#out:1</P>
+    <P Name="Dst">828#in:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">68</P>
+    <P Name="Src">817#lconn:1</P>
+    <P Name="Points">[-5, 0; 0, -10]</P>
+    <P Name="Dst">798#rconn:3</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">69</P>
+    <P Name="Src">816#lconn:1</P>
+    <P Name="Points">[-5, 0; 0, -5]</P>
+    <P Name="Dst">798#rconn:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">70</P>
+    <P Name="Src">817#out:1</P>
+    <P Name="Dst">830#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">71</P>
+    <P Name="Src">816#out:1</P>
+    <P Name="Dst">829#in:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">72</P>
+    <P Name="Src">798#rconn:1</P>
+    <P Name="Points">[148, 0; 0, -155]</P>
+    <P Name="Dst">1247#rconn:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">73</P>
+    <P Name="Src">802#out:1</P>
+    <P Name="Dst">831#in:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">74</P>
+    <P Name="Src">802#lconn:1</P>
+    <P Name="Points">[-10, 0]</P>
+    <P Name="Dst">798#rconn:4</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">75</P>
+    <P Name="Src">844#rconn:1</P>
+    <P Name="Points">[89, 0; 0, 105]</P>
+    <P Name="Dst">818#lconn:2</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">76</P>
+    <P Name="Src">844#lconn:1</P>
+    <P Name="Points">[-154, 0; 0, 505]</P>
+    <P Name="Dst">1279#rconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">77</P>
+    <P Name="Src">850#lconn:1</P>
+    <P Name="Dst">1278#rconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">78</P>
+    <P Name="Src">850#rconn:1</P>
+    <P Name="Points">[9, 0; 0, -133; -210, 0; 0, -167]</P>
+    <P Name="Dst">819#lconn:2</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">79</P>
+    <P Name="Src">1280#rconn:1</P>
+    <P Name="Points">[-34, 0; 0, 37; -145, 0; 0, -32]</P>
+    <P Name="Dst">1205#lconn:4</P>
+  </Line>
+</System>

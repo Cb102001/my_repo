@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<System>
+  <P Name="Location">[-1, -8, 1921, 1033]</P>
+  <Block BlockType="Reference" Name="External Force&#xA;and Torque" SID="2658">
+    <PortCounts lconn="2" rconn="1"/>
+    <P Name="Position">[-185, 220, -145, 260]</P>
+    <P Name="ZOrder">21039</P>
+    <P Name="Commented">on</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Forces and
+Torques/External Force
+and Torque</P>
+    <P Name="SourceType">External Force
+and Torque</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="ForceResolutionFrame">World</P>
+      <P Name="EnableForceX">on</P>
+      <P Name="EnableForceY">on</P>
+      <P Name="EnableForceZ">off</P>
+      <P Name="EnableForce">off</P>
+      <P Name="TorqueResolutionFrame">AttachedFrame</P>
+      <P Name="EnableTorqueX">off</P>
+      <P Name="EnableTorqueY">off</P>
+      <P Name="EnableTorqueZ">off</P>
+      <P Name="EnableTorque">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="SubSystem" Name="Human force5" SID="2659">
+    <PortCounts rconn="2"/>
+    <P Name="Position">[-465, 192, -240, 288]</P>
+    <P Name="ZOrder">21038</P>
+    <P Name="Commented">on</P>
+    <P Name="ContentPreviewEnabled">on</P>
+    <System Ref="system_2659"/>
+  </Block>
+  <Block BlockType="Reference" Name="ReferenceFrame" SID="2780">
+    <PortCounts rconn="1"/>
+    <P Name="Position">[30, 130, 70, 170]</P>
+    <P Name="ZOrder">2</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Frames and
+Transforms/Reference
+Frame</P>
+    <P Name="SourceType">Reference
+Frame</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Solid" SID="2781">
+    <PortCounts lconn="2" rconn="2"/>
+    <P Name="Position">[30, 30, 70, 70]</P>
+    <P Name="ZOrder">5</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Body Elements/File Solid</P>
+    <P Name="SourceType">File Solid</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="ExtGeomFileName">endeffektorachse.prt_Default_sldprt.STEP</P>
+      <P Name="UnitType">FromFile</P>
+      <P Name="ExtGeomFileUnits">m</P>
+      <P Name="StepReaderType">HEX</P>
+      <P Name="ExportConvexHullGeometry">on</P>
+      <P Name="InertiaType">CalculateFromGeometry</P>
+      <P Name="Mass">smiData.Solid(3).mass</P>
+      <P Name="MassUnits">kg</P>
+      <P Name="Mass_conf">compiletime</P>
+      <P Name="CenterOfMass">smiData.Solid(3).CoM</P>
+      <P Name="CenterOfMassUnits">mm</P>
+      <P Name="CenterOfMass_conf">compiletime</P>
+      <P Name="MomentsOfInertia">smiData.Solid(3).MoI</P>
+      <P Name="MomentsOfInertiaUnits">kg*mm^2</P>
+      <P Name="MomentsOfInertia_conf">compiletime</P>
+      <P Name="ProductsOfInertia">smiData.Solid(3).PoI</P>
+      <P Name="ProductsOfInertiaUnits">kg*mm^2</P>
+      <P Name="ProductsOfInertia_conf">compiletime</P>
+      <P Name="BasedOnType">Density</P>
+      <P Name="Density">1.2</P>
+      <P Name="DensityUnits">g/cm^3</P>
+      <P Name="Density_conf">compiletime</P>
+      <P Name="DoExposeReferenceFrame">on</P>
+      <P Name="SerializedFrames">&lt;Frames&gt;&lt;Frame&gt;&lt;Id&gt;Frame1&lt;/Id&gt;&lt;Value&gt;&lt;Name&gt;F1&lt;/Name&gt;&lt;Origin&gt;&lt;Source&gt;GeometricFeature&lt;/Source&gt;&lt;FeatureName&gt;planar surface 1&lt;/FeatureName&gt;&lt;/Origin&gt;&lt;PrimaryAxis&gt;&lt;DefinedDirection&gt;+Z&lt;/DefinedDirection&gt;&lt;Source&gt;ReferenceFrame&lt;/Source&gt;&lt;SourceDirection&gt;+Y&lt;/SourceDirection&gt;&lt;FeatureName&gt;&lt;/FeatureName&gt;&lt;/PrimaryAxis&gt;&lt;SecondaryAxis&gt;&lt;DefinedDirection&gt;+X&lt;/DefinedDirection&gt;&lt;Source&gt;ReferenceFrame&lt;/Source&gt;&lt;SourceDirection&gt;+X&lt;/SourceDirection&gt;&lt;FeatureName&gt;&lt;/FeatureName&gt;&lt;/SecondaryAxis&gt;&lt;/Value&gt;&lt;/Frame&gt;&lt;Frame&gt;&lt;Id&gt;Frame2&lt;/Id&gt;&lt;Value&gt;&lt;Name&gt;F2&lt;/Name&gt;&lt;Origin&gt;&lt;Source&gt;CenterOfMassFrame&lt;/Source&gt;&lt;FeatureName&gt;&lt;/FeatureName&gt;&lt;/Origin&gt;&lt;PrimaryAxis&gt;&lt;DefinedDirection&gt;+Z&lt;/DefinedDirection&gt;&lt;Source&gt;ReferenceFrame&lt;/Source&gt;&lt;SourceDirection&gt;+Z&lt;/SourceDirection&gt;&lt;FeatureName&gt;&lt;/FeatureName&gt;&lt;/PrimaryAxis&gt;&lt;SecondaryAxis&gt;&lt;DefinedDirection&gt;+X&lt;/DefinedDirection&gt;&lt;Source&gt;ReferenceFrame&lt;/Source&gt;&lt;SourceDirection&gt;+X&lt;/SourceDirection&gt;&lt;FeatureName&gt;&lt;/FeatureName&gt;&lt;/SecondaryAxis&gt;&lt;/Value&gt;&lt;/Frame&gt;&lt;/Frames&gt;</P>
+      <P Name="GraphicType">FromGeometry</P>
+      <P Name="MarkerShape">Sphere</P>
+      <P Name="MarkerSize">10</P>
+      <P Name="MarkerSize_conf">compiletime</P>
+      <P Name="GraphicVisPropType">SimpleVisualProperties</P>
+      <P Name="GraphicDiffuseColor">smiData.Solid(3).color</P>
+      <P Name="GraphicDiffuseColor_conf">compiletime</P>
+      <P Name="GraphicSpecularColor">[0.5 0.5 0.5 1.0]</P>
+      <P Name="GraphicSpecularColor_conf">compiletime</P>
+      <P Name="GraphicAmbientColor">[0.15 0.15 0.15 1.0]</P>
+      <P Name="GraphicAmbientColor_conf">compiletime</P>
+      <P Name="GraphicEmissiveColor">[0.0 0.0 0.0 1.0]</P>
+      <P Name="GraphicEmissiveColor_conf">compiletime</P>
+      <P Name="GraphicShininess">75</P>
+      <P Name="GraphicShininess_conf">compiletime</P>
+      <P Name="GraphicOpacity">smiData.Solid(3).opacity</P>
+      <P Name="GraphicOpacity_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Transform" SID="2782">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[130, 130, 170, 170]</P>
+    <P Name="ZOrder">6</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Frames and
+Transforms/Rigid
+Transform</P>
+    <P Name="SourceType">Rigid
+Transform</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="TranslationMethod">Cartesian</P>
+      <P Name="TranslationStandardOffset">0</P>
+      <P Name="TranslationStandardOffsetUnits">mm</P>
+      <P Name="TranslationStandardOffset_conf">compiletime</P>
+      <P Name="TranslationStandardAxis">+Z</P>
+      <P Name="TranslationCartesianOffset">smiData.RigidTransform(6).translation</P>
+      <P Name="TranslationCartesianOffsetUnits">mm</P>
+      <P Name="TranslationCartesianOffset_conf">compiletime</P>
+      <P Name="TranslationROffset">0</P>
+      <P Name="TranslationROffsetUnits">m</P>
+      <P Name="TranslationROffset_conf">compiletime</P>
+      <P Name="TranslationZOffset">0</P>
+      <P Name="TranslationZOffsetUnits">m</P>
+      <P Name="TranslationZOffset_conf">compiletime</P>
+      <P Name="TranslationThetaOffset">0</P>
+      <P Name="TranslationThetaOffsetUnits">deg</P>
+      <P Name="TranslationThetaOffset_conf">compiletime</P>
+      <P Name="RotationMethod">ArbitraryAxis</P>
+      <P Name="RotationAngleUnits">rad</P>
+      <P Name="RotationStandardAxis">+Z</P>
+      <P Name="RotationAngle">smiData.RigidTransform(6).angle</P>
+      <P Name="RotationAngle_conf">compiletime</P>
+      <P Name="RotationArbitraryAxis">smiData.RigidTransform(6).axis</P>
+      <P Name="RotationArbitraryAxis_conf">compiletime</P>
+      <P Name="FollAlignAxisA">+X</P>
+      <P Name="BaseAlignAxisA">+Y</P>
+      <P Name="FollAlignAxisB">+Y</P>
+      <P Name="BaseAlignAxisB">+Z</P>
+      <P Name="RotationSequenceAxes">FollowerAxes</P>
+      <P Name="RotationSequence">XYX</P>
+      <P Name="RotationSequenceAngles">[0 0 0]</P>
+      <P Name="RotationSequenceAnglesUnits">deg</P>
+      <P Name="RotationSequenceAngles_conf">compiletime</P>
+      <P Name="RotationMatrix">[1 0 0; 0 1 0; 0 0 1]</P>
+      <P Name="RotationMatrix_conf">compiletime</P>
+      <P Name="Quaternion">[1 0 0 0]</P>
+      <P Name="Quaternion_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Transform1" SID="2783">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[130, 30, 170, 70]</P>
+    <P Name="ZOrder">7</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Frames and
+Transforms/Rigid
+Transform</P>
+    <P Name="SourceType">Rigid
+Transform</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="TranslationMethod">Cartesian</P>
+      <P Name="TranslationStandardOffset">0</P>
+      <P Name="TranslationStandardOffsetUnits">mm</P>
+      <P Name="TranslationStandardOffset_conf">compiletime</P>
+      <P Name="TranslationStandardAxis">+Z</P>
+      <P Name="TranslationCartesianOffset">smiData.RigidTransform(22).translation</P>
+      <P Name="TranslationCartesianOffsetUnits">mm</P>
+      <P Name="TranslationCartesianOffset_conf">compiletime</P>
+      <P Name="TranslationROffset">0</P>
+      <P Name="TranslationROffsetUnits">m</P>
+      <P Name="TranslationROffset_conf">compiletime</P>
+      <P Name="TranslationZOffset">0</P>
+      <P Name="TranslationZOffsetUnits">m</P>
+      <P Name="TranslationZOffset_conf">compiletime</P>
+      <P Name="TranslationThetaOffset">0</P>
+      <P Name="TranslationThetaOffsetUnits">deg</P>
+      <P Name="TranslationThetaOffset_conf">compiletime</P>
+      <P Name="RotationMethod">ArbitraryAxis</P>
+      <P Name="RotationAngleUnits">rad</P>
+      <P Name="RotationStandardAxis">+Z</P>
+      <P Name="RotationAngle">smiData.RigidTransform(22).angle</P>
+      <P Name="RotationAngle_conf">compiletime</P>
+      <P Name="RotationArbitraryAxis">smiData.RigidTransform(22).axis</P>
+      <P Name="RotationArbitraryAxis_conf">compiletime</P>
+      <P Name="FollAlignAxisA">+X</P>
+      <P Name="BaseAlignAxisA">+Y</P>
+      <P Name="FollAlignAxisB">+Y</P>
+      <P Name="BaseAlignAxisB">+Z</P>
+      <P Name="RotationSequenceAxes">FollowerAxes</P>
+      <P Name="RotationSequence">XYX</P>
+      <P Name="RotationSequenceAngles">[0 0 0]</P>
+      <P Name="RotationSequenceAnglesUnits">deg</P>
+      <P Name="RotationSequenceAngles_conf">compiletime</P>
+      <P Name="RotationMatrix">[1 0 0; 0 1 0; 0 0 1]</P>
+      <P Name="RotationMatrix_conf">compiletime</P>
+      <P Name="Quaternion">[1 0 0 0]</P>
+      <P Name="Quaternion_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="PMIOPort" Name="F1" SID="2784">
+    <P Name="Position">[230, 40, 250, 60]</P>
+    <P Name="ZOrder">8</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="Side">Left</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="F" SID="2785">
+    <P Name="Position">[230, 140, 250, 160]</P>
+    <P Name="ZOrder">9</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="Port">2</P>
+    <P Name="Side">Left</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="END EFFECTOR" SID="2786">
+    <P Name="Position">[-110, 30, -90, 50]</P>
+    <P Name="ZOrder">10</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="Port">3</P>
+    <P Name="Side">Right</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="F2" SID="2787">
+    <P Name="Position">[-10, 90, 10, 110]</P>
+    <P Name="ZOrder">11</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="Port">4</P>
+    <P Name="Side">Left</P>
+  </Block>
+  <Line LineType="Connection">
+    <P Name="ZOrder">1</P>
+    <P Name="Points">[95, 150; 0, -110; -10, 0]</P>
+    <P Name="Dst">2781#rconn:1</P>
+    <Branch ConnectType="SRC_DEST">
+      <P Name="Src">2780#rconn:1</P>
+      <P Name="Points">[10, 0]</P>
+    </Branch>
+    <Branch ConnectType="SRC_SRC">
+      <P Name="Points">[5, 0]</P>
+      <Branch ConnectType="DEST_SRC">
+        <P Name="Dst">2782#lconn:1</P>
+      </Branch>
+      <Branch ConnectType="DEST_SRC">
+        <P Name="Points">[0, -100]</P>
+        <P Name="Dst">2783#lconn:1</P>
+      </Branch>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">6</P>
+    <P Name="Src">2782#rconn:1</P>
+    <P Name="Dst">2785#rconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">7</P>
+    <P Name="Src">2783#rconn:1</P>
+    <P Name="Dst">2784#rconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">8</P>
+    <P Name="Src">2781#lconn:1</P>
+    <P Name="Points">[-45, 0; 0, -34; -104, 0; 0, 34]</P>
+    <P Name="Dst">2786#rconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">9</P>
+    <P Name="Src">2658#lconn:2</P>
+    <P Name="Points">[-12, 0; 0, 15]</P>
+    <P Name="Dst">2659#rconn:2</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">10</P>
+    <P Name="Src">2658#lconn:1</P>
+    <P Name="Points">[-12, 0; 0, -15]</P>
+    <P Name="Dst">2659#rconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">11</P>
+    <P Name="Src">2787#rconn:1</P>
+    <P Name="Points">[-15, 0; 0, -82; 154, 0; 0, 42]</P>
+    <P Name="Dst">2781#rconn:2</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">12</P>
+    <P Name="Src">2658#rconn:1</P>
+    <P Name="Points">[105, 0; 0, -180]</P>
+    <P Name="Dst">2781#lconn:2</P>
+  </Line>
+</System>

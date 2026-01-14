@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="utf-8"?>
+<System>
+  <P Name="Location">[-1, -8, 1921, 1033]</P>
+  <P Name="ZoomFactor">167</P>
+  <Block BlockType="Reference" Name="ReferenceFrame" SID="857">
+    <PortCounts rconn="1"/>
+    <P Name="Position">[30, 830, 70, 870]</P>
+    <P Name="ZOrder">2</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Frames and
+Transforms/Reference
+Frame</P>
+    <P Name="SourceType">Reference
+Frame</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Transform" SID="858">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[130, 530, 170, 570]</P>
+    <P Name="ZOrder">3</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Frames and
+Transforms/Rigid
+Transform</P>
+    <P Name="SourceType">Rigid
+Transform</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="TranslationMethod">Cartesian</P>
+      <P Name="TranslationStandardOffset">0</P>
+      <P Name="TranslationStandardOffsetUnits">mm</P>
+      <P Name="TranslationStandardOffset_conf">compiletime</P>
+      <P Name="TranslationStandardAxis">+Z</P>
+      <P Name="TranslationCartesianOffset">smiData.RigidTransform(10).translation</P>
+      <P Name="TranslationCartesianOffsetUnits">mm</P>
+      <P Name="TranslationCartesianOffset_conf">compiletime</P>
+      <P Name="TranslationROffset">0</P>
+      <P Name="TranslationROffsetUnits">m</P>
+      <P Name="TranslationROffset_conf">compiletime</P>
+      <P Name="TranslationZOffset">0</P>
+      <P Name="TranslationZOffsetUnits">m</P>
+      <P Name="TranslationZOffset_conf">compiletime</P>
+      <P Name="TranslationThetaOffset">0</P>
+      <P Name="TranslationThetaOffsetUnits">deg</P>
+      <P Name="TranslationThetaOffset_conf">compiletime</P>
+      <P Name="RotationMethod">ArbitraryAxis</P>
+      <P Name="RotationAngleUnits">rad</P>
+      <P Name="RotationStandardAxis">+Z</P>
+      <P Name="RotationAngle">smiData.RigidTransform(10).angle</P>
+      <P Name="RotationAngle_conf">compiletime</P>
+      <P Name="RotationArbitraryAxis">smiData.RigidTransform(10).axis</P>
+      <P Name="RotationArbitraryAxis_conf">compiletime</P>
+      <P Name="FollAlignAxisA">+X</P>
+      <P Name="BaseAlignAxisA">+Y</P>
+      <P Name="FollAlignAxisB">+Y</P>
+      <P Name="BaseAlignAxisB">+Z</P>
+      <P Name="RotationSequenceAxes">FollowerAxes</P>
+      <P Name="RotationSequence">XYX</P>
+      <P Name="RotationSequenceAngles">[0 0 0]</P>
+      <P Name="RotationSequenceAnglesUnits">deg</P>
+      <P Name="RotationSequenceAngles_conf">compiletime</P>
+      <P Name="RotationMatrix">[1 0 0; 0 1 0; 0 0 1]</P>
+      <P Name="RotationMatrix_conf">compiletime</P>
+      <P Name="Quaternion">[1 0 0 0]</P>
+      <P Name="Quaternion_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Transform1" SID="859">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[130, 430, 170, 470]</P>
+    <P Name="ZOrder">4</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Frames and
+Transforms/Rigid
+Transform</P>
+    <P Name="SourceType">Rigid
+Transform</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="TranslationMethod">Cartesian</P>
+      <P Name="TranslationStandardOffset">0</P>
+      <P Name="TranslationStandardOffsetUnits">mm</P>
+      <P Name="TranslationStandardOffset_conf">compiletime</P>
+      <P Name="TranslationStandardAxis">+Z</P>
+      <P Name="TranslationCartesianOffset">smiData.RigidTransform(292).translation</P>
+      <P Name="TranslationCartesianOffsetUnits">mm</P>
+      <P Name="TranslationCartesianOffset_conf">compiletime</P>
+      <P Name="TranslationROffset">0</P>
+      <P Name="TranslationROffsetUnits">m</P>
+      <P Name="TranslationROffset_conf">compiletime</P>
+      <P Name="TranslationZOffset">0</P>
+      <P Name="TranslationZOffsetUnits">m</P>
+      <P Name="TranslationZOffset_conf">compiletime</P>
+      <P Name="TranslationThetaOffset">0</P>
+      <P Name="TranslationThetaOffsetUnits">deg</P>
+      <P Name="TranslationThetaOffset_conf">compiletime</P>
+      <P Name="RotationMethod">ArbitraryAxis</P>
+      <P Name="RotationAngleUnits">rad</P>
+      <P Name="RotationStandardAxis">+Z</P>
+      <P Name="RotationAngle">smiData.RigidTransform(292).angle</P>
+      <P Name="RotationAngle_conf">compiletime</P>
+      <P Name="RotationArbitraryAxis">smiData.RigidTransform(292).axis</P>
+      <P Name="RotationArbitraryAxis_conf">compiletime</P>
+      <P Name="FollAlignAxisA">+X</P>
+      <P Name="BaseAlignAxisA">+Y</P>
+      <P Name="FollAlignAxisB">+Y</P>
+      <P Name="BaseAlignAxisB">+Z</P>
+      <P Name="RotationSequenceAxes">FollowerAxes</P>
+      <P Name="RotationSequence">XYX</P>
+      <P Name="RotationSequenceAngles">[0 0 0]</P>
+      <P Name="RotationSequenceAnglesUnits">deg</P>
+      <P Name="RotationSequenceAngles_conf">compiletime</P>
+      <P Name="RotationMatrix">[1 0 0; 0 1 0; 0 0 1]</P>
+      <P Name="RotationMatrix_conf">compiletime</P>
+      <P Name="Quaternion">[1 0 0 0]</P>
+      <P Name="Quaternion_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Transform2" SID="860">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[130, 330, 170, 370]</P>
+    <P Name="ZOrder">5</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Frames and
+Transforms/Rigid
+Transform</P>
+    <P Name="SourceType">Rigid
+Transform</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="TranslationMethod">Cartesian</P>
+      <P Name="TranslationStandardOffset">0</P>
+      <P Name="TranslationStandardOffsetUnits">mm</P>
+      <P Name="TranslationStandardOffset_conf">compiletime</P>
+      <P Name="TranslationStandardAxis">+Z</P>
+      <P Name="TranslationCartesianOffset">smiData.RigidTransform(293).translation</P>
+      <P Name="TranslationCartesianOffsetUnits">mm</P>
+      <P Name="TranslationCartesianOffset_conf">compiletime</P>
+      <P Name="TranslationROffset">0</P>
+      <P Name="TranslationROffsetUnits">m</P>
+      <P Name="TranslationROffset_conf">compiletime</P>
+      <P Name="TranslationZOffset">0</P>
+      <P Name="TranslationZOffsetUnits">m</P>
+      <P Name="TranslationZOffset_conf">compiletime</P>
+      <P Name="TranslationThetaOffset">0</P>
+      <P Name="TranslationThetaOffsetUnits">deg</P>
+      <P Name="TranslationThetaOffset_conf">compiletime</P>
+      <P Name="RotationMethod">ArbitraryAxis</P>
+      <P Name="RotationAngleUnits">rad</P>
+      <P Name="RotationStandardAxis">+Z</P>
+      <P Name="RotationAngle">smiData.RigidTransform(293).angle</P>
+      <P Name="RotationAngle_conf">compiletime</P>
+      <P Name="RotationArbitraryAxis">smiData.RigidTransform(293).axis</P>
+      <P Name="RotationArbitraryAxis_conf">compiletime</P>
+      <P Name="FollAlignAxisA">+X</P>
+      <P Name="BaseAlignAxisA">+Y</P>
+      <P Name="FollAlignAxisB">+Y</P>
+      <P Name="BaseAlignAxisB">+Z</P>
+      <P Name="RotationSequenceAxes">FollowerAxes</P>
+      <P Name="RotationSequence">XYX</P>
+      <P Name="RotationSequenceAngles">[0 0 0]</P>
+      <P Name="RotationSequenceAnglesUnits">deg</P>
+      <P Name="RotationSequenceAngles_conf">compiletime</P>
+      <P Name="RotationMatrix">[1 0 0; 0 1 0; 0 0 1]</P>
+      <P Name="RotationMatrix_conf">compiletime</P>
+      <P Name="Quaternion">[1 0 0 0]</P>
+      <P Name="Quaternion_conf">compiletime</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="SubSystem" Name="gimbal_aussen_prt_prt_1_RIGID" SID="861">
+    <PortCounts lconn="4"/>
+    <P Name="Position">[315, 330, 355, 370]</P>
+    <P Name="ZOrder">6</P>
+    <Mask>
+      <Display/>
+    </Mask>
+    <System Ref="system_861"/>
+  </Block>
+  <Block BlockType="SubSystem" Name="gimbal_aussen_prt_prt_2_RIGID" SID="875">
+    <PortCounts lconn="4"/>
+    <P Name="Position">[315, 430, 355, 470]</P>
+    <P Name="ZOrder">7</P>
+    <Mask>
+      <Display/>
+    </Mask>
+    <System Ref="system_875"/>
+  </Block>
+  <Block BlockType="SubSystem" Name="m2_schraube_asm_1_RIGID" SID="889">
+    <PortCounts rconn="1"/>
+    <P Name="Position">[30, 730, 70, 770]</P>
+    <P Name="ZOrder">8</P>
+    <Mask>
+      <Display/>
+    </Mask>
+    <System Ref="system_889"/>
+  </Block>
+  <Block BlockType="SubSystem" Name="m2_schraube_asm_2_RIGID" SID="908">
+    <PortCounts rconn="1"/>
+    <P Name="Position">[30, 630, 70, 670]</P>
+    <P Name="ZOrder">9</P>
+    <Mask>
+      <Display/>
+    </Mask>
+    <System Ref="system_908"/>
+  </Block>
+  <Block BlockType="SubSystem" Name="m2_schraube_asm_3_RIGID" SID="927">
+    <PortCounts rconn="1"/>
+    <P Name="Position">[30, 530, 70, 570]</P>
+    <P Name="ZOrder">10</P>
+    <Mask>
+      <Display/>
+    </Mask>
+    <System Ref="system_927"/>
+  </Block>
+  <Block BlockType="SubSystem" Name="m2_schraube_asm_4_RIGID" SID="946">
+    <PortCounts rconn="1"/>
+    <P Name="Position">[30, 430, 70, 470]</P>
+    <P Name="ZOrder">11</P>
+    <Mask>
+      <Display/>
+    </Mask>
+    <System Ref="system_946"/>
+  </Block>
+  <Block BlockType="SubSystem" Name="m2_schraube_asm_5_RIGID" SID="965">
+    <PortCounts rconn="1"/>
+    <P Name="Position">[30, 330, 70, 370]</P>
+    <P Name="ZOrder">12</P>
+    <Mask>
+      <Display/>
+    </Mask>
+    <System Ref="system_965"/>
+  </Block>
+  <Block BlockType="SubSystem" Name="m2_schraube_asm_6_RIGID" SID="984">
+    <PortCounts rconn="1"/>
+    <P Name="Position">[30, 230, 70, 270]</P>
+    <P Name="ZOrder">13</P>
+    <Mask>
+      <Display/>
+    </Mask>
+    <System Ref="system_984"/>
+  </Block>
+  <Block BlockType="SubSystem" Name="m2_schraube_asm_7_RIGID" SID="1003">
+    <PortCounts rconn="1"/>
+    <P Name="Position">[30, 130, 70, 170]</P>
+    <P Name="ZOrder">14</P>
+    <Mask>
+      <Display/>
+    </Mask>
+    <System Ref="system_1003"/>
+  </Block>
+  <Block BlockType="SubSystem" Name="m2_schraube_asm_8_RIGID" SID="1022">
+    <PortCounts rconn="1"/>
+    <P Name="Position">[30, 30, 70, 70]</P>
+    <P Name="ZOrder">15</P>
+    <Mask>
+      <Display/>
+    </Mask>
+    <System Ref="system_1022"/>
+  </Block>
+  <Block BlockType="PMIOPort" Name="F" SID="1041">
+    <P Name="Position">[230, 540, 250, 560]</P>
+    <P Name="ZOrder">16</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="Side">Left</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="F1" SID="1042">
+    <P Name="Position">[230, 390, 250, 410]</P>
+    <P Name="ZOrder">17</P>
+    <P Name="NameLocation">top</P>
+    <P Name="Port">2</P>
+    <P Name="Side">Left</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="F2" SID="1043">
+    <P Name="Position">[230, 470, 250, 490]</P>
+    <P Name="ZOrder">18</P>
+    <P Name="NameLocation">top</P>
+    <P Name="Port">3</P>
+    <P Name="Side">Left</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="F3" SID="1044">
+    <P Name="Position">[540, 380, 560, 400]</P>
+    <P Name="ZOrder">19</P>
+    <P Name="NameLocation">top</P>
+    <P Name="Port">4</P>
+    <P Name="Side">Left</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="F4" SID="1045">
+    <P Name="Position">[285, 520, 305, 540]</P>
+    <P Name="ZOrder">20</P>
+    <P Name="NameLocation">top</P>
+    <P Name="Port">5</P>
+    <P Name="Side">Left</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="B3" SID="1046">
+    <P Name="Position">[435, 415, 455, 435]</P>
+    <P Name="ZOrder">21</P>
+    <P Name="NameLocation">top</P>
+    <P Name="Port">6</P>
+    <P Name="Side">Left</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="B4" SID="1047">
+    <P Name="Position">[365, 565, 385, 585]</P>
+    <P Name="ZOrder">22</P>
+    <P Name="NameLocation">top</P>
+    <P Name="Port">7</P>
+    <P Name="Side">Left</P>
+  </Block>
+  <Line LineType="Connection">
+    <P Name="ZOrder">1</P>
+    <P Name="Src">860#rconn:1</P>
+    <P Name="Points">[58, 0; 0, -44; 186, 0; 0, 7; -138, 0; 0, 22]</P>
+    <P Name="Dst">861#lconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">2</P>
+    <P Name="Src">859#rconn:1</P>
+    <P Name="Points">[33, 0; 0, -15]</P>
+    <P Name="Dst">875#lconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">3</P>
+    <P Name="Src">858#rconn:1</P>
+    <P Name="Dst">1041#rconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">4</P>
+    <P Name="Points">[100, 450; 0, -100; 15, 0]</P>
+    <P Name="Dst">860#lconn:1</P>
+    <Branch ConnectType="SRC_SRC">
+      <P Name="Dst">859#lconn:1</P>
+    </Branch>
+    <Branch ConnectType="SRC_DEST">
+      <P Name="Points">[100, 550; 0, -100]</P>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Points">[95, 850; 5, 0; 0, -300]</P>
+        <Branch ConnectType="SRC_SRC">
+          <P Name="Points">[0, -100]</P>
+          <Branch ConnectType="DEST_SRC">
+            <P Name="Dst">889#rconn:1</P>
+          </Branch>
+          <Branch ConnectType="DEST_SRC">
+            <P Name="Points">[0, -100]</P>
+            <Branch ConnectType="DEST_SRC">
+              <P Name="Dst">908#rconn:1</P>
+            </Branch>
+            <Branch ConnectType="DEST_SRC">
+              <P Name="Points">[0, -100]</P>
+              <Branch ConnectType="DEST_SRC">
+                <P Name="Dst">927#rconn:1</P>
+              </Branch>
+              <Branch ConnectType="DEST_SRC">
+                <P Name="Points">[0, -100]</P>
+                <Branch ConnectType="DEST_SRC">
+                  <P Name="Dst">946#rconn:1</P>
+                </Branch>
+                <Branch ConnectType="DEST_SRC">
+                  <P Name="Points">[0, -100]</P>
+                  <Branch ConnectType="DEST_SRC">
+                    <P Name="Dst">965#rconn:1</P>
+                  </Branch>
+                  <Branch ConnectType="DEST_SRC">
+                    <P Name="Points">[0, -100]</P>
+                    <Branch ConnectType="DEST_SRC">
+                      <P Name="Dst">984#rconn:1</P>
+                    </Branch>
+                    <Branch ConnectType="DEST_SRC">
+                      <P Name="Points">[0, -100]</P>
+                      <Branch ConnectType="DEST_SRC">
+                        <P Name="Points">[0, -100]</P>
+                        <P Name="Dst">1022#rconn:1</P>
+                      </Branch>
+                      <Branch ConnectType="DEST_SRC">
+                        <P Name="Dst">1003#rconn:1</P>
+                      </Branch>
+                    </Branch>
+                  </Branch>
+                </Branch>
+              </Branch>
+            </Branch>
+          </Branch>
+        </Branch>
+        <Branch ConnectType="SRC_DEST">
+          <P Name="Src">857#rconn:1</P>
+          <P Name="Points">[10, 0]</P>
+        </Branch>
+      </Branch>
+      <Branch ConnectType="SRC_SRC">
+        <P Name="Dst">858#lconn:1</P>
+      </Branch>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">25</P>
+    <P Name="Src">1042#rconn:1</P>
+    <P Name="Points">[-7, 0; 0, -55]</P>
+    <P Name="Dst">861#lconn:2</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">26</P>
+    <P Name="Src">1043#rconn:1</P>
+    <P Name="Points">[0, -35]</P>
+    <P Name="Dst">875#lconn:2</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">27</P>
+    <P Name="Src">1044#rconn:1</P>
+    <P Name="Points">[9, 0; 0, -68; -309, 0; 0, 33]</P>
+    <P Name="Dst">861#lconn:3</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">28</P>
+    <P Name="Src">1045#rconn:1</P>
+    <P Name="Points">[9, 0; 0, -35; -71, 0; 0, -40]</P>
+    <P Name="Dst">875#lconn:3</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">29</P>
+    <P Name="Src">1046#rconn:1</P>
+    <P Name="Points">[9, 0; 0, -130; -196, 0; 0, 70]</P>
+    <P Name="Dst">861#lconn:4</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">30</P>
+    <P Name="Src">1047#rconn:1</P>
+    <P Name="Points">[20, 0; 0, -155; -129, 0; 0, 45]</P>
+    <P Name="Dst">875#lconn:4</P>
+  </Line>
+</System>

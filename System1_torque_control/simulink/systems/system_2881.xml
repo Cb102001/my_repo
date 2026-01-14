@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<System>
+  <P Name="Location">[-1, -8, 1921, 1033]</P>
+  <P Name="ZoomFactor">150</P>
+  <Block BlockType="Inport" Name="rho_desired no vib" SID="2882">
+    <P Name="Position">[200, 193, 230, 207]</P>
+    <P Name="ZOrder">20314</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">rho deisired G (no vib)</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Display" Name="Display" SID="2883">
+    <PortCounts in="1"/>
+    <P Name="Position">[680, 195, 770, 225]</P>
+    <P Name="ZOrder">20372</P>
+    <P Name="Decimation">1</P>
+  </Block>
+  <Block BlockType="Gain" Name="Gain11" SID="2884">
+    <P Name="Position">[237, 80, 263, 120]</P>
+    <P Name="ZOrder">20360</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="NameLocation">right</P>
+    <P Name="Gain">0.5</P>
+  </Block>
+  <Block BlockType="Gain" Name="Gain7" SID="2885">
+    <P Name="Position">[377, 80, 403, 120]</P>
+    <P Name="ZOrder">20362</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="NameLocation">right</P>
+    <P Name="Gain">0.5</P>
+  </Block>
+  <Block BlockType="Product" Name="Product" SID="2886">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[280, 42, 310, 73]</P>
+    <P Name="ZOrder">20359</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope1" SID="2887">
+    <PortCounts in="1"/>
+    <P Name="Position">[710, 19, 740, 51]</P>
+    <P Name="ZOrder">20369</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData2&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-0.02951&apos;,&apos;MaxYLimReal&apos;,&apos;0.00328&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;0.02951&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;rho desired gimball (vib)&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-0.02951&apos;,&apos;MaxYLimReal&apos;,&apos;0.00328&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;0.02951&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2023b&apos;)),&apos;Version&apos;,&apos;2023b&apos;)</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope2" SID="2888">
+    <PortCounts in="1"/>
+    <P Name="Position">[725, 154, 755, 186]</P>
+    <P Name="ZOrder">20370</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData3&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-0.03625&apos;,&apos;MaxYLimReal&apos;,&apos;-0.01625&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;0.03625&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{struct(&apos;Marker&apos;,&apos;o&apos;,&apos;MarkerSize&apos;,8)}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;rho deisired G (no vib)&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-0.03625&apos;,&apos;MaxYLimReal&apos;,&apos;-0.01625&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;0.03625&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true,&apos;PreviousAutoscale&apos;,&apos;XY&apos;),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2023b&apos;)),&apos;Version&apos;,&apos;2023b&apos;)</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Sin" Name="Sine Wave" SID="2889">
+    <PortCounts out="1"/>
+    <P Name="Position">[65, 35, 95, 65]</P>
+    <P Name="ZOrder">20379</P>
+    <P Name="Frequency">50</P>
+    <P Name="SampleTime">0</P>
+  </Block>
+  <Block BlockType="Sin" Name="Sine Wave1" SID="2904">
+    <PortCounts out="1"/>
+    <P Name="Position">[615, 70, 645, 100]</P>
+    <P Name="ZOrder">20381</P>
+    <P Name="BackgroundColor">green</P>
+    <P Name="Amplitude">0.03</P>
+    <P Name="Frequency">2*pi*30</P>
+    <P Name="SampleTime">0</P>
+  </Block>
+  <Block BlockType="Sum" Name="Sum1" SID="2890">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[380, 50, 400, 70]</P>
+    <P Name="ZOrder">20358</P>
+    <P Name="ShowName">off</P>
+    <P Name="Inputs">|++</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">rho desired
+gimball (vib)</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Outport" Name="rho desired G no vib" SID="2891">
+    <P Name="Position">[710, 248, 740, 262]</P>
+    <P Name="ZOrder">20364</P>
+    <P Name="VectorParamsAs1DForOutWhenUnconnected">off</P>
+  </Block>
+  <Block BlockType="Outport" Name="rho desired G  vib" SID="2892">
+    <P Name="Position">[710, 78, 740, 92]</P>
+    <P Name="ZOrder">20377</P>
+    <P Name="Port">2</P>
+    <P Name="VectorParamsAs1DForOutWhenUnconnected">off</P>
+  </Block>
+  <Line>
+    <P Name="ZOrder">4</P>
+    <P Name="Src">2886#out:1</P>
+    <P Name="Dst">2890#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">5</P>
+    <P Name="Src">2885#out:1</P>
+    <P Name="Dst">2890#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">6</P>
+    <P Name="Src">2884#out:1</P>
+    <P Name="Points">[0, -10]</P>
+    <P Name="Dst">2886#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">7</P>
+    <P Name="Src">2889#out:1</P>
+    <P Name="Dst">2886#in:1</P>
+  </Line>
+  <Line>
+    <P Name="Name">rho deisired G (no vib)</P>
+    <P Name="ZOrder">8</P>
+    <P Name="Src">2882#out:1</P>
+    <P Name="Points">[15, 0]</P>
+    <Branch>
+      <P Name="ZOrder">9</P>
+      <P Name="Labels">[-1, 1]</P>
+      <P Name="Points">[0, -58]</P>
+      <Branch>
+        <P Name="ZOrder">10</P>
+        <P Name="Points">[140, 0]</P>
+        <P Name="Dst">2885#in:1</P>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">11</P>
+        <P Name="Dst">2884#in:1</P>
+      </Branch>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">12</P>
+      <P Name="Points">[389, 0]</P>
+      <Branch>
+        <P Name="ZOrder">13</P>
+        <P Name="Points">[0, 10]</P>
+        <Branch>
+          <P Name="ZOrder">14</P>
+          <P Name="Points">[0, 45]</P>
+          <P Name="Dst">2891#in:1</P>
+        </Branch>
+        <Branch>
+          <P Name="ZOrder">15</P>
+          <P Name="Dst">2883#in:1</P>
+        </Branch>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">16</P>
+        <P Name="Points">[0, -30]</P>
+        <P Name="Dst">2888#in:1</P>
+      </Branch>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">17</P>
+    <P Name="Src">2904#out:1</P>
+    <P Name="Points">[31, 0]</P>
+    <Branch>
+      <P Name="ZOrder">19</P>
+      <P Name="Points">[0, -50]</P>
+      <P Name="Dst">2887#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">18</P>
+      <P Name="Dst">2892#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="Name">rho desired
+gimball (vib)</P>
+    <P Name="ZOrder">20</P>
+    <P Name="Labels">[0, 0]</P>
+    <P Name="Src">2890#out:1</P>
+    <P Name="Points">[158, 0]</P>
+  </Line>
+</System>

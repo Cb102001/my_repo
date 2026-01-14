@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sltp_graph version="1.1" packageUris="http://schema.mathworks.com/mf0/sltp_mm/R2023a_202209151115">
+  <sltp.mm.core.Context type="sltp.mm.core.Context" uuid="d4365551-f4a8-43a3-a420-f40f1968591b">
+    <globalData type="sltp.mm.core.GlobalData" uuid="3217920c-76ce-44d1-889e-4c045fb74d76">
+      <dataName>portArm_X</dataName>
+      <type>RootOutport</type>
+    </globalData>
+    <globalData type="sltp.mm.core.GlobalData" uuid="ad010b81-0246-4c33-a62c-9ba31d89968b">
+      <dataName>portArm_X1</dataName>
+      <type>RootOutport</type>
+    </globalData>
+    <globalData type="sltp.mm.core.GlobalData" uuid="91421ce0-6f60-40d9-b5d3-fe65f77067f0">
+      <dataName>portArm_Y</dataName>
+      <type>RootOutport</type>
+    </globalData>
+    <globalData type="sltp.mm.core.GlobalData" uuid="a9d58100-925c-4da6-b8c8-d48c7bc4d307">
+      <dataName>portArm_Y1</dataName>
+      <type>RootOutport</type>
+    </globalData>
+    <globalData type="sltp.mm.core.GlobalData" uuid="98b649fa-e4de-4b8c-a972-88f0445d788d">
+      <dataName>portIn1</dataName>
+      <type>RootInport</type>
+    </globalData>
+    <globalData type="sltp.mm.core.GlobalData" uuid="9772eafa-b697-4bcb-91c8-1c9b1abf3a73">
+      <dataName>portIn2</dataName>
+      <type>RootInport</type>
+    </globalData>
+    <globalData type="sltp.mm.core.GlobalData" uuid="e481c02d-4424-4f3d-a942-fe9a5f75ffe0">
+      <dataName>portrho_desired</dataName>
+      <type>RootOutport</type>
+    </globalData>
+    <globalData type="sltp.mm.core.GlobalData" uuid="d9e2d8f8-0e25-4458-b79b-af18b8430e0f">
+      <dataName>porttheta_desired</dataName>
+      <type>RootOutport</type>
+    </globalData>
+    <globalData type="sltp.mm.core.GlobalData" uuid="ffa8ae53-edd9-4919-969f-e91bd8af5496">
+      <dataName>portx_Ist</dataName>
+      <type>RootOutport</type>
+    </globalData>
+    <globalData type="sltp.mm.core.GlobalData" uuid="8327feaa-80f6-4587-bebe-d0da7e429543">
+      <dataName>porty_Ist</dataName>
+      <type>RootOutport</type>
+    </globalData>
+    <priorityDirection>HighNumberLast</priorityDirection>
+    <unusedTaskIds>1</unusedTaskIds>
+    <defaultEventBehavior type="sltp.mm.core.EventBehavior" uuid="77da5c02-5206-46d7-b254-316dd71b510e"/>
+    <editorState type="sltp.mm.core.EditorState" uuid="a3c4ec6a-7855-463f-baf4-fe367fe33e4d">
+      <isSynchronized>true</isSynchronized>
+      <panelState type="sltp.mm.core.EditorPanelState" uuid="edf6590e-e711-4558-8d24-67e4e3cfa886"/>
+    </editorState>
+    <rootTask type="sltp.mm.core.Task" uuid="ec3b6f22-abb8-444d-b64e-04254f041e4b">
+      <context type="sltp.mm.core.Context" uuid="d4365551-f4a8-43a3-a420-f40f1968591b"/>
+      <explicit>false</explicit>
+      <name>Default</name>
+      <priority>-2147483648</priority>
+      <subgraph type="sltp.mm.core.Graph" uuid="8b5095b7-4dd1-48e0-af61-a399ad732b70">
+        <tasks type="sltp.mm.core.Task" uuid="3b543ec8-510d-45e6-9305-52f2b4e70e13">
+          <baseTask>true</baseTask>
+          <context type="sltp.mm.core.Context" uuid="d4365551-f4a8-43a3-a420-f40f1968591b"/>
+          <explicit>false</explicit>
+          <id>2</id>
+          <isTimed>true</isTimed>
+          <name>Cont</name>
+          <priority>40</priority>
+          <rates type="sltp.mm.core.Rate" uuid="7d63183d-3bc3-4ab6-a0cf-dc323e249163">
+            <annotation>Cont</annotation>
+            <color>255</color>
+            <hasBlocks>true</hasBlocks>
+            <identifier>Continuous00</identifier>
+            <rateIndex>0</rateIndex>
+            <rateSpec type="sltp.mm.core.RateSpec">
+              <period>0.0</period>
+            </rateSpec>
+            <sti>0</sti>
+          </rates>
+          <rates type="sltp.mm.core.Rate" uuid="d0836013-420a-439b-9773-51ba9372d520">
+            <annotation>D1</annotation>
+            <color>-12240129</color>
+            <hasBlocks>true</hasBlocks>
+            <rateIndex>1</rateIndex>
+            <rateSpec type="sltp.mm.core.RateSpec">
+              <period>.01</period>
+            </rateSpec>
+            <sti>1</sti>
+          </rates>
+        </tasks>
+      </subgraph>
+    </rootTask>
+  </sltp.mm.core.Context>
+</sltp_graph>

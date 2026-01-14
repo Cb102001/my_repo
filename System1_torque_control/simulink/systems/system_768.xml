@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<System>
+  <P Name="Location">[-1, -8, 1921, 1033]</P>
+  <P Name="ZoomFactor">81</P>
+  <Block BlockType="Gain" Name="Gain7" SID="769">
+    <P Name="Position">[425, 125, 470, 155]</P>
+    <P Name="ZOrder">19960</P>
+    <P Name="Gain">1000</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">Px capsule-desired</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Gain" Name="Gain8" SID="770">
+    <P Name="Position">[425, 185, 470, 215]</P>
+    <P Name="ZOrder">19961</P>
+    <P Name="Gain">1000</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">Py capsule-desired</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Goto" Name="Goto2" SID="771">
+    <P Name="Position">[595, 80, 690, 110]</P>
+    <P Name="ZOrder">20022</P>
+    <P Name="GotoTag">Px_C_endeffector</P>
+    <P Name="TagVisibility">global</P>
+  </Block>
+  <Block BlockType="Goto" Name="Goto3" SID="772">
+    <P Name="Position">[605, 184, 710, 216]</P>
+    <P Name="ZOrder">20023</P>
+    <P Name="GotoTag">Py_C_endeffector</P>
+    <P Name="TagVisibility">global</P>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter7" SID="773">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[360, 125, 390, 155]</P>
+    <P Name="ZOrder">19956</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">1-D array</P>
+      <P Name="Unit">m</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="PS-Simulink&#xA;Converter8" SID="774">
+    <PortCounts out="1" lconn="1"/>
+    <P Name="Position">[360, 185, 390, 215]</P>
+    <P Name="ZOrder">19957</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/PS-Simulink
+Converter</P>
+    <P Name="SourceType">PS-Simulink
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_output</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="VectorFormat">1-D array</P>
+      <P Name="Unit">m</P>
+      <P Name="AffineConversion">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Display" Name="Px capsule-desired" SID="775">
+    <PortCounts in="1"/>
+    <P Name="Position">[620, 125, 710, 155]</P>
+    <P Name="ZOrder">19958</P>
+    <P Name="Decimation">1</P>
+  </Block>
+  <Block BlockType="Display" Name="Py capsule-desired" SID="776">
+    <PortCounts in="1"/>
+    <P Name="Position">[605, 250, 695, 280]</P>
+    <P Name="ZOrder">19959</P>
+    <P Name="Decimation">1</P>
+  </Block>
+  <Block BlockType="Reference" Name="Transform&#xA;Sensor2" SID="777">
+    <PortCounts lconn="1" rconn="3"/>
+    <P Name="Position">[280, 85, 325, 235]</P>
+    <P Name="ZOrder">19955</P>
+    <P Name="LibraryVersion">23.21</P>
+    <P Name="SourceBlock">sm_lib/Frames and
+Transforms/Transform
+Sensor</P>
+    <P Name="SourceType">Transform
+Sensor</P>
+    <InstanceData>
+      <P Name="LogSimulationData">off</P>
+      <P Name="MeasurementFrame">World</P>
+      <P Name="RotationSequence">XYX</P>
+      <P Name="SenseAngle">off</P>
+      <P Name="SenseAxis">off</P>
+      <P Name="SenseQ">off</P>
+      <P Name="SenseR">off</P>
+      <P Name="SenseRotationSequence">off</P>
+      <P Name="SenseOmegaX">off</P>
+      <P Name="SenseOmegaY">off</P>
+      <P Name="SenseOmegaZ">off</P>
+      <P Name="SenseOmega">off</P>
+      <P Name="SenseQDot">off</P>
+      <P Name="SenseRDot">off</P>
+      <P Name="SenseRotationSequenceDot">off</P>
+      <P Name="SenseAlphaX">off</P>
+      <P Name="SenseAlphaY">off</P>
+      <P Name="SenseAlphaZ">off</P>
+      <P Name="SenseAlpha">off</P>
+      <P Name="SenseQDDot">off</P>
+      <P Name="SenseRDDot">off</P>
+      <P Name="SenseX">on</P>
+      <P Name="SenseY">on</P>
+      <P Name="SenseZ">off</P>
+      <P Name="SenseXYZ">off</P>
+      <P Name="SenseRad">off</P>
+      <P Name="SenseAzim">off</P>
+      <P Name="SenseDist">off</P>
+      <P Name="SenseInc">off</P>
+      <P Name="SenseXDot">off</P>
+      <P Name="SenseYDot">off</P>
+      <P Name="SenseZDot">off</P>
+      <P Name="SenseXYZDot">off</P>
+      <P Name="SenseRadDot">off</P>
+      <P Name="SenseAzimDot">off</P>
+      <P Name="SenseDistDot">off</P>
+      <P Name="SenseIncDot">off</P>
+      <P Name="SenseXDDot">off</P>
+      <P Name="SenseYDDot">off</P>
+      <P Name="SenseZDDot">off</P>
+      <P Name="SenseXYZDDot">off</P>
+      <P Name="SenseRadDDot">off</P>
+      <P Name="SenseAzimDDot">off</P>
+      <P Name="SenseDistDDot">off</P>
+      <P Name="SenseIncDDot">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="PMIOPort" Name="capsule" SID="778">
+    <P Name="Position">[435, 23, 465, 37]</P>
+    <P Name="ZOrder">20024</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="Side">Left</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="end-effector" SID="779">
+    <P Name="Position">[20, 153, 50, 167]</P>
+    <P Name="ZOrder">20025</P>
+    <P Name="Port">2</P>
+    <P Name="Side">Right</P>
+  </Block>
+  <Line>
+    <P Name="Name">Px capsule-desired</P>
+    <P Name="ZOrder">1</P>
+    <P Name="Src">769#out:1</P>
+    <P Name="Points">[9, 0]</P>
+    <Branch>
+      <P Name="ZOrder">2</P>
+      <P Name="Labels">[1, 0]</P>
+      <P Name="Points">[0, -45]</P>
+      <P Name="Dst">771#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">3</P>
+      <P Name="Dst">775#in:1</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">4</P>
+    <P Name="Src">777#rconn:3</P>
+    <P Name="Points">[2, 0; 0, -10]</P>
+    <P Name="Dst">774#lconn:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">5</P>
+    <P Name="Src">773#out:1</P>
+    <P Name="Dst">769#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">6</P>
+    <P Name="Src">774#out:1</P>
+    <P Name="Dst">770#in:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">7</P>
+    <P Name="Src">777#rconn:2</P>
+    <P Name="Points">[2, 0; 0, -20]</P>
+    <P Name="Dst">773#lconn:1</P>
+  </Line>
+  <Line>
+    <P Name="Name">Py capsule-desired</P>
+    <P Name="ZOrder">8</P>
+    <P Name="Src">770#out:1</P>
+    <P Name="Points">[12, 0]</P>
+    <Branch>
+      <P Name="ZOrder">9</P>
+      <P Name="Labels">[1, 0]</P>
+      <P Name="Dst">772#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">10</P>
+      <P Name="Points">[0, 65]</P>
+      <P Name="Dst">776#in:1</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">11</P>
+    <P Name="Src">777#lconn:1</P>
+    <P Name="Dst">779#rconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">12</P>
+    <P Name="Src">777#rconn:1</P>
+    <P Name="Points">[40, 0; 0, -80]</P>
+    <P Name="Dst">778#rconn:1</P>
+  </Line>
+</System>

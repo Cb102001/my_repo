@@ -1,0 +1,941 @@
+<?xml version="1.0" encoding="utf-8"?>
+<System>
+  <P Name="Location">[-1, -8, 1921, 1033]</P>
+  <P Name="ZoomFactor">80</P>
+  <Block BlockType="Logic" Name="AND" SID="2660">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[-302, 314, -267, 346]</P>
+    <P Name="ZOrder">20609</P>
+    <P Name="Commented">on</P>
+    <P Name="IconShape">distinctive</P>
+    <P Name="AllPortsSameDT">off</P>
+    <P Name="OutDataTypeStr">boolean</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">1 if both Px and Py are less than 30mm</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Abs" Name="Abs" SID="2661">
+    <P Name="Position">[-460, 180, -430, 210]</P>
+    <P Name="ZOrder">20606</P>
+    <P Name="Commented">on</P>
+    <P Name="SaturateOnIntegerOverflow">off</P>
+  </Block>
+  <Block BlockType="Abs" Name="Abs1" SID="2662">
+    <P Name="Position">[-485, 525, -455, 555]</P>
+    <P Name="ZOrder">20607</P>
+    <P Name="Commented">on</P>
+    <P Name="SaturateOnIntegerOverflow">off</P>
+  </Block>
+  <Block BlockType="Abs" Name="Abs2" SID="2663">
+    <P Name="Position">[-320, -280, -290, -250]</P>
+    <P Name="ZOrder">20636</P>
+    <P Name="SaturateOnIntegerOverflow">off</P>
+  </Block>
+  <Block BlockType="Abs" Name="Abs3" SID="2664">
+    <P Name="Position">[-325, 725, -295, 755]</P>
+    <P Name="ZOrder">20639</P>
+    <P Name="SaturateOnIntegerOverflow">off</P>
+  </Block>
+  <Block BlockType="Constant" Name="Constant" SID="2665">
+    <P Name="Position">[-545, 310, -515, 340]</P>
+    <P Name="ZOrder">20610</P>
+    <P Name="Commented">on</P>
+  </Block>
+  <Block BlockType="Constant" Name="Constant1" SID="2666">
+    <P Name="Position">[-545, 360, -515, 390]</P>
+    <P Name="ZOrder">20611</P>
+    <P Name="Commented">on</P>
+    <P Name="Value">0</P>
+  </Block>
+  <Block BlockType="Constant" Name="Constant2" SID="2667">
+    <P Name="Position">[805, 160, 835, 190]</P>
+    <P Name="ZOrder">20613</P>
+    <P Name="Commented">on</P>
+    <P Name="Value">0</P>
+  </Block>
+  <Block BlockType="Constant" Name="Constant3" SID="2668">
+    <P Name="Position">[845, 370, 875, 400]</P>
+    <P Name="ZOrder">20615</P>
+    <P Name="Commented">on</P>
+    <P Name="Value">0</P>
+  </Block>
+  <Block BlockType="Constant" Name="Constant4" SID="2669">
+    <P Name="Position">[-370, -195, -340, -165]</P>
+    <P Name="ZOrder">20637</P>
+    <P Name="Value">0</P>
+  </Block>
+  <Block BlockType="Constant" Name="Constant5" SID="2670">
+    <P Name="Position">[-375, 810, -345, 840]</P>
+    <P Name="ZOrder">20640</P>
+    <P Name="Value">0</P>
+  </Block>
+  <Block BlockType="Derivative" Name="Derivative" SID="2671">
+    <P Name="Position">[380, 190, 410, 220]</P>
+    <P Name="ZOrder">20587</P>
+  </Block>
+  <Block BlockType="Derivative" Name="Derivative1" SID="2672">
+    <P Name="Position">[300, 685, 330, 715]</P>
+    <P Name="ZOrder">20588</P>
+  </Block>
+  <Block BlockType="Derivative" Name="Derivative2" SID="2673">
+    <P Name="Position">[475, 255, 505, 285]</P>
+    <P Name="ZOrder">20631</P>
+  </Block>
+  <Block BlockType="Derivative" Name="Derivative3" SID="2674">
+    <P Name="Position">[425, 750, 455, 780]</P>
+    <P Name="ZOrder">20633</P>
+  </Block>
+  <Block BlockType="Product" Name="Divide1" SID="2675">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[230, 792, 260, 823]</P>
+    <P Name="ZOrder">20601</P>
+    <P Name="Commented">on</P>
+    <P Name="Inputs">*/</P>
+  </Block>
+  <Block BlockType="Gain" Name="Forearm damping Bx1" SID="2676">
+    <P Name="Position">[580, 190, 635, 220]</P>
+    <P Name="ZOrder">20561</P>
+    <P Name="Gain">500</P>
+  </Block>
+  <Block BlockType="Gain" Name="Forearm damping Bx2" SID="2677">
+    <P Name="Position">[555, 685, 610, 715]</P>
+    <P Name="ZOrder">20573</P>
+    <P Name="Gain">500</P>
+  </Block>
+  <Block BlockType="Gain" Name="Forearm damping Bx3" SID="2678">
+    <P Name="Position">[570, 150, 625, 180]</P>
+    <P Name="ZOrder">20717</P>
+    <P Name="Gain">100</P>
+  </Block>
+  <Block BlockType="Gain" Name="Forearm stiffness  kx" SID="2679">
+    <P Name="Position">[310, 17, 365, 53]</P>
+    <P Name="ZOrder">20564</P>
+    <P Name="Gain">1500</P>
+  </Block>
+  <Block BlockType="Gain" Name="Forearm stiffness  kx1" SID="2680">
+    <P Name="Position">[285, 512, 340, 548]</P>
+    <P Name="ZOrder">20574</P>
+    <P Name="Gain">1500</P>
+  </Block>
+  <Block BlockType="From" Name="From" SID="2681">
+    <P Name="Position">[460, 801, 500, 829]</P>
+    <P Name="ZOrder">20712</P>
+    <P Name="GotoTag">Meq_y</P>
+    <P Name="TagVisibility">global</P>
+  </Block>
+  <Block BlockType="From" Name="From1" SID="2682">
+    <P Name="Position">[525, 301, 565, 329]</P>
+    <P Name="ZOrder">20713</P>
+    <P Name="GotoTag">Meq_x</P>
+    <P Name="TagVisibility">global</P>
+  </Block>
+  <Block BlockType="From" Name="From4" SID="2683">
+    <P Name="Position">[-715, -64, -640, -36]</P>
+    <P Name="ZOrder">20719</P>
+    <P Name="GotoTag">Px_C_Base</P>
+    <P Name="TagVisibility">global</P>
+  </Block>
+  <Block BlockType="From" Name="From5" SID="2684">
+    <P Name="Position">[-715, -29, -640, -1]</P>
+    <P Name="ZOrder">20720</P>
+    <P Name="GotoTag">Px_actual</P>
+    <P Name="TagVisibility">global</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="PropagatedSignals">Px end effector- actual</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="From" Name="From6" SID="2685">
+    <P Name="Position">[-715, 631, -640, 659]</P>
+    <P Name="ZOrder">20721</P>
+    <P Name="GotoTag">Py_C_Base</P>
+    <P Name="TagVisibility">global</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="PropagatedSignals">Py capsule-desired</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="From" Name="From7" SID="2686">
+    <P Name="Position">[-715, 671, -640, 699]</P>
+    <P Name="ZOrder">20722</P>
+    <P Name="GotoTag">Py_actual</P>
+    <P Name="TagVisibility">global</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="PropagatedSignals">Py endeffector-actual</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Gain" Name="Gain2" SID="2687">
+    <P Name="Position">[120, 730, 150, 760]</P>
+    <P Name="ZOrder">20604</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="NameLocation">left</P>
+    <P Name="Commented">on</P>
+    <P Name="Gain">2</P>
+  </Block>
+  <Block BlockType="Gain" Name="Meq1" SID="2688">
+    <P Name="Position">[290, 805, 345, 835]</P>
+    <P Name="ZOrder">20571</P>
+    <P Name="Commented">on</P>
+    <P Name="Gain">4</P>
+  </Block>
+  <Block BlockType="Gain" Name="Meq2" SID="2689">
+    <P Name="Position">[830, 775, 885, 805]</P>
+    <P Name="ZOrder">20710</P>
+    <P Name="Gain">7</P>
+  </Block>
+  <Block BlockType="Product" Name="Product2" SID="2690">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[555, 757, 585, 788]</P>
+    <P Name="ZOrder">20711</P>
+  </Block>
+  <Block BlockType="Product" Name="Product3" SID="2691">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[580, 262, 610, 293]</P>
+    <P Name="ZOrder">20714</P>
+  </Block>
+  <Block BlockType="Product" Name="Product4" SID="2692">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[1245, 542, 1275, 573]</P>
+    <P Name="ZOrder">20716</P>
+    <P Name="Commented">on</P>
+  </Block>
+  <Block BlockType="DiscretePulseGenerator" Name="Pulse&#xA;Generator" SID="2693">
+    <PortCounts out="1"/>
+    <P Name="Position">[1150, -41, 1180, -9]</P>
+    <P Name="ZOrder">20641</P>
+    <P Name="Commented">on</P>
+    <P Name="PulseType">Time based</P>
+    <P Name="Period">4</P>
+    <P Name="PulseWidth">300/4</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope" SID="2694">
+    <PortCounts in="2"/>
+    <P Name="Position">[1010, -39, 1040, -6]</P>
+    <P Name="ZOrder">20504</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData5&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-209.8333&apos;,&apos;MaxYLimReal&apos;,&apos;199.00707&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos; 0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;209.8333&apos;,&apos;LegendVisibility&apos;,&apos;On&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;Px_c_endeffector&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1),struct(&apos;MinYLimReal&apos;,&apos;-971989824371.7489&apos;,&apos;MaxYLimReal&apos;,&apos;3077157834021.66943&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos; 0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;130.34407&apos;,&apos;LegendVisibility&apos;,&apos;On&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;Switch4&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,2)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;YLabelReal&apos;,&apos;&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863]),&apos;DisplayLayoutDimensions&apos;,[2 1],&apos;DisplayContentCache&apos;,[]),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true,&apos;OnceAtStop&apos;,false,&apos;PreviousAutoscale&apos;,&apos;XY&apos;),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Measurements&apos;,struct(&apos;traceselector&apos;,struct(&apos;Line&apos;,2),&apos;tcursors&apos;,struct(&apos;XCoordinates&apos;,[26.8085106382979 75.7697121401752],&apos;YCoordinates&apos;,[NaN NaN],&apos;CursorChannels&apos;,[2 2],&apos;WaveformCursors&apos;,true,&apos;ShowHorizontal&apos;,false,&apos;ShowVertical&apos;,true,&apos;LockCursorSpacing&apos;,false,&apos;SnapToData&apos;,false,&apos;SettingsPanelOpen&apos;,0,&apos;MeasurementsPanelOpen&apos;,1)),&apos;Version&apos;,&apos;2023b&apos;)),&apos;Version&apos;,&apos;2023b&apos;,&apos;Position&apos;,[1 49 1920 955])</P>
+    <P Name="NumInputPorts">2</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope1" SID="2695">
+    <PortCounts in="1"/>
+    <P Name="Position">[1210, -41, 1240, -9]</P>
+    <P Name="ZOrder">20642</P>
+    <P Name="Commented">on</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData1&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-0.02452&apos;,&apos;MaxYLimReal&apos;,&apos;1.01695&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.01695&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;Pulse Generator&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-0.02452&apos;,&apos;MaxYLimReal&apos;,&apos;1.01695&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.01695&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true,&apos;OnceAtStop&apos;,false,&apos;PreviousAutoscale&apos;,&apos;XY&apos;),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2023b&apos;)),&apos;Version&apos;,&apos;2023b&apos;,&apos;Position&apos;,[1 49 1920 955])</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope2" SID="2696">
+    <PortCounts in="2"/>
+    <P Name="Position">[1045, 476, 1075, 509]</P>
+    <P Name="ZOrder">20535</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData1&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-31.92918&apos;,&apos;MaxYLimReal&apos;,&apos;287.3626&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;287.3626&apos;,&apos;LegendVisibility&apos;,&apos;On&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;Px_c_endeffector&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1),struct(&apos;MinYLimReal&apos;,&apos;-168819945301.53134&apos;,&apos;MaxYLimReal&apos;,&apos;413165654509.18488&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos; 0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;130.34407&apos;,&apos;LegendVisibility&apos;,&apos;On&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;Switch5&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,2)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;YLabelReal&apos;,&apos;&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863]),&apos;DisplayLayoutDimensions&apos;,[2 1],&apos;DisplayContentCache&apos;,[]),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true,&apos;OnceAtStop&apos;,false),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Measurements&apos;,struct(&apos;traceselector&apos;,struct(&apos;Line&apos;,1),&apos;tcursors&apos;,struct(&apos;XCoordinates&apos;,[61.2085159674391 165],&apos;YCoordinates&apos;,[NaN NaN],&apos;CursorChannels&apos;,[1 1],&apos;WaveformCursors&apos;,true,&apos;ShowHorizontal&apos;,false,&apos;ShowVertical&apos;,true,&apos;LockCursorSpacing&apos;,false,&apos;SnapToData&apos;,false,&apos;SettingsPanelOpen&apos;,0,&apos;MeasurementsPanelOpen&apos;,1)),&apos;Version&apos;,&apos;2023b&apos;)),&apos;Version&apos;,&apos;2023b&apos;,&apos;Position&apos;,[1 49 1920 955])</P>
+    <P Name="NumInputPorts">2</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope3" SID="2697">
+    <PortCounts in="3"/>
+    <P Name="Position">[475, 89, 505, 121]</P>
+    <P Name="ZOrder">20643</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData2&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-0.20956&apos;,&apos;MaxYLimReal&apos;,&apos;0.19654&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;0.20956&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;convert to m&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1),struct(&apos;MinYLimReal&apos;,&apos;-0.01235&apos;,&apos;MaxYLimReal&apos;,&apos;0.0136&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;   0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;55121.17381&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;Derivative&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,2),struct(&apos;MinYLimReal&apos;,&apos;-273809728549.13989&apos;,&apos;MaxYLimReal&apos;,&apos;641263096381.0155&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;   0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;55121.17381&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;Derivative2&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,3)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;YLabelReal&apos;,&apos;&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863]),&apos;DisplayLayoutDimensions&apos;,[3 1]),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true,&apos;OnceAtStop&apos;,false,&apos;PreviousAutoscale&apos;,&apos;XY&apos;),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2023b&apos;)),&apos;Version&apos;,&apos;2023b&apos;,&apos;Position&apos;,[1 49 1920 955])</P>
+    <P Name="NumInputPorts">3</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope4" SID="2698">
+    <PortCounts in="3"/>
+    <P Name="Position">[410, 594, 440, 626]</P>
+    <P Name="ZOrder">20647</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData4&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-24117135064.84556&apos;,&apos;MaxYLimReal&apos;,&apos;59023664873.9326&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;         0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;59023664873.9326&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,3,&apos;LineNames&apos;,{{&apos;convert to m1&apos;,&apos;Derivative1&apos;,&apos;Derivative3&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-24117135064.84556&apos;,&apos;MaxYLimReal&apos;,&apos;59023664873.9326&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;         0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;59023664873.9326&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2023b&apos;)),&apos;Version&apos;,&apos;2023b&apos;)</P>
+    <P Name="NumInputPorts">3</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope5" SID="2699">
+    <PortCounts in="3"/>
+    <P Name="Position">[580, 89, 610, 121]</P>
+    <P Name="ZOrder">20718</P>
+    <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData2&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-314.33956&apos;,&apos;MaxYLimReal&apos;,&apos;294.81709&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos; 0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;314.33956&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;Forearm stiffness  kx&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1),struct(&apos;MinYLimReal&apos;,&apos;-6.17618&apos;,&apos;MaxYLimReal&apos;,&apos;6.79823&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;   0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;55121.17381&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;Forearm damping Bx1&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,2),struct(&apos;MinYLimReal&apos;,&apos;-1775025138524.39941&apos;,&apos;MaxYLimReal&apos;,&apos;4157113490874.43848&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;   0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;55121.17381&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;Product3&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,3)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;YLabelReal&apos;,&apos;&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863]),&apos;DisplayLayoutDimensions&apos;,[3 1]),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true,&apos;OnceAtStop&apos;,false,&apos;PreviousAutoscale&apos;,&apos;XY&apos;),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2023b&apos;)),&apos;Version&apos;,&apos;2023b&apos;,&apos;Position&apos;,[1 49 1920 955])</P>
+    <P Name="NumInputPorts">3</P>
+    <P Name="Floating">off</P>
+  </Block>
+  <Block BlockType="Reference" Name="Simulink-PS&#xA;Converter" SID="2700">
+    <PortCounts in="1" rconn="1"/>
+    <P Name="Position">[985, 47, 1000, 63]</P>
+    <P Name="ZOrder">20476</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/Simulink-PS
+Converter</P>
+    <P Name="SourceType">Simulink-PS
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_input</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="NoiseDistribution">none</P>
+      <P Name="NoiseParameters">[]</P>
+      <P Name="Unit">N</P>
+      <P Name="AffineConversion">off</P>
+      <P Name="FilteringAndDerivatives">provide</P>
+      <P Name="SimscapeFilterOrder">1</P>
+      <P Name="InputFilterTimeConstant">0.001</P>
+      <P Name="UdotUserProvided">0</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Simulink-PS&#xA;Converter1" SID="2701">
+    <PortCounts in="1" rconn="1"/>
+    <P Name="Position">[1000, 542, 1015, 558]</P>
+    <P Name="ZOrder">20576</P>
+    <P Name="LibraryVersion">7.0</P>
+    <P Name="SourceBlock">nesl_utility/Simulink-PS
+Converter</P>
+    <P Name="SourceType">Simulink-PS
+Converter</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">on</P>
+      <P Name="PhysicalDomain">network_engine_domain</P>
+      <P Name="SubClassName">ps_input</P>
+      <P Name="LeftPortType">input</P>
+      <P Name="RightPortType">output</P>
+      <P Name="PseudoPeriodic">off</P>
+      <P Name="Frequencies">[]</P>
+      <P Name="NoiseDistribution">none</P>
+      <P Name="NoiseParameters">[]</P>
+      <P Name="Unit">N</P>
+      <P Name="AffineConversion">off</P>
+      <P Name="FilteringAndDerivatives">provide</P>
+      <P Name="SimscapeFilterOrder">1</P>
+      <P Name="InputFilterTimeConstant">0.001</P>
+      <P Name="UdotUserProvided">0</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Math" Name="Square1" SID="2702">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[120, 800, 150, 830]</P>
+    <P Name="ZOrder">20603</P>
+    <P Name="Commented">on</P>
+    <P Name="Operator">square</P>
+  </Block>
+  <Block BlockType="Step" Name="Step1" SID="2703">
+    <P Name="Position">[1195, 595, 1225, 625]</P>
+    <P Name="ZOrder">20715</P>
+    <P Name="Commented">on</P>
+    <P Name="SampleTime">0</P>
+  </Block>
+  <Block BlockType="Sum" Name="Subtract" SID="2704">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[-605, -50, -575, -10]</P>
+    <P Name="ZOrder">20723</P>
+    <P Name="IconShape">rectangular</P>
+    <P Name="Inputs">+-</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">Px_c_endeffector</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Sum" Name="Subtract1" SID="2705">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[-605, 635, -575, 675]</P>
+    <P Name="ZOrder">20724</P>
+    <P Name="IconShape">rectangular</P>
+    <P Name="Inputs">+-</P>
+    <PortProperties>
+      <Port Type="out" Index="1">
+        <P Name="Name">Px_c_endeffector</P>
+      </Port>
+    </PortProperties>
+  </Block>
+  <Block BlockType="Sum" Name="Sum1" SID="2706">
+    <PortCounts in="3" out="1"/>
+    <P Name="Position">[655, 535, 685, 565]</P>
+    <P Name="ZOrder">20572</P>
+    <P Name="Inputs">|+++</P>
+  </Block>
+  <Block BlockType="Sum" Name="Sum2" SID="2707">
+    <PortCounts in="3" out="1"/>
+    <P Name="Position">[680, 40, 710, 70]</P>
+    <P Name="ZOrder">20559</P>
+    <P Name="Inputs">|+++</P>
+  </Block>
+  <Block BlockType="Switch" Name="Switch" SID="2708">
+    <P Name="Position">[-385, 175, -325, 215]</P>
+    <P Name="ZOrder">20605</P>
+    <P Name="Commented">on</P>
+    <P Name="Criteria">u2 &gt; Threshold</P>
+    <P Name="Threshold">30</P>
+    <P Name="InputSameDT">off</P>
+    <P Name="SaturateOnIntegerOverflow">off</P>
+  </Block>
+  <Block BlockType="Switch" Name="Switch1" SID="2709">
+    <P Name="Position">[-385, 520, -325, 560]</P>
+    <P Name="ZOrder">20608</P>
+    <P Name="Commented">on</P>
+    <P Name="Criteria">u2 &gt; Threshold</P>
+    <P Name="Threshold">30</P>
+    <P Name="InputSameDT">off</P>
+    <P Name="SaturateOnIntegerOverflow">off</P>
+  </Block>
+  <Block BlockType="Switch" Name="Switch2" SID="2710">
+    <P Name="Position">[900, 170, 950, 210]</P>
+    <P Name="ZOrder">20612</P>
+    <P Name="Commented">on</P>
+    <P Name="Criteria">u2 ~= 0</P>
+    <P Name="InputSameDT">off</P>
+    <P Name="SaturateOnIntegerOverflow">off</P>
+  </Block>
+  <Block BlockType="Switch" Name="Switch3" SID="2711">
+    <P Name="Position">[900, 400, 950, 440]</P>
+    <P Name="ZOrder">20614</P>
+    <P Name="Commented">on</P>
+    <P Name="Criteria">u2 ~= 0</P>
+    <P Name="InputSameDT">off</P>
+    <P Name="SaturateOnIntegerOverflow">off</P>
+  </Block>
+  <Block BlockType="Switch" Name="Switch4" SID="2712">
+    <P Name="Position">[890, -285, 950, -245]</P>
+    <P Name="ZOrder">20635</P>
+    <P Name="Criteria">u2 &gt; Threshold</P>
+    <P Name="Threshold">1</P>
+    <P Name="InputSameDT">off</P>
+    <P Name="SaturateOnIntegerOverflow">off</P>
+  </Block>
+  <Block BlockType="Switch" Name="Switch5" SID="2713">
+    <P Name="Position">[-250, 720, -190, 760]</P>
+    <P Name="ZOrder">20638</P>
+    <P Name="Criteria">u2 &gt; Threshold</P>
+    <P Name="Threshold">1</P>
+    <P Name="InputSameDT">off</P>
+    <P Name="SaturateOnIntegerOverflow">off</P>
+  </Block>
+  <Block BlockType="SubSystem" Name="calculating Meq" SID="2714">
+    <PortCounts/>
+    <P Name="Position">[-1209, 281, -1024, 341]</P>
+    <P Name="ZOrder">20709</P>
+    <P Name="ContentPreviewEnabled">on</P>
+    <System Ref="system_2714"/>
+  </Block>
+  <Block BlockType="Gain" Name="convert to m" SID="2775">
+    <P Name="Position">[220, 20, 260, 50]</P>
+    <P Name="ZOrder">20488</P>
+    <P Name="Gain">1e-3</P>
+  </Block>
+  <Block BlockType="Gain" Name="convert to m1" SID="2776">
+    <P Name="Position">[195, 515, 235, 545]</P>
+    <P Name="ZOrder">20567</P>
+    <P Name="Gain">1e-3</P>
+  </Block>
+  <Block BlockType="Constant" Name="desired time1" SID="2777">
+    <P Name="Position">[25, 800, 55, 830]</P>
+    <P Name="ZOrder">20602</P>
+    <P Name="Commented">on</P>
+    <P Name="Value">10</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="output" SID="2778">
+    <P Name="Position">[1045, 48, 1075, 62]</P>
+    <P Name="ZOrder">20496</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="Side">Right</P>
+  </Block>
+  <Block BlockType="PMIOPort" Name="output1" SID="2779">
+    <P Name="Position">[1045, 543, 1075, 557]</P>
+    <P Name="ZOrder">20497</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="Port">2</P>
+    <P Name="Side">Right</P>
+  </Block>
+  <Line>
+    <P Name="ZOrder">1</P>
+    <P Name="Src">2690#out:1</P>
+    <P Name="Points">[80, 0]</P>
+    <P Name="Dst">2706#in:3</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">2</P>
+    <P Name="Src">2674#out:1</P>
+    <P Name="Points">[22, 0]</P>
+    <Branch>
+      <P Name="ZOrder">3</P>
+      <P Name="Dst">2690#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">4</P>
+      <P Name="Points">[0, -41; -94, 0; 0, -104]</P>
+      <P Name="Dst">2698#in:3</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">5</P>
+    <P Name="Src">2691#out:1</P>
+    <P Name="Points">[80, 0; 0, -150]</P>
+    <Branch>
+      <P Name="ZOrder">6</P>
+      <P Name="Dst">2707#in:3</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">7</P>
+      <P Name="Points">[-132, 0; 0, -15]</P>
+      <P Name="Dst">2699#in:3</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">8</P>
+    <P Name="Src">2673#out:1</P>
+    <P Name="Points">[1, 0]</P>
+    <Branch>
+      <P Name="ZOrder">9</P>
+      <P Name="Dst">2691#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">10</P>
+      <P Name="Points">[0, -107; -60, 0; 0, -48]</P>
+      <P Name="Dst">2697#in:3</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">11</P>
+    <P Name="Src">2700#rconn:1</P>
+    <P Name="Dst">2778#rconn:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">12</P>
+    <P Name="Src">2679#out:1</P>
+    <P Name="Points">[183, 0; 0, 5]</P>
+    <Branch>
+      <P Name="ZOrder">13</P>
+      <P Name="Points">[0, 55]</P>
+      <P Name="Dst">2699#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">14</P>
+      <P Name="Dst">2707#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">15</P>
+    <P Name="Src">2676#out:1</P>
+    <P Name="Points">[15, 0; 0, -66]</P>
+    <Branch>
+      <P Name="ZOrder">16</P>
+      <P Name="Points">[-99, 0; 0, -34]</P>
+      <P Name="Dst">2699#in:2</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">17</P>
+      <P Name="Points">[0, -70]</P>
+      <P Name="Dst">2707#in:2</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">18</P>
+    <P Name="Src">2671#out:1</P>
+    <P Name="Points">[4, 0]</P>
+    <Branch>
+      <P Name="ZOrder">19</P>
+      <P Name="Points">[0, -100]</P>
+      <P Name="Dst">2697#in:2</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">20</P>
+      <P Name="Points">[35, 0]</P>
+      <Branch>
+        <P Name="ZOrder">21</P>
+        <P Name="Dst">2676#in:1</P>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">22</P>
+        <P Name="Points">[0, 65]</P>
+        <P Name="Dst">2673#in:1</P>
+      </Branch>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">23</P>
+    <P Name="Src">2677#out:1</P>
+    <P Name="Points">[18, 0; 0, -135]</P>
+    <P Name="Dst">2706#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">24</P>
+    <P Name="Src">2680#out:1</P>
+    <P Name="Points">[153, 0; 0, 5]</P>
+    <P Name="Dst">2706#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">25</P>
+    <P Name="Src">2675#out:1</P>
+    <P Name="Points">[10, 0]</P>
+    <P Name="Dst">2688#in:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">26</P>
+    <P Name="Src">2701#rconn:1</P>
+    <P Name="Dst">2779#rconn:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">27</P>
+    <P Name="Src">2672#out:1</P>
+    <P Name="Points">[10, 0]</P>
+    <Branch>
+      <P Name="ZOrder">28</P>
+      <P Name="Points">[0, -90]</P>
+      <P Name="Dst">2698#in:2</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">29</P>
+      <P Name="Points">[21, 0]</P>
+      <Branch>
+        <P Name="ZOrder">30</P>
+        <P Name="Dst">2677#in:1</P>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">31</P>
+        <P Name="Points">[0, 65]</P>
+        <P Name="Dst">2674#in:1</P>
+      </Branch>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">32</P>
+    <P Name="Src">2775#out:1</P>
+    <P Name="Points">[5, 0]</P>
+    <Branch>
+      <P Name="ZOrder">33</P>
+      <P Name="Dst">2679#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">34</P>
+      <P Name="Points">[0, 60]</P>
+      <Branch>
+        <P Name="ZOrder">35</P>
+        <P Name="Points">[0, 110]</P>
+        <P Name="Dst">2671#in:1</P>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">36</P>
+        <P Name="Dst">2697#in:1</P>
+      </Branch>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">37</P>
+    <P Name="Src">2776#out:1</P>
+    <P Name="Points">[14, 0]</P>
+    <Branch>
+      <P Name="ZOrder">38</P>
+      <P Name="Points">[0, 70]</P>
+      <Branch>
+        <P Name="ZOrder">39</P>
+        <P Name="Points">[0, 78]</P>
+        <Branch>
+          <P Name="ZOrder">40</P>
+          <P Name="Points">[-119, 0]</P>
+          <P Name="Dst">2687#in:1</P>
+        </Branch>
+        <Branch>
+          <P Name="ZOrder">41</P>
+          <P Name="Points">[0, 22]</P>
+          <P Name="Dst">2672#in:1</P>
+        </Branch>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">42</P>
+        <P Name="Dst">2698#in:1</P>
+      </Branch>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">43</P>
+      <P Name="Dst">2680#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">44</P>
+    <P Name="Src">2777#out:1</P>
+    <P Name="Dst">2702#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">45</P>
+    <P Name="Src">2702#out:1</P>
+    <P Name="Dst">2675#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">46</P>
+    <P Name="Src">2687#out:1</P>
+    <P Name="Points">[20, 0; 0, 35]</P>
+    <P Name="Dst">2675#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">47</P>
+    <P Name="Src">2708#out:1</P>
+    <P Name="Points">[3, 0]</P>
+    <P Name="Dst">2660#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">48</P>
+    <P Name="Src">2665#out:1</P>
+    <P Name="Points">[98, 0]</P>
+    <Branch>
+      <P Name="ZOrder">49</P>
+      <P Name="Points">[0, 230]</P>
+      <P Name="Dst">2709#in:3</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">50</P>
+      <P Name="Points">[0, -115]</P>
+      <P Name="Dst">2708#in:3</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="Name">Px_c_endeffector</P>
+    <P Name="ZOrder">51</P>
+    <P Name="Labels">[0, 0]</P>
+    <P Name="Src">2704#out:1</P>
+    <P Name="Points">[42, 0]</P>
+    <Branch>
+      <P Name="ZOrder">52</P>
+      <P Name="Points">[697, 0]</P>
+      <Branch>
+        <P Name="ZOrder">53</P>
+        <P Name="Points">[0, 65]</P>
+        <P Name="Dst">2775#in:1</P>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">54</P>
+        <P Name="Dst">2694#in:1</P>
+      </Branch>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">55</P>
+      <P Name="Points">[0, -235]</P>
+      <P Name="Dst">2663#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">56</P>
+      <P Name="Labels">[1, 1]</P>
+      <P Name="Points">[0, 225]</P>
+      <P Name="Dst">2661#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">57</P>
+    <P Name="Src">2662#out:1</P>
+    <P Name="Dst">2709#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">58</P>
+    <P Name="Src">2709#out:1</P>
+    <P Name="Points">[3, 0]</P>
+    <P Name="Dst">2660#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">59</P>
+    <P Name="Src">2666#out:1</P>
+    <P Name="Points">[89, 0]</P>
+    <Branch>
+      <P Name="ZOrder">60</P>
+      <P Name="Points">[0, -195]</P>
+      <P Name="Dst">2708#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">61</P>
+      <P Name="Points">[0, 150]</P>
+      <P Name="Dst">2709#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">62</P>
+    <P Name="Src">2661#out:1</P>
+    <P Name="Dst">2708#in:2</P>
+  </Line>
+  <Line>
+    <P Name="Name">1 if both Px and Py are less than 30mm</P>
+    <P Name="ZOrder">63</P>
+    <P Name="Labels">[0, 1]</P>
+    <P Name="Src">2660#out:1</P>
+    <P Name="Points">[1068, 0]</P>
+    <Branch>
+      <P Name="ZOrder">64</P>
+      <P Name="Points">[0, 90]</P>
+      <P Name="Dst">2711#in:2</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">65</P>
+      <P Name="Points">[0, -140]</P>
+      <P Name="Dst">2710#in:2</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">66</P>
+    <P Name="Src">2667#out:1</P>
+    <P Name="Dst">2710#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">67</P>
+    <P Name="Src">2668#out:1</P>
+    <P Name="Points">[5, 0]</P>
+    <P Name="Dst">2711#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">68</P>
+    <P Name="Src">2663#out:1</P>
+    <P Name="Dst">2712#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">69</P>
+    <P Name="Src">2669#out:1</P>
+    <P Name="Points">[625, 0; 0, -70]</P>
+    <P Name="Dst">2712#in:3</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">70</P>
+    <P Name="Src">2712#out:1</P>
+    <P Name="Points">[19, 0; 0, 51; -45, 0; 0, 199]</P>
+    <Branch>
+      <P Name="ZOrder">71</P>
+      <P Name="Dst">2694#in:2</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">72</P>
+      <P Name="Points">[0, 70]</P>
+      <P Name="Dst">2700#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">73</P>
+    <P Name="Src">2670#out:1</P>
+    <P Name="Points">[72, 0; 0, -70]</P>
+    <P Name="Dst">2713#in:3</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">74</P>
+    <P Name="Src">2664#out:1</P>
+    <P Name="Dst">2713#in:2</P>
+  </Line>
+  <Line>
+    <P Name="Name">Px_c_endeffector</P>
+    <P Name="ZOrder">75</P>
+    <P Name="Labels">[0, 0]</P>
+    <P Name="Src">2705#out:1</P>
+    <P Name="Points">[49, 0]</P>
+    <Branch>
+      <P Name="ZOrder">76</P>
+      <P Name="Labels">[2, 1]</P>
+      <P Name="Points">[0, 85]</P>
+      <P Name="Dst">2664#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">77</P>
+      <P Name="Labels">[1, 1]</P>
+      <P Name="Points">[0, -115]</P>
+      <P Name="Dst">2662#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">78</P>
+      <P Name="Points">[628, 0; 0, -125]</P>
+      <Branch>
+        <P Name="ZOrder">79</P>
+        <P Name="Points">[0, -45; 938, 0]</P>
+        <P Name="Dst">2696#in:1</P>
+      </Branch>
+      <Branch>
+        <P Name="ZOrder">80</P>
+        <P Name="Dst">2776#in:1</P>
+      </Branch>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">81</P>
+    <P Name="Src">2713#out:1</P>
+    <P Name="Points">[150, 0; 0, -73; 969, 0; 0, -117]</P>
+    <Branch>
+      <P Name="ZOrder">82</P>
+      <P Name="Points">[0, -50]</P>
+      <P Name="Dst">2696#in:2</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">83</P>
+      <P Name="Dst">2701#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">84</P>
+    <P Name="Src">2693#out:1</P>
+    <P Name="Dst">2695#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">85</P>
+    <P Name="Src">2706#out:1</P>
+    <P Name="Points">[19, 0; 0, 110; -982, 0; 0, 65]</P>
+    <P Name="Dst">2713#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">86</P>
+    <P Name="Src">2707#out:1</P>
+    <P Name="Points">[85, 0; 0, -335]</P>
+    <P Name="Dst">2712#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">87</P>
+    <P Name="Src">2681#out:1</P>
+    <P Name="Points">[23, 0; 0, -35]</P>
+    <P Name="Dst">2690#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">88</P>
+    <P Name="Src">2682#out:1</P>
+    <P Name="Points">[3, 0; 0, -30]</P>
+    <P Name="Dst">2691#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">89</P>
+    <P Name="Src">2703#out:1</P>
+    <P Name="Dst">2692#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">90</P>
+    <P Name="Points">[1130, 550]</P>
+    <P Name="Dst">2692#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">91</P>
+    <P Name="Src">2683#out:1</P>
+    <P Name="Points">[7, 0; 0, 10]</P>
+    <P Name="Dst">2704#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">92</P>
+    <P Name="Src">2684#out:1</P>
+    <P Name="Points">[7, 0; 0, -5]</P>
+    <P Name="Dst">2704#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">93</P>
+    <P Name="Src">2685#out:1</P>
+    <P Name="Dst">2705#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">94</P>
+    <P Name="Src">2686#out:1</P>
+    <P Name="Points">[12, 0; 0, -20]</P>
+    <P Name="Dst">2705#in:2</P>
+  </Line>
+</System>

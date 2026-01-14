@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Stateflow>
+  <machine id="14">
+    <P Name="sfVersion">80000068</P>
+    <Children>
+      <target id="89" name="sfun">
+        <P Name="description">Default Simulink S-Function Target.</P>
+      </target>
+      <target id="90" name="rtw"/>
+      <chart Ref="chart_15"/>
+      <chart Ref="chart_22"/>
+      <chart Ref="chart_29"/>
+      <chart Ref="chart_36"/>
+      <chart Ref="chart_43"/>
+      <chart Ref="chart_50"/>
+      <chart Ref="chart_57"/>
+      <chart Ref="chart_64"/>
+      <chart Ref="chart_75"/>
+      <chart Ref="chart_82"/>
+    </Children>
+  </machine>
+  <instance id="21">
+    <P Name="machine">14</P>
+    <P Name="name">SCARA kinematics effect of Perror to get desired rho and theta1/rhod and theta calculation  add vibration if Perror_rho and Perror_theta &lt; 40 mm/MATLAB Function1</P>
+    <P Name="chart">15</P>
+  </instance>
+  <instance id="28">
+    <P Name="machine">14</P>
+    <P Name="name">SCARA kinematics effect of Perror to get desired rho and theta1/rhod and theta calculation  add vibration if Perror_rho and Perror_theta &lt; 40 mm/MATLAB Function</P>
+    <P Name="chart">22</P>
+  </instance>
+  <instance id="35">
+    <P Name="machine">14</P>
+    <P Name="name">SCARA kinematics effect of Perror to get desired rho and theta1/rhod and theta calculation  add vibration if Perror_rho and Perror_theta &lt; 40 mm/MATLAB Function2</P>
+    <P Name="chart">29</P>
+  </instance>
+  <instance id="42">
+    <P Name="machine">14</P>
+    <P Name="name">MATLAB Function</P>
+    <P Name="chart">36</P>
+  </instance>
+  <instance id="49">
+    <P Name="machine">14</P>
+    <P Name="name">Conv_ang_1</P>
+    <P Name="chart">43</P>
+  </instance>
+  <instance id="56">
+    <P Name="machine">14</P>
+    <P Name="name">Conv_ang_2</P>
+    <P Name="chart">50</P>
+  </instance>
+  <instance id="63">
+    <P Name="machine">14</P>
+    <P Name="name">MATLAB Function1</P>
+    <P Name="chart">57</P>
+  </instance>
+  <instance id="74">
+    <P Name="machine">14</P>
+    <P Name="name">SCARA FK</P>
+    <P Name="chart">64</P>
+  </instance>
+  <instance id="81">
+    <P Name="machine">14</P>
+    <P Name="name">MATLAB Function2</P>
+    <P Name="chart">75</P>
+  </instance>
+  <instance id="88">
+    <P Name="machine">14</P>
+    <P Name="name">MATLAB Function3</P>
+    <P Name="chart">82</P>
+  </instance>
+</Stateflow>
